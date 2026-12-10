@@ -181,12 +181,12 @@ figcaption { margin: 0; }
 /* ---------- case study layout ---------- */
 .cs-layout { display: grid; grid-template-columns: 200px minmax(0, var(--content-width)); gap: 24px; justify-content: space-between; align-items: start; }
 .cs-main { display: flex; flex-direction: column; gap: var(--section-gap); padding: 128px 0 var(--section-gap); min-width: 0; }
-.cs-side { position: sticky; top: var(--header-h); max-height: calc(100vh - var(--header-h)); overflow-y: auto; padding: 32px 0 32px; }
+.cs-side { position: sticky; top: var(--header-h); max-height: calc(100vh - var(--header-h)); overflow-y: auto; padding: 48px 0 32px; }
 .back-link { display: flex; width: fit-content; gap: 8px; text-decoration: none; margin-bottom: 64px; color: var(--text-tertiary); }
 .back-link:hover { color: var(--text-primary); text-decoration: underline; text-underline-offset: 4px; }
 .toc summary { display: none; }
 .toc ul { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 16px; }
-.toc a { font-size: 16px; line-height: 24px; color: var(--text-tertiary); text-decoration: none; }
+.toc a { font-size: 14px; line-height: 20px; color: var(--text-tertiary); text-decoration: none; }
 .toc a:hover { color: var(--text-primary); text-decoration: underline; text-underline-offset: 4px; }
 .toc a[aria-current] { color: var(--text-primary); font-weight: 500; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
 
@@ -214,7 +214,7 @@ figcaption { margin: 0; }
    .keep rows (badge + text, label ... value, meta lines) always stay horizontal. */
 @media (max-width: 1099px) {
   .cs-layout { grid-template-columns: minmax(0, 1fr); }
-  .cs-side { position: static; max-height: none; padding: 32px 0 0; }
+  .cs-side { position: static; max-height: none; padding: 48px 0 0; }
   .back-link { margin-bottom: 24px; }
   .toc { border: 1px solid var(--stroke-default); border-radius: var(--radius-card); padding: 16px 20px; }
   .toc summary { display: list-item; cursor: pointer; }
