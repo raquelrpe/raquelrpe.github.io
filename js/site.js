@@ -54,6 +54,8 @@
     };
     window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(spy); } }, { passive: true });
     window.addEventListener('resize', spy);
+    // images load lazily and push sections down: check again when the page changes height
+    if (window.ResizeObserver) { new ResizeObserver(function () { requestAnimationFrame(spy); }).observe(document.body); }
     spy();
   }
 
