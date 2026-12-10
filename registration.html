@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Redesigning Tote’s sign-up form · Raquel Riquelme Pérez, UX/UI Designer</title>
+<meta name="description" content="Taking sign-up conversion from 52% to 61%, past the 60% target.">
+<link rel="canonical" href="https://raquelrpe.github.io/registration.html">
+<link rel="alternate" hreflang="en" href="https://raquelrpe.github.io/registration.html">
+<link rel="alternate" hreflang="es" href="https://raquelrpe.github.io/es/registration.html">
+<link rel="alternate" hreflang="x-default" href="https://raquelrpe.github.io/registration.html">
+<link rel="preload" href="assets/fonts/InterVariable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/site.css">
+<script src="js/site.js" defer></script>
+</head>
+<body class="case-study">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container nav-bar">
+    <nav aria-label="Main"><ul class="nav-links"><li><a href="index.html">Home</a></li><li><a href="index.html#case-studies">Projects</a></li><li><a href="index.html#about">About me</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+    <div class="nav-actions">
+      <div class="lang-switch"><span class="lang-opt" aria-current="true" lang="en"><abbr title="English" aria-label="English">EN</abbr></span><span class="lang-div" aria-hidden="true"></span><a class="lang-opt" href="es/registration.html" hreflang="es" lang="es" aria-label="Español">ES</a></div>
+      <a class="icon-btn" href="https://www.linkedin.com/in/rriquelmeperez" target="_blank" rel="noopener" aria-label="LinkedIn (opens in a new tab)"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a>
+      <a class="icon-btn cv-btn" href="cv/Raquel_Riquelme_CV_EN.pdf" target="_blank" rel="noopener">CV<span class="sr-only"> (PDF) (opens in a new tab)</span></a>
+    </div>
+  </div>
+</header>
+<div class="container cs-layout">
+  <aside class="cs-side">
+    <a class="back-link ui" href="index.html"><span aria-hidden="true">←</span> Back</a>
+    <details class="toc" open>
+      <summary class="ui">On this page</summary>
+      <nav aria-label="Sections"><ul><li><a href="#overview">Overview</a></li><li><a href="#impact">Impact</a></li><li><a href="#starting-point">Starting point</a></li><li><a href="#testing-with-users">Testing with users</a></li><li><a href="#design-process">Design process</a></li><li><a href="#testing-the-redesigns">Testing the redesigns</a></li><li><a href="#what-shipped">What shipped</a></li><li><a href="#results">Results</a></li><li><a href="#what-i-learned">What I learned</a></li></ul></nav>
+    </details>
+  </aside>
+  <main id="main" class="cs-main">
+<header class="cs-hero"><div class="stack a-start" style="--gap:var(--space-80)">
+<div class="stack a-start fill" style="--gap:var(--space-64)">
+<div class="stack a-start fill" style="--gap:var(--space-16)">
+<h1 class="h1 fill">Redesigning Tote’s sign-up form</h1>
+<p class="hero-sub" style="width:720px;max-width:100%">Taking sign-up conversion from 52% to 61%, past the 60% target.</p>
+</div>
+<dl class="meta"><div><dt>Role</dt><dd>Junior UX Designer</dd></div><div><dt>Team</dt><dd>UX, Product, Development, BI, Acquisition</dd></div><div><dt>Tools</dt><dd>Figma, UserZoom, FullStory, Mixpanel</dd></div><div><dt>Timeline</dt><dd>2022</dd></div></dl>
+</div>
+<div class="stack a-center bg-card fill" style="--gap:var(--space-24);padding:var(--space-32);border-radius:var(--radius-container)">
+<div class="media fill mockup"><img src="assets/img/registration/hero-visual-games-iphone-14.webp" width="1096" height="728" alt="The redesigned sign-up form on mobile, step 1 of 3: account details" loading="lazy" decoding="async"></div>
+<p class="ghost-wrap"><a href="https://www.figma.com/proto/x3U4Y4Mcx1Mk4Ph4OQ8BjZ/Iberia?node-id=46-41425&amp;viewport=431%2C1684%2C0.2&amp;t=GdMYnDOkY4IMUJoB-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;starting-point-node-id=46%3A41425&amp;show-proto-sidebar=1&amp;page-id=39%3A37454" target="_blank" rel="noopener" class="ghost"><span class="ghost-label">Try the prototype (mobile)</span><span class="sr-only"> (opens in a new tab)</span><svg class="ghost-arrow" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M1.33 8c0-.3.23-.55.52-.59l.08-.01h12.13c.33 0 .6.27.6.6 0 .3-.22.55-.52.59l-.08.01H1.94a.6.6 0 0 1-.6-.6Z"/><path fill="currentColor" d="M8.74 3.68a.58.58 0 0 1 0-.84.62.62 0 0 1 .79-.06l.07.06 4.89 4.74c.22.21.24.54.06.77l-.06.07-4.89 4.74a.62.62 0 0 1-.86 0 .58.58 0 0 1-.06-.77l.06-.07L13.2 8 8.74 3.68Z"/></svg></a> <span class="ghost-sep" aria-hidden="true">·</span> <a href="https://www.figma.com/proto/K3YTXpetnrMORddYgkMBvy/Porftolio?node-id=876-325&amp;t=7zqpwOPJHHXpMALP-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=876%3A2&amp;starting-point-node-id=876%3A325&amp;hotspot-hints=0" target="_blank" rel="noopener" class="ghost"><span class="ghost-label">Try the prototype (desktop)</span><span class="sr-only"> (opens in a new tab)</span><svg class="ghost-arrow" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M1.33 8c0-.3.23-.55.52-.59l.08-.01h12.13c.33 0 .6.27.6.6 0 .3-.22.55-.52.59l-.08.01H1.94a.6.6 0 0 1-.6-.6Z"/><path fill="currentColor" d="M8.74 3.68a.58.58 0 0 1 0-.84.62.62 0 0 1 .79-.06l.07.06 4.89 4.74c.22.21.24.54.06.77l-.06.07-4.89 4.74a.62.62 0 0 1-.86 0 .58.58 0 0 1-.06-.77l.06-.07L13.2 8 8.74 3.68Z"/></svg></a></p>
+</div>
+</div></header>
+<section id="overview" class="stack a-start" style="--gap:var(--space-64)">
+<div class="row a-start fill cols-split" style="--gap:var(--grid-gutter)">
+<h2 class="h2 fixed" style="--w:344px">Challenge</h2>
+<p class="body c-primary fill">Two sign-up forms were live, each shown to half of new visitors: a multi-page form, which asked one question per screen, and a single-page version. The single page converted slightly better, but both were well below the 60% target. Working with the lead UX designer, I wrote the test scripts, analysed the results and designed the new forms.</p>
+</div>
+<hr>
+<div class="row a-start fill cols-split" style="--gap:var(--grid-gutter)">
+<h2 class="h2 fixed" style="--w:344px">Solution</h2>
+<p class="body c-primary fill">I redesigned both forms with account details first, so returning customers find out straight away that they already have an account. Password rules now show before people start typing. We then A/B tested a single page against three short steps, and the three-step form went live.</p>
+</div>
+<hr>
+<div id="impact" class="row a-start fill cols-split" style="--gap:var(--grid-gutter)">
+<h2 class="h2 fixed" style="--w:344px">Impact</h2>
+<div class="grid a-start bg-page fill" style="border-radius:var(--radius-container);--cols:2;--row-gap:40px">
+<div class="stack j-center a-start fill" style="--gap:var(--space-8)">
+<p class="big-stat">61.49%</p>
+<p class="stat-label fill">Sign-up conversion with the three-step form, up from 52.27% and past the 60% target</p>
+</div>
+<div class="stack j-center a-start fill" style="--gap:var(--space-8)">
+<p class="big-stat">40s → 3s</p>
+<p class="stat-label fill">Average time before returning customers find out they already have an account</p>
+</div>
+</div>
+</div>
+<hr>
+</section>
+<section id="starting-point" class="stack j-end a-start" style="--gap:var(--space-32)">
+<div class="row j-between a-end fill cols-split">
+<div class="stack a-start fixed" style="--gap:var(--space-24);--w:626px">
+<h2 class="h2 fill">Starting point</h2>
+<p class="lead fill" style="max-width:760px">When the project started, a multi-page form and a single-page version had been running as an A/B test on mobile web and desktop for two weeks. Whichever one people got, only about half of those who started signing up finished, well short of the acquisition team’s 60% target.</p>
+</div>
+<div class="media fixed" style="--w:344px"><img src="assets/img/registration/conversion-vs-target.webp" srcset="assets/img/registration/conversion-vs-target.webp 1x, assets/img/registration/conversion-vs-target@2x.webp 2x" width="344" height="216" alt="Conversion vs target: A. Multi-page; 50.88%; B. Single page; 52.27%; 60% target" loading="lazy" decoding="async"></div>
+</div>
+<div class="row a-start fill cols-split" style="--gap:var(--grid-gutter)">
+<div class="stack a-start bg-card fill" style="--gap:var(--space-32);padding:var(--space-32);border-radius:var(--radius-card)"><div class="stack a-start fill" style="--gap:var(--space-4)">
+<p class="card-title fill">A. Multi-page</p>
+<p class="table-body fill">One question per screen, across 10 screens.</p>
+</div>
+<div class="overlay"><img src="assets/img/registration/card-a-old-multi-page-media.webp" srcset="assets/img/registration/card-a-old-multi-page-media.webp 1x, assets/img/registration/card-a-old-multi-page-media@2x.webp 2x" width="688" height="397" alt="The old multi-page form: one question per screen" loading="lazy" decoding="async"><span class="badge badge-abs" style="left:66.93%;top:1.76%"></span></div></div>
+<div class="stack a-start bg-card fixed stretch" style="--gap:var(--space-32);padding:var(--space-32);border-radius:var(--radius-card);--w:344px">
+<div class="stack a-start fill" style="--gap:var(--space-4)">
+<p class="card-title fill">B. Single page</p>
+<p class="table-body fill">Every question on one page, in sections.</p>
+</div>
+<div class="media"><img src="assets/img/registration/card-b-old-single-page-screen.webp" srcset="assets/img/registration/card-b-old-single-page-screen.webp 1x, assets/img/registration/card-b-old-single-page-screen@2x.webp 2x" width="183" height="394" alt="The old single-page form" loading="lazy" decoding="async"></div>
+</div>
+</div>
+<p class="lead" style="width:720px;max-width:100%">Internal company data showed a second problem: many people signing up already had an account, and only found out part-way through.</p>
+<div class="row a-start bg-page fill cols-2" style="--gap:var(--grid-gutter);border-radius:var(--radius-container)">
+<div class="stack a-start fixed stretch" style="--gap:var(--space-8);--w:344px">
+<p class="big-stat">4/10</p>
+<p class="stat-label fill">People starting sign-up who already had an account</p>
+</div>
+<div class="stack a-start fixed" style="--gap:var(--space-8);--w:344px">
+<p class="big-stat">40s</p>
+<p class="stat-label fill">On average, before returning customers found out they already had an account</p>
+</div>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-16);padding:var(--space-40) 0 0 0">
+<h3 class="h4">Goals</h3>
+<div class="row a-start fill cols-2" style="--gap:var(--grid-gutter)">
+<div class="stack a-start fill" style="--gap:var(--space-12)">
+<p class="table-header">From the brief</p>
+<div class="row a-center bg-card fill keep" style="--gap:var(--space-16);padding:var(--space-24);border-radius:var(--radius-card)">
+<span class="badge">1</span>
+<p class="body c-primary">Reach the 60% conversion target</p>
+</div>
+<div class="row a-center bg-card fill keep" style="--gap:var(--space-16);padding:var(--space-24);border-radius:var(--radius-card)">
+<span class="badge">2</span>
+<p class="body c-primary fill">Decide which layout works best: single page or multi-page</p>
+</div>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-12)">
+<p class="table-header">Agreed with the product manager</p>
+<div class="row a-center bg-card fill keep" style="--gap:var(--space-16);padding:var(--space-24);border-radius:var(--radius-card)">
+<span class="badge">3</span>
+<p class="body c-primary fill">Make sign-up easy for everyone, on mobile and desktop</p>
+</div>
+<div class="row a-center bg-card fill keep" style="--gap:var(--space-16);padding:var(--space-24);border-radius:var(--radius-card)">
+<span class="badge">4</span>
+<p class="body c-primary fill">Keep only the questions the account really needs</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="testing-with-users" class="stack a-start" style="--gap:var(--space-64)">
+<div class="stack a-start fill" style="--gap:var(--space-40)">
+<div class="stack a-start fill" style="--gap:var(--space-24)">
+<h2 class="h2">Testing with users</h2>
+<p class="lead" style="width:720px;max-width:100%">I ran two unmoderated remote tests on UserZoom: 12 people in the first and 10 in the second, split equally between desktop and mobile and aged 18 to 59. Signing up isn’t specific to betting, but everyone we recruited already bet online, mostly on football and horse racing.</p>
+</div>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-40)">
+<div class="stack a-start fill" style="--gap:var(--space-24)">
+<h3 class="h3">Round 1: what people said vs what they did</h3>
+<p class="lead" style="width:720px;max-width:100%">Half the participants used the single page and half the old multi-page form. Every one of them rated it 7 out of 7 for ease, but the recordings told a different story.</p>
+</div>
+<div class="table-wrap" tabindex="0"><table class="tbl"><colgroup><col style="width:51.46%"><col style="width:48.54%"></colgroup><thead><tr><th scope="col" style="padding:0px 32px 12px 0">What we saw</th><th scope="col" style="padding:0px 0px 12px 0">What I recommended</th></tr></thead><tbody><tr><td style="padding:16px 32px 16px 0">Password rules didn’t show which ones had been met</td><td style="padding:16px 0px 16px 0">Show the rules clearly before people type</td></tr><tr><td style="padding:16px 32px 16px 0">10 of 12 picked a marketing option, not realising it was optional</td><td style="padding:16px 0px 16px 0">Say that preferences can be changed later in settings</td></tr><tr><td style="padding:16px 32px 16px 0">Only 3 of 12 noticed the progress bar</td><td style="padding:16px 0px 16px 0">Make it stand out</td></tr><tr><td style="padding:16px 32px 16px 0">3 of 6 people on the multi-page form were frustrated that autofill didn’t work</td><td style="padding:16px 0px 16px 0">Lean towards a single page, where autofill can fill every field at once</td></tr></tbody></table></div>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-40)">
+<div class="stack a-start fill" style="--gap:var(--space-24)">
+<h3 class="h3">Round 2: three competitors</h3>
+<p class="lead" style="width:720px;max-width:100%">This time, participants signed up on the live sites of three UK competitors, each built in a different way.</p>
+</div>
+<div class="row a-start fill cols-3" style="--gap:var(--grid-gutter)">
+<div class="stack a-start fill" style="--gap:var(--space-24)">
+<div class="stack a-start fill" style="--gap:2px">
+<h4 class="h4 fill">888 Sport</h4>
+<p class="body fill">Three steps, personal details first</p>
+</div>
+<div class="media fill"><img src="assets/img/registration/888-sport-screens.webp" srcset="assets/img/registration/888-sport-screens.webp 1x, assets/img/registration/888-sport-screens@2x.webp 2x" width="344" height="300" alt="888 Sport sign-up on mobile" loading="lazy" decoding="async"></div>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-24)">
+<div class="stack a-start fill" style="--gap:2px">
+<h4 class="h4 fill">Ladbrokes</h4>
+<p class="body fill">Three steps, account details first</p>
+</div>
+<div class="media fill"><img src="assets/img/registration/ladbrokes-screens.webp" srcset="assets/img/registration/ladbrokes-screens.webp 1x, assets/img/registration/ladbrokes-screens@2x.webp 2x" width="344" height="300" alt="Ladbrokes sign-up on mobile" loading="lazy" decoding="async"></div>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-24)">
+<div class="stack a-start fill" style="--gap:2px">
+<h4 class="h4 fill">BetUK</h4>
+<p class="body fill">Every question on one page</p>
+</div>
+<div class="media fill"><img src="assets/img/registration/betuk-screens.webp" srcset="assets/img/registration/betuk-screens.webp 1x, assets/img/registration/betuk-screens@2x.webp 2x" width="344" height="300" alt="BetUK sign-up on mobile" loading="lazy" decoding="async"></div>
+</div>
+</div>
+<div class="table-wrap" tabindex="0"><table class="tbl"><colgroup><col style="width:51.46%"><col style="width:48.54%"></colgroup><thead><tr><th scope="col" style="padding:0px 32px 12px 0">What we saw</th><th scope="col" style="padding:0px 0px 12px 0">What I recommended</th></tr></thead><tbody><tr><td style="padding:16px 32px 16px 0">888 Sport’s occupation question felt irrelevant</td><td style="padding:16px 0px 16px 0">Remove it from Tote’s flow</td></tr><tr><td style="padding:16px 32px 16px 0">888 Sport and Ladbrokes didn’t say what steps 2 and 3 were</td><td style="padding:16px 0px 16px 0">Name each step</td></tr><tr><td style="padding:16px 32px 16px 0">Ladbrokes told people on step 1 that they already had an account</td><td style="padding:16px 0px 16px 0">Put account details first</td></tr><tr><td style="padding:16px 32px 16px 0">BetUK’s single page felt quicker</td><td style="padding:16px 0px 16px 0">Keep a single page as an option and test it</td></tr></tbody></table></div>
+<p class="lead" style="width:720px;max-width:100%">People were split down the middle: 5 preferred a single page and 5 preferred steps. So I designed both layouts, and we A/B tested them to find out which worked better.</p>
+</div>
+</section>
+<section id="design-process" class="stack a-start" style="--gap:var(--space-40)">
+<div class="stack a-start fill" style="--gap:var(--space-24)">
+<h2 class="h2 fill">Design process</h2>
+<p class="lead" style="width:720px;max-width:100%">I started on paper, sketching three things: how to show progress, what goes in the header, and how people move between steps.</p>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-40)">
+<div class="row a-start fill cols-2" style="--gap:var(--grid-gutter)">
+<div class="stack a-start bg-card fixed stretch" style="--gap:var(--space-24);padding:var(--space-24);border-radius:var(--radius-container);--w:532px">
+<div class="stack a-start fill" style="--gap:var(--space-4)">
+<p class="card-title fill">Progress bars</p>
+<p class="table-body fill">Work for both layouts</p>
+</div>
+<div class="row a-start fill cols-3" style="--gap:var(--space-16)">
+<figure class="stack a-start fill" style="--gap:var(--space-12)"><div class="media fill"><img src="assets/img/registration/sketch-1-sketch-card.webp" srcset="assets/img/registration/sketch-1-sketch-card.webp 1x, assets/img/registration/sketch-1-sketch-card@2x.webp 2x" width="151" height="293" alt="Sketch of a progress bar" loading="lazy" decoding="async"></div>
+<figcaption class="caption c-secondary fill">Percentage bar on the single page, fixed to the top</figcaption></figure>
+<figure class="stack a-start fill" style="--gap:var(--space-12)"><div class="media fill"><img src="assets/img/registration/sketch-2-sketch-card.webp" srcset="assets/img/registration/sketch-2-sketch-card.webp 1x, assets/img/registration/sketch-2-sketch-card@2x.webp 2x" width="151" height="293" alt="Sketch of a progress bar" loading="lazy" decoding="async"></div>
+<figcaption class="caption c-secondary fill">Percentage bar on the multi-page form</figcaption></figure>
+<figure class="stack a-start fill" style="--gap:var(--space-12)"><div class="media fill"><img src="assets/img/registration/sketch-6-sketch-card.webp" srcset="assets/img/registration/sketch-6-sketch-card.webp 1x, assets/img/registration/sketch-6-sketch-card@2x.webp 2x" width="151" height="293" alt="Sketch of step indicators" loading="lazy" decoding="async"></div>
+<figcaption class="caption c-secondary fill">Subtle bar with no percentage, for either layout</figcaption></figure>
+</div>
+</div>
+<div class="stack a-start bg-card fixed stretch" style="--gap:var(--space-24);padding:var(--space-24);border-radius:var(--radius-container);--w:532px">
+<div class="stack a-start fill" style="--gap:var(--space-4)">
+<p class="card-title fill">Step indicators</p>
+<p class="table-body fill">Only for the multi-page form</p>
+</div>
+<div class="row a-start fill cols-3" style="--gap:var(--space-16)">
+<figure class="stack a-start fill" style="--gap:var(--space-12)"><div class="media fill"><img src="assets/img/registration/sketch-3-sketch-card.webp" srcset="assets/img/registration/sketch-3-sketch-card.webp 1x, assets/img/registration/sketch-3-sketch-card@2x.webp 2x" width="151" height="293" alt="Sketch of a progress bar" loading="lazy" decoding="async"></div>
+<figcaption class="caption c-secondary fill">Step bars with arrows</figcaption></figure>
+<figure class="stack a-start fill" style="--gap:var(--space-12)"><div class="media fill"><img src="assets/img/registration/sketch-4-sketch-card.webp" srcset="assets/img/registration/sketch-4-sketch-card.webp 1x, assets/img/registration/sketch-4-sketch-card@2x.webp 2x" width="151" height="293" alt="Sketch of step indicators" loading="lazy" decoding="async"></div>
+<figcaption class="caption c-secondary fill">Numbered circles</figcaption></figure>
+<figure class="stack a-start fill" style="--gap:var(--space-12)"><div class="media fill"><img src="assets/img/registration/sketch-5-sketch-card.webp" srcset="assets/img/registration/sketch-5-sketch-card.webp 1x, assets/img/registration/sketch-5-sketch-card@2x.webp 2x" width="151" height="293" alt="Sketch of step indicators" loading="lazy" decoding="async"></div>
+<figcaption class="caption c-secondary fill">Side step tracker</figcaption></figure>
+</div>
+</div>
+</div>
+<div class="row a-start fill cols-3" style="--gap:var(--grid-gutter)">
+<div class="stack a-start fill" style="--gap:var(--space-12)">
+<p class="card-title fill">Showing progress</p>
+<p class="body fill">The three-step form uses numbered circles, so people can see how many steps there are. The single page has no steps, so it uses a percentage bar fixed to the top that fills as people scroll.</p>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-12)">
+<p class="card-title fill">The header</p>
+<p class="body fill">Early sketches kept the Join and Log in buttons in the header. A Join button makes no sense while you’re already joining, so I replaced them with a close button to keep people focused. Returning customers can still log in from step 1.</p>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-12)">
+<p class="card-title fill">Moving between steps</p>
+<p class="body fill">I introduced labelled Back and Continue buttons rather than arrows. Arrows on their own are easy to misread, while a label says exactly what will happen.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="testing-the-redesigns" class="stack a-start" style="--gap:var(--space-32)">
+<div class="row j-between a-end fill cols-split">
+<div class="stack a-start fixed" style="--gap:var(--space-24);--w:626px">
+<h2 class="h2 fill">Testing the redesigns</h2>
+<p class="lead fill">The new three-step form and the new single page then went head to head in an A/B test on mobile web and desktop, with real traffic for four weeks. Both beat the 60% target, but the gap was too small to call. The product team, backed by the acquisition team, chose the three-step form and monitored it after launch.</p>
+</div>
+<div class="media fixed" style="--w:344px"><img src="assets/img/registration/conversion-vs-target-redesign-a-b-test.webp" srcset="assets/img/registration/conversion-vs-target-redesign-a-b-test.webp 1x, assets/img/registration/conversion-vs-target-redesign-a-b-test@2x.webp 2x" width="344" height="192" alt="Conversion vs target – redesign A/B test: A. New three-step; 61.49%; B. New single page; 60.94%; 60% target" loading="lazy" decoding="async"></div>
+</div>
+<div class="row a-start fill cols-split" style="--gap:var(--grid-gutter)">
+<div class="stack a-start bg-card fixed stretch" style="--gap:var(--space-32);padding:var(--space-32);border-radius:var(--radius-card);--w:720px">
+<div class="stack a-start fill" style="--gap:var(--space-4)">
+<p class="card-title">A. New three-step</p>
+<div class="stack a-start fill" style="--gap:var(--space-16)">
+<div class="row a-start fill cols-1" style="--gap:var(--space-16)">
+<p class="table-body fill">Three named steps: account, personal details and marketing.</p>
+</div>
+</div>
+</div>
+<div class="media fill"><img src="assets/img/registration/card-a-new-three-step-screens.webp" width="656" height="439" alt="The new three-step form: account, personal details and marketing" loading="lazy" decoding="async"></div>
+</div>
+<div class="stack a-start bg-card fixed stretch" style="--gap:var(--space-32);padding:var(--space-32);border-radius:var(--radius-card);--w:344px">
+<div class="stack a-start fill" style="--gap:var(--space-4)">
+<p class="card-title fill">B. New single page</p>
+<div class="stack a-start fill" style="--gap:var(--space-16)">
+<div class="row a-center fill keep" style="--gap:var(--space-16)">
+<p class="table-body fill">The same questions in the same order, on one page.</p>
+</div>
+</div>
+</div>
+<div class="media fixed" style="--w:183px"><img src="assets/img/registration/card-b-new-single-page-screens.webp" width="183" height="439" alt="The new single-page form" loading="lazy" decoding="async"></div>
+</div>
+</div>
+</section>
+<section id="what-shipped" class="stack a-start" style="--gap:var(--space-40)">
+<div class="stack a-start fill" style="--gap:var(--space-16);max-width:720px">
+<h2 class="h2">What shipped</h2>
+<p class="lead fill">The three-step form went live on mobile web and desktop. These are the three changes that came from the research.</p>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-64)">
+<div class="row a-start fill cols-2" style="--gap:var(--grid-gutter)">
+<div class="stack a-start fill" style="--gap:var(--space-12);padding:var(--space-24) 0 var(--space-24) 0;max-width:760px">
+<p class="card-title fill">Three named steps</p>
+<p class="body fill" style="max-width:648px">Account, personal details and marketing, each on its own screen. Numbered, labelled steps replace the progress bar that most people missed.</p>
+</div>
+<div class="media fixed" style="--w:532px"><img src="assets/img/registration/close-up-three-named-steps.webp" width="532" height="445" alt="Close-up of the three named steps in the form header" loading="lazy" decoding="async"></div>
+</div>
+<div class="row a-start fill cols-2" style="--gap:var(--grid-gutter)">
+<div class="stack a-start fill" style="--gap:var(--space-12);padding:var(--space-24) 0 var(--space-24) 0;max-width:760px">
+<p class="card-title fill">Account details first</p>
+<p class="body fill" style="max-width:648px">Email and password come first, so returning customers find out on step 1 that they already have an account, not step 6 as on the old form, and can log in from the same screen.</p>
+</div>
+<div class="stack a-center bg-card fixed" style="--gap:18px;padding:var(--space-24);border-radius:18px;--w:532px">
+<div class="media fill mockup"><img src="assets/img/registration/what-shipped-sc-iphone-14.webp" width="532" height="557" alt="The shipped form on mobile, with account details first" loading="lazy" decoding="async"></div>
+</div>
+</div>
+<div class="row a-start fill cols-2" style="--gap:var(--grid-gutter)">
+<div class="stack a-start fill" style="--gap:var(--space-12);padding:var(--space-24) 0 var(--space-24) 0;max-width:760px">
+<p class="card-title fill">Rules shown up front</p>
+<p class="body fill" style="max-width:648px">Password requirements sit under the field before people start typing, and each one ticks off as it’s met.</p>
+</div>
+<div class="media fixed" style="--w:532px"><img src="assets/img/registration/close-up-password-rules.webp" width="532" height="350" alt="Close-up of the password rules under the password field" loading="lazy" decoding="async"></div>
+</div>
+</div>
+</section>
+<section id="results" class="stack a-start" style="--gap:var(--space-40)">
+<div class="row j-between a-start fill cols-1">
+<div class="stack a-start fixed" style="--gap:var(--space-40);--w:720px">
+<div class="stack a-start fixed" style="--gap:var(--space-24);--w:626px">
+<h2 class="h2 fill">Results</h2>
+</div>
+</div>
+</div>
+<div class="row a-start fill cols-2" style="--gap:var(--grid-gutter)">
+<div class="stack a-start fill" style="--gap:var(--space-8)">
+<p class="big-stat">61.49%</p>
+<p class="body fill">Sign-up conversion with the three-step form in its four-week A/B test, past the 60% target. The new single page reached 60.94%, and the old forms 50.88% and 52.27%.</p>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-8)">
+<p class="big-stat">40s → 3s</p>
+<p class="body fill">Average time before returning customers find out they already have an account. With the old forms it was 40 seconds; after launch, Mixpanel showed 3.</p>
+</div>
+</div>
+</section>
+<section class="stack a-start" style="--gap:var(--space-64)">
+<hr>
+<div class="row a-start fill cols-split" style="--gap:var(--grid-gutter)">
+<h2 class="h2 fixed" style="--w:344px">Next steps</h2>
+<div class="prose"><p class="body fill">After launch, FullStory flagged rage clicks on the step circles: people tapped them to go back, and nothing happened. Making them clickable would be a low-effort quick win, so it’s the first thing to look at.</p><p class="body fill">The bigger opportunity is the 4 in 10 people who start signing up when they already have an account. The redesign tells them sooner, but it doesn’t stop them starting. The next step is to find out why they end up on the sign-up form instead of logging in.</p></div>
+</div>
+<hr>
+<div id="what-i-learned" class="row a-start fill cols-split" style="--gap:var(--grid-gutter)">
+<h2 class="h2 fixed" style="--w:344px">What I learned</h2>
+<div class="prose"><p class="body fill">Ratings don’t show you where people struggle. Everyone rated the old forms 7 out of 7, but the recordings showed exactly where they fell short. Since then, I always watch the recordings rather than relying on ratings.</p><p class="body fill">It was also my first time reviewing a build against my designs, and I learned to talk to developers in their terms.</p></div>
+</div>
+<hr>
+<div class="row a-start fill cols-split" style="--gap:var(--grid-gutter)">
+<h2 class="h2 fixed" style="--w:344px">What I’d do differently</h2>
+<p class="body fill">In the competitor test, participants signed up on live sites, so I asked them to use made-up details and stop before the final button. Some went ahead anyway. Next time I’d make that rule its own step and check it was understood before they started.</p>
+</div>
+<hr>
+</section>
+<section class="stack a-start" style="--gap:var(--space-24)">
+<h2 class="h2">Want to talk about this project?</h2>
+<p class="body c-primary fill" style="max-width:648px">I’m happy to walk you through the research and the final design. My contact details are below.</p>
+</section>
+<section class="stack a-start" style="--gap:var(--space-48);padding:0 0 var(--space-80) 0">
+<hr>
+<div class="row a-start fill cols-2" style="--gap:var(--grid-gutter)">
+<a class="proj-link prev" href="stayers-club.html"><span class="eyebrow">Previous project</span><span class="ui c-primary"><span aria-hidden=true>←</span> Making Stayers Club progress visible</span></a>
+<a class="proj-link next" href="iberia.html"><span class="eyebrow">Next project</span><span class="ui c-primary">Rethinking multi-city booking for Iberia <span aria-hidden=true>→</span></span></a>
+</div>
+</section>
+  </main>
+</div>
+<footer class="site-footer" id="contact">
+  <div class="container">
+    <ul class="contact-list">
+      <li><img class="footer-icon" src="assets/img/shared/footer-email-address.webp" srcset="assets/img/shared/footer-email-address.webp 1x, assets/img/shared/footer-email-address@2x.webp 2x" width="88" height="88" alt="" loading="lazy" decoding="async"><span class="caption c-inverse-muted">Email address</span><a class="card-title c-inverse" href="mailto:raquelriquelmeperez@gmail.com">raquelriquelmeperez@gmail.com</a></li>
+      <li><img class="footer-icon" src="assets/img/shared/footer-location.webp" srcset="assets/img/shared/footer-location.webp 1x, assets/img/shared/footer-location@2x.webp 2x" width="88" height="88" alt="" loading="lazy" decoding="async"><span class="caption c-inverse-muted">Location</span><span class="card-title c-inverse">El Campello, Alicante</span></li>
+      <li><img class="footer-icon" src="assets/img/shared/footer-phone.webp" srcset="assets/img/shared/footer-phone.webp 1x, assets/img/shared/footer-phone@2x.webp 2x" width="88" height="88" alt="" loading="lazy" decoding="async"><span class="caption c-inverse-muted">Phone</span><a class="card-title c-inverse" href="tel:+447864625064">+44 7864625064</a></li>
+    </ul>
+    <div class="footer-bar">
+      <nav aria-label="Footer"><ul class="footer-nav"><li><a href="index.html">Home</a></li><li><a href="index.html#case-studies">Projects</a></li><li><a href="index.html#about">About me</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+      <p class="footer-logo"><span class="footer-name">Raquel Riquelme Pérez</span><span class="caption">UX/UI Designer</span></p>
+      <p class="caption c-inverse-muted">© 2026 Raquel Riquelme Pérez</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

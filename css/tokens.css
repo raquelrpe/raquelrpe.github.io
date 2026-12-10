@@ -1,0 +1,81 @@
+/* Design tokens, copied from the Figma variables (collections Colour, Spacing, Radius)
+   and local text styles. Change a value here and it changes everywhere.
+   Source of truth: Figma file "Portfolio" > page "Portfolio" > frame "DS". */
+
+@font-face {
+  font-family: "Inter";
+  src: url("../assets/fonts/InterVariable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("../assets/fonts/InterVariable-Italic.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+:root {
+  /* Colour */
+  --text-primary: #1a1a1a;
+  --text-secondary: #4a4a4a;
+  --text-tertiary: #6b6b6b;
+  --text-inverse: #ffffff;
+  --background-page: #ffffff;
+  --background-card: #f7f8f9;
+  --background-warm: #fbf6f1;
+  --background-salmon: #f7ede2;
+  --background-green: #d7d7c6;
+  --background-inverse: #1a1a1a;
+  --stroke-default: #e5e5e5;
+  --stroke-green: #d7d7c6;
+  --button-primary-default: var(--text-primary);
+  --button-primary-hover: #3a3a3a;
+  --button-primary-pressed: #000000;
+  --focus-ring: #1a1a1a;
+
+  /* Spacing primitives */
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-40: 40px;
+  --space-48: 48px;
+  --space-64: 64px;
+  --space-80: 80px;
+  --space-112: 112px;
+
+  /* Layout tokens */
+  --section-gap: var(--space-112);
+  --divider-gap: var(--space-64);
+  --header-to-content: var(--space-40);
+  --grid-gutter: var(--space-32);
+  --card-padding: var(--space-32);
+  --heading-to-lead: var(--space-24);
+  --stack-md: var(--space-16);
+  --stack-sm: var(--space-8);
+  --reading-column: 720px;
+  --content-width: 1096px;   /* 12 columns x 62px + 11 x 32px gutters */
+  --page-width: 1320px;      /* nav, footer, case study side menu + content */
+  --page-margin: 24px;
+
+  /* Grid per breakpoint (Figma defines desktop only; tablet and phone agreed 10 Dec 2026)
+     Desktop >= 1100px: 12 columns, 32px gutters, 1096px content
+     Tablet 600-1099px: 8 columns, 24px gutters, 32px margins
+     Phone < 600px:     4 columns, 16px gutters, 20px margins */
+
+  /* Radius */
+  --radius-button: 12px;
+  --radius-card: 16px;
+  --radius-container: 24px;
+  --radius-full: 999px;
+
+  /* Type */
+  --font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (max-width: 1099px) { :root { --grid-gutter: var(--space-24); --page-margin: 32px; } }
+@media (max-width: 599px)  { :root { --grid-gutter: var(--space-16); --page-margin: 20px; } }

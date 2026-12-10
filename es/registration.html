@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rediseñar el formulario de registro de Tote · Raquel Riquelme Pérez, Diseñadora UX/UI</title>
+<meta name="description" content="La conversión del registro pasó del 52% al 61%, por encima del objetivo del 60%.">
+<link rel="canonical" href="https://raquelrpe.github.io/es/registration.html">
+<link rel="alternate" hreflang="en" href="https://raquelrpe.github.io/registration.html">
+<link rel="alternate" hreflang="es" href="https://raquelrpe.github.io/es/registration.html">
+<link rel="alternate" hreflang="x-default" href="https://raquelrpe.github.io/registration.html">
+<link rel="preload" href="../assets/fonts/InterVariable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/tokens.css">
+<link rel="stylesheet" href="../css/site.css">
+<script src="../js/site.js" defer></script>
+</head>
+<body class="case-study">
+<a class="skip-link" href="#main">Saltar al contenido</a>
+<header class="site-header">
+  <div class="container nav-bar">
+    <nav aria-label="Principal"><ul class="nav-links"><li><a href="index.html">Inicio</a></li><li><a href="index.html#case-studies">Proyectos</a></li><li><a href="index.html#about">Sobre mí</a></li><li><a href="#contact">Contacto</a></li></ul></nav>
+    <div class="nav-actions">
+      <div class="lang-switch"><a class="lang-opt" href="../registration.html" hreflang="en" lang="en" aria-label="English">EN</a><span class="lang-div" aria-hidden="true"></span><span class="lang-opt" aria-current="true" lang="es"><abbr title="Español" aria-label="Español">ES</abbr></span></div>
+      <a class="icon-btn" href="https://www.linkedin.com/in/rriquelmeperez" target="_blank" rel="noopener" aria-label="LinkedIn (se abre en una pestaña nueva)"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a>
+      <a class="icon-btn cv-btn" href="../cv/Raquel_Riquelme_CV_ES.pdf" target="_blank" rel="noopener">CV<span class="sr-only"> (PDF) (se abre en una pestaña nueva)</span></a>
+    </div>
+  </div>
+</header>
+<div class="container cs-layout">
+  <aside class="cs-side">
+    <a class="back-link ui" href="index.html"><span aria-hidden="true">←</span> Volver</a>
+    <details class="toc" open>
+      <summary class="ui">En esta página</summary>
+      <nav aria-label="Secciones"><ul><li><a href="#resumen">Resumen</a></li><li><a href="#impacto">Impacto</a></li><li><a href="#punto-de-partida">Punto de partida</a></li><li><a href="#tests-con-usuarios">Tests con usuarios</a></li><li><a href="#proceso-de-diseno">Proceso de diseño</a></li><li><a href="#test-de-los-redisenos">Test de los rediseños</a></li><li><a href="#que-se-lanzo">Qué se lanzó</a></li><li><a href="#resultados">Resultados</a></li><li><a href="#que-aprendi">Qué aprendí</a></li></ul></nav>
+    </details>
+  </aside>
+  <main id="main" class="cs-main">
+<header class="cs-hero"><div class="stack a-start" style="--gap:var(--space-80)">
+<div class="stack a-start fill" style="--gap:var(--space-64)">
+<div class="stack a-start fill" style="--gap:var(--space-16)">
+<h1 class="h1 fill">Rediseñar el formulario de registro de Tote</h1>
+<p class="hero-sub" style="width:720px;max-width:100%">La conversión del registro pasó del 52% al 61%, por encima del objetivo del 60%.</p>
+</div>
+<dl class="meta"><div><dt>Rol</dt><dd>Diseñadora UX júnior</dd></div><div><dt>Equipo</dt><dd>UX, Producto, Desarrollo, BI, Captación</dd></div><div><dt>Herramientas</dt><dd>Figma, UserZoom, FullStory, Mixpanel</dd></div><div><dt>Fechas</dt><dd>2022</dd></div></dl>
+</div>
+<div class="stack a-center bg-card fill" style="--gap:var(--space-24);padding:var(--space-32);border-radius:var(--radius-container)">
+<div class="media fill mockup"><img src="../assets/img/registration/hero-visual-games-iphone-14.webp" width="1096" height="728" alt="El formulario de registro rediseñado en móvil, paso 1 de 3: datos de la cuenta" loading="lazy" decoding="async"></div>
+<p class="ghost-wrap"><a href="https://www.figma.com/proto/x3U4Y4Mcx1Mk4Ph4OQ8BjZ/Iberia?node-id=46-41425&amp;viewport=431%2C1684%2C0.2&amp;t=GdMYnDOkY4IMUJoB-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;starting-point-node-id=46%3A41425&amp;show-proto-sidebar=1&amp;page-id=39%3A37454" target="_blank" rel="noopener" class="ghost"><span class="ghost-label">Ver el prototipo (móvil)</span><span class="sr-only"> (se abre en una pestaña nueva)</span><svg class="ghost-arrow" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M1.33 8c0-.3.23-.55.52-.59l.08-.01h12.13c.33 0 .6.27.6.6 0 .3-.22.55-.52.59l-.08.01H1.94a.6.6 0 0 1-.6-.6Z"/><path fill="currentColor" d="M8.74 3.68a.58.58 0 0 1 0-.84.62.62 0 0 1 .79-.06l.07.06 4.89 4.74c.22.21.24.54.06.77l-.06.07-4.89 4.74a.62.62 0 0 1-.86 0 .58.58 0 0 1-.06-.77l.06-.07L13.2 8 8.74 3.68Z"/></svg></a> <span class="ghost-sep" aria-hidden="true">·</span> <a href="https://www.figma.com/proto/K3YTXpetnrMORddYgkMBvy/Porftolio?node-id=876-325&amp;t=7zqpwOPJHHXpMALP-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=876%3A2&amp;starting-point-node-id=876%3A325&amp;hotspot-hints=0" target="_blank" rel="noopener" class="ghost"><span class="ghost-label">Ver el prototipo (escritorio)</span><span class="sr-only"> (se abre en una pestaña nueva)</span><svg class="ghost-arrow" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M1.33 8c0-.3.23-.55.52-.59l.08-.01h12.13c.33 0 .6.27.6.6 0 .3-.22.55-.52.59l-.08.01H1.94a.6.6 0 0 1-.6-.6Z"/><path fill="currentColor" d="M8.74 3.68a.58.58 0 0 1 0-.84.62.62 0 0 1 .79-.06l.07.06 4.89 4.74c.22.21.24.54.06.77l-.06.07-4.89 4.74a.62.62 0 0 1-.86 0 .58.58 0 0 1-.06-.77l.06-.07L13.2 8 8.74 3.68Z"/></svg></a></p>
+</div>
+</div></header>
+<section id="resumen" class="stack a-start" style="--gap:var(--space-64)">
+<div class="row a-start fill cols-split" style="--gap:var(--grid-gutter)">
+<h2 class="h2 fixed" style="--w:344px">El reto</h2>
+<p class="body c-primary fill">Había dos formularios de registro en producción, y cada uno se mostraba a la mitad de los nuevos visitantes: uno de varias páginas, con una pregunta por pantalla, y otro de una sola página. El de una página convertía algo mejor, pero los dos estaban muy por debajo del objetivo del 60%. Junto con quien lideraba el diseño UX, escribí los guiones de test, analicé los resultados y diseñé los nuevos formularios.</p>
+</div>
+<hr>
+<div class="row a-start fill cols-split" style="--gap:var(--grid-gutter)">
+<h2 class="h2 fixed" style="--w:344px">La solución</h2>
+<p class="body c-primary fill">Rediseñé los dos formularios con los datos de la cuenta primero, para que quien ya tiene cuenta lo descubra enseguida. Los requisitos de la contraseña aparecen ahora antes de empezar a escribir. Después hicimos un test A/B de una sola página frente a tres pasos cortos, y se lanzó el formulario de tres pasos.</p>
+</div>
+<hr>
+<div id="impacto" class="row a-start fill cols-split" style="--gap:var(--grid-gutter)">
+<h2 class="h2 fixed" style="--w:344px">Impacto</h2>
+<div class="grid a-start bg-page fill" style="border-radius:var(--radius-container);--cols:2;--row-gap:40px">
+<div class="stack j-center a-start fill" style="--gap:var(--space-8)">
+<p class="big-stat">61,49%</p>
+<p class="stat-label fill">Conversión del registro con el formulario de tres pasos, frente al 52,27% anterior y por encima del objetivo del 60%</p>
+</div>
+<div class="stack j-center a-start fill" style="--gap:var(--space-8)">
+<p class="big-stat">40 → 3 s</p>
+<p class="stat-label fill">Tiempo medio hasta que quien ya tiene cuenta lo descubre</p>
+</div>
+</div>
+</div>
+<hr>
+<hr>
+</section>
+<section id="punto-de-partida" class="stack j-end a-start" style="--gap:var(--space-32)">
+<div class="row j-between a-end fill cols-split">
+<div class="stack a-start fixed" style="--gap:var(--space-24);--w:626px">
+<h2 class="h2 fill">Punto de partida</h2>
+<p class="lead fill" style="max-width:760px">Cuando empezó el proyecto, un formulario de varias páginas y otro de una sola página llevaban dos semanas en un test A/B en web móvil y escritorio. Con cualquiera de los dos, solo terminaba el registro aproximadamente la mitad de quienes lo empezaban, muy lejos del objetivo del 60% del equipo de captación.</p>
+</div>
+<div class="media fixed" style="--w:344px"><img src="../assets/img/registration/es/conversion-vs-target.webp" srcset="../assets/img/registration/es/conversion-vs-target.webp 1x, ../assets/img/registration/es/conversion-vs-target@2x.webp 2x" width="344" height="216" alt="Conversion vs target: A. Varias páginas; 50,88%; B. Una sola página; 52,27%; Objetivo: 60%" loading="lazy" decoding="async"></div>
+</div>
+<div class="row a-start fill cols-split" style="--gap:var(--grid-gutter)">
+<div class="stack a-start bg-card fill" style="--gap:var(--space-32);padding:var(--space-32);border-radius:var(--radius-card)"><div class="stack a-start fill" style="--gap:var(--space-4)">
+<p class="card-title fill">A. Varias páginas</p>
+<p class="table-body fill">Una pregunta por pantalla, en 10 pantallas.</p>
+</div>
+<div class="overlay"><img src="../assets/img/registration/card-a-old-multi-page-media.webp" srcset="../assets/img/registration/card-a-old-multi-page-media.webp 1x, ../assets/img/registration/card-a-old-multi-page-media@2x.webp 2x" width="688" height="397" alt="El antiguo formulario de varias páginas: una pregunta por pantalla" loading="lazy" decoding="async"><span class="badge badge-abs" style="left:66.93%;top:1.76%"></span></div></div>
+<div class="stack a-start bg-card fixed stretch" style="--gap:var(--space-32);padding:var(--space-32);border-radius:var(--radius-card);--w:344px">
+<div class="stack a-start fill" style="--gap:var(--space-4)">
+<p class="card-title fill">B. Una sola página</p>
+<p class="table-body fill">Todas las preguntas en una página, por secciones.</p>
+</div>
+<div class="media"><img src="../assets/img/registration/card-b-old-single-page-screen.webp" srcset="../assets/img/registration/card-b-old-single-page-screen.webp 1x, ../assets/img/registration/card-b-old-single-page-screen@2x.webp 2x" width="183" height="394" alt="El antiguo formulario de una sola página" loading="lazy" decoding="async"></div>
+</div>
+</div>
+<p class="lead" style="width:720px;max-width:100%">Los datos internos de la empresa mostraban un segundo problema: muchas personas que se registraban ya tenían cuenta y solo lo descubrían a mitad del proceso.</p>
+<div class="row a-start bg-page fill cols-2" style="--gap:var(--grid-gutter);border-radius:var(--radius-container)">
+<div class="stack a-start fixed stretch" style="--gap:var(--space-8);--w:344px">
+<p class="big-stat">4/10</p>
+<p class="stat-label fill">Personas que empezaban el registro y ya tenían cuenta</p>
+</div>
+<div class="stack a-start fixed" style="--gap:var(--space-8);--w:344px">
+<p class="big-stat">40 s</p>
+<p class="stat-label fill">De media, hasta que quien ya tenía cuenta lo descubría</p>
+</div>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-16);padding:var(--space-40) 0 0 0">
+<h3 class="h4">Goals</h3>
+<div class="row a-start fill cols-2" style="--gap:var(--grid-gutter)">
+<div class="stack a-start fill" style="--gap:var(--space-12)">
+<p class="table-header">Del briefing</p>
+<div class="row a-center bg-card fill keep" style="--gap:var(--space-16);padding:var(--space-24);border-radius:var(--radius-card)">
+<span class="badge">1</span>
+<p class="body c-primary">Alcanzar el objetivo de conversión del 60%</p>
+</div>
+<div class="row a-center bg-card fill keep" style="--gap:var(--space-16);padding:var(--space-24);border-radius:var(--radius-card)">
+<span class="badge">2</span>
+<p class="body c-primary fill">Decidir qué formato funciona mejor: una sola página o varias</p>
+</div>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-12)">
+<p class="table-header">Acordados con el product manager</p>
+<div class="row a-center bg-card fill keep" style="--gap:var(--space-16);padding:var(--space-24);border-radius:var(--radius-card)">
+<span class="badge">3</span>
+<p class="body c-primary fill">Que registrarse sea fácil para todos, en móvil y escritorio</p>
+</div>
+<div class="row a-center bg-card fill keep" style="--gap:var(--space-16);padding:var(--space-24);border-radius:var(--radius-card)">
+<span class="badge">4</span>
+<p class="body c-primary fill">Mantener solo las preguntas que la cuenta necesita de verdad</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="tests-con-usuarios" class="stack a-start" style="--gap:var(--space-64)">
+<div class="stack a-start fill" style="--gap:var(--space-40)">
+<div class="stack a-start fill" style="--gap:var(--space-24)">
+<h2 class="h2">Tests con usuarios</h2>
+<p class="lead" style="width:720px;max-width:100%">Hice dos tests remotos no moderados en UserZoom: 12 personas en el primero y 10 en el segundo, repartidas a partes iguales entre escritorio y móvil, de 18 a 59 años. Registrarse no es algo exclusivo de las apuestas, pero todas las personas que reclutamos ya apostaban online, sobre todo en fútbol y carreras de caballos.</p>
+</div>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-40)">
+<div class="stack a-start fill" style="--gap:var(--space-24)">
+<h3 class="h3">Ronda 1: lo que decían frente a lo que hacían</h3>
+<p class="lead" style="width:720px;max-width:100%">La mitad de los participantes usó la versión de una página y la otra mitad, el antiguo formulario de varias páginas. Todos le dieron un 7 sobre 7 en facilidad, pero las grabaciones contaban otra historia.</p>
+</div>
+<div class="table-wrap" tabindex="0"><table class="tbl"><colgroup><col style="width:51.46%"><col style="width:48.54%"></colgroup><thead><tr><th scope="col" style="padding:0px 32px 12px 0">Qué vimos</th><th scope="col" style="padding:0px 0px 12px 0">Qué recomendé</th></tr></thead><tbody><tr><td style="padding:16px 32px 16px 0">Los requisitos de la contraseña no indicaban cuáles se cumplían</td><td style="padding:16px 0px 16px 0">Mostrar los requisitos con claridad antes de escribir</td></tr><tr><td style="padding:16px 32px 16px 0">10 de 12 eligieron una opción de marketing sin darse cuenta de que era opcional</td><td style="padding:16px 0px 16px 0">Indicar que las preferencias se pueden cambiar después en los ajustes</td></tr><tr><td style="padding:16px 32px 16px 0">Solo 3 de 12 vieron la barra de progreso</td><td style="padding:16px 0px 16px 0">Hacerla más visible</td></tr><tr><td style="padding:16px 32px 16px 0">A 3 de 6 personas del formulario de varias páginas les frustró que no funcionara el autocompletado</td><td style="padding:16px 0px 16px 0">Inclinarse por una sola página, donde el autocompletado rellena todos los campos a la vez</td></tr></tbody></table></div>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-40)">
+<div class="stack a-start fill" style="--gap:var(--space-24)">
+<h3 class="h3">Ronda 2: tres competidores</h3>
+<p class="lead" style="width:720px;max-width:100%">Esta vez, los participantes se registraron en las webs reales de tres competidores británicos, cada una planteada de forma distinta.</p>
+</div>
+<div class="row a-start fill cols-3" style="--gap:var(--grid-gutter)">
+<div class="stack a-start fill" style="--gap:var(--space-24)">
+<div class="stack a-start fill" style="--gap:2px">
+<h4 class="h4 fill">888 Sport</h4>
+<p class="body fill">Tres pasos, datos personales primero</p>
+</div>
+<div class="media fill"><img src="../assets/img/registration/888-sport-screens.webp" srcset="../assets/img/registration/888-sport-screens.webp 1x, ../assets/img/registration/888-sport-screens@2x.webp 2x" width="344" height="300" alt="Registro de 888 Sport en móvil" loading="lazy" decoding="async"></div>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-24)">
+<div class="stack a-start fill" style="--gap:2px">
+<h4 class="h4 fill">Ladbrokes</h4>
+<p class="body fill">Tres pasos, datos de la cuenta primero</p>
+</div>
+<div class="media fill"><img src="../assets/img/registration/ladbrokes-screens.webp" srcset="../assets/img/registration/ladbrokes-screens.webp 1x, ../assets/img/registration/ladbrokes-screens@2x.webp 2x" width="344" height="300" alt="Registro de Ladbrokes en móvil" loading="lazy" decoding="async"></div>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-24)">
+<div class="stack a-start fill" style="--gap:2px">
+<h4 class="h4 fill">BetUK</h4>
+<p class="body fill">Todas las preguntas en una página</p>
+</div>
+<div class="media fill"><img src="../assets/img/registration/betuk-screens.webp" srcset="../assets/img/registration/betuk-screens.webp 1x, ../assets/img/registration/betuk-screens@2x.webp 2x" width="344" height="300" alt="Registro de BetUK en móvil" loading="lazy" decoding="async"></div>
+</div>
+</div>
+<div class="table-wrap" tabindex="0"><table class="tbl"><colgroup><col style="width:51.46%"><col style="width:48.54%"></colgroup><thead><tr><th scope="col" style="padding:0px 32px 12px 0">Qué vimos</th><th scope="col" style="padding:0px 0px 12px 0">Qué recomendé</th></tr></thead><tbody><tr><td style="padding:16px 32px 16px 0">La pregunta sobre la profesión de 888 Sport parecía irrelevante</td><td style="padding:16px 0px 16px 0">Quitarla del flujo de Tote</td></tr><tr><td style="padding:16px 32px 16px 0">888 Sport y Ladbrokes no decían qué eran los pasos 2 y 3</td><td style="padding:16px 0px 16px 0">Poner nombre a cada paso</td></tr><tr><td style="padding:16px 32px 16px 0">Ladbrokes avisaba en el paso 1 de que ya tenías cuenta</td><td style="padding:16px 0px 16px 0">Poner primero los datos de la cuenta</td></tr><tr><td style="padding:16px 32px 16px 0">La página única de BetUK parecía más rápida</td><td style="padding:16px 0px 16px 0">Mantener la página única como opción y testearla</td></tr></tbody></table></div>
+<p class="lead" style="width:720px;max-width:100%">Las opiniones se dividieron por la mitad: 5 preferían una sola página y 5, pasos. Así que diseñé los dos formatos e hicimos un test A/B para ver cuál funcionaba mejor.</p>
+</div>
+</section>
+<section id="proceso-de-diseno" class="stack a-start" style="--gap:var(--space-40)">
+<div class="stack a-start fill" style="--gap:var(--space-24)">
+<h2 class="h2 fill">Proceso de diseño</h2>
+<p class="lead" style="width:720px;max-width:100%">Empecé en papel, con bocetos de tres cosas: cómo mostrar el progreso, qué va en la cabecera y cómo se pasa de un paso a otro.</p>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-40)">
+<div class="row a-start fill cols-2" style="--gap:var(--grid-gutter)">
+<div class="stack a-start bg-card fixed stretch" style="--gap:var(--space-24);padding:var(--space-24);border-radius:var(--radius-container);--w:532px">
+<div class="stack a-start fill" style="--gap:var(--space-4)">
+<p class="card-title fill">Barras de progreso</p>
+<p class="table-body fill">Sirven para los dos formatos</p>
+</div>
+<div class="row a-start fill cols-3" style="--gap:var(--space-16)">
+<figure class="stack a-start fill" style="--gap:var(--space-12)"><div class="media fill"><img src="../assets/img/registration/sketch-1-sketch-card.webp" srcset="../assets/img/registration/sketch-1-sketch-card.webp 1x, ../assets/img/registration/sketch-1-sketch-card@2x.webp 2x" width="151" height="293" alt="Boceto de una barra de progreso" loading="lazy" decoding="async"></div>
+<figcaption class="caption c-secondary fill">Barra de porcentaje fija arriba, en la página única</figcaption></figure>
+<figure class="stack a-start fill" style="--gap:var(--space-12)"><div class="media fill"><img src="../assets/img/registration/sketch-2-sketch-card.webp" srcset="../assets/img/registration/sketch-2-sketch-card.webp 1x, ../assets/img/registration/sketch-2-sketch-card@2x.webp 2x" width="151" height="293" alt="Boceto de una barra de progreso" loading="lazy" decoding="async"></div>
+<figcaption class="caption c-secondary fill">Barra de porcentaje en el formulario de varias páginas</figcaption></figure>
+<figure class="stack a-start fill" style="--gap:var(--space-12)"><div class="media fill"><img src="../assets/img/registration/sketch-6-sketch-card.webp" srcset="../assets/img/registration/sketch-6-sketch-card.webp 1x, ../assets/img/registration/sketch-6-sketch-card@2x.webp 2x" width="151" height="293" alt="Boceto de indicadores de pasos" loading="lazy" decoding="async"></div>
+<figcaption class="caption c-secondary fill">Barra discreta sin porcentaje, para cualquiera de los dos</figcaption></figure>
+</div>
+</div>
+<div class="stack a-start bg-card fixed stretch" style="--gap:var(--space-24);padding:var(--space-24);border-radius:var(--radius-container);--w:532px">
+<div class="stack a-start fill" style="--gap:var(--space-4)">
+<p class="card-title fill">Indicadores de pasos</p>
+<p class="table-body fill">Solo para el formulario de varias páginas</p>
+</div>
+<div class="row a-start fill cols-3" style="--gap:var(--space-16)">
+<figure class="stack a-start fill" style="--gap:var(--space-12)"><div class="media fill"><img src="../assets/img/registration/sketch-3-sketch-card.webp" srcset="../assets/img/registration/sketch-3-sketch-card.webp 1x, ../assets/img/registration/sketch-3-sketch-card@2x.webp 2x" width="151" height="293" alt="Boceto de una barra de progreso" loading="lazy" decoding="async"></div>
+<figcaption class="caption c-secondary fill">Barras de pasos con flechas</figcaption></figure>
+<figure class="stack a-start fill" style="--gap:var(--space-12)"><div class="media fill"><img src="../assets/img/registration/sketch-4-sketch-card.webp" srcset="../assets/img/registration/sketch-4-sketch-card.webp 1x, ../assets/img/registration/sketch-4-sketch-card@2x.webp 2x" width="151" height="293" alt="Boceto de indicadores de pasos" loading="lazy" decoding="async"></div>
+<figcaption class="caption c-secondary fill">Círculos numerados</figcaption></figure>
+<figure class="stack a-start fill" style="--gap:var(--space-12)"><div class="media fill"><img src="../assets/img/registration/sketch-5-sketch-card.webp" srcset="../assets/img/registration/sketch-5-sketch-card.webp 1x, ../assets/img/registration/sketch-5-sketch-card@2x.webp 2x" width="151" height="293" alt="Boceto de indicadores de pasos" loading="lazy" decoding="async"></div>
+<figcaption class="caption c-secondary fill">Indicador de pasos lateral</figcaption></figure>
+</div>
+</div>
+</div>
+<div class="row a-start fill cols-3" style="--gap:var(--grid-gutter)">
+<div class="stack a-start fill" style="--gap:var(--space-12)">
+<p class="card-title fill">Mostrar el progreso</p>
+<p class="body fill">El formulario de tres pasos usa círculos numerados para que se vea cuántos pasos hay. La página única no tiene pasos, así que usa una barra de porcentaje fija arriba que se llena al hacer scroll.</p>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-12)">
+<p class="card-title fill">La cabecera</p>
+<p class="body fill">Los primeros bocetos mantenían los botones «Join» y «Log in» en la cabecera. Un botón para registrarse no tiene sentido cuando ya te estás registrando, así que los sustituí por un botón de cerrar para que nadie se distraiga. Quien ya tiene cuenta puede iniciar sesión desde el paso 1.</p>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-12)">
+<p class="card-title fill">Pasar de un paso a otro</p>
+<p class="body fill">Añadí botones con texto, «Back» y «Continue», en lugar de flechas. Una flecha sola se malinterpreta con facilidad; un texto dice exactamente qué va a pasar.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="test-de-los-redisenos" class="stack a-start" style="--gap:var(--space-32)">
+<div class="row j-between a-end fill cols-split">
+<div class="stack a-start fixed" style="--gap:var(--space-24);--w:626px">
+<h2 class="h2 fill">Test de los rediseños</h2>
+<p class="lead fill">Después, el nuevo formulario de tres pasos y la nueva página única se enfrentaron en un test A/B en web móvil y escritorio, con tráfico real durante cuatro semanas. Los dos superaron el objetivo del 60%, pero la diferencia era demasiado pequeña para elegir un ganador. El equipo de producto, con el respaldo del de captación, eligió el formulario de tres pasos y lo monitorizó tras el lanzamiento.</p>
+</div>
+<div class="media fixed" style="--w:344px"><img src="../assets/img/registration/es/conversion-vs-target-redesign-a-b-test.webp" srcset="../assets/img/registration/es/conversion-vs-target-redesign-a-b-test.webp 1x, ../assets/img/registration/es/conversion-vs-target-redesign-a-b-test@2x.webp 2x" width="344" height="192" alt="Conversion vs target – redesign A/B test: A. Nuevo, de tres pasos; 61,49%; B. Nueva página única; 60,94%; Objetivo: 60%" loading="lazy" decoding="async"></div>
+</div>
+<div class="row a-start fill cols-split" style="--gap:var(--grid-gutter)">
+<div class="stack a-start bg-card fixed stretch" style="--gap:var(--space-32);padding:var(--space-32);border-radius:var(--radius-card);--w:720px">
+<div class="stack a-start fill" style="--gap:var(--space-4)">
+<p class="card-title">A. Nuevo, de tres pasos</p>
+<div class="stack a-start fill" style="--gap:var(--space-16)">
+<div class="row a-start fill cols-1" style="--gap:var(--space-16)">
+<p class="table-body fill">Tres pasos con nombre: cuenta, datos personales y marketing.</p>
+</div>
+</div>
+</div>
+<div class="media fill"><img src="../assets/img/registration/card-a-new-three-step-screens.webp" width="656" height="439" alt="El nuevo formulario de tres pasos: cuenta, datos personales y marketing" loading="lazy" decoding="async"></div>
+</div>
+<div class="stack a-start bg-card fixed stretch" style="--gap:var(--space-32);padding:var(--space-32);border-radius:var(--radius-card);--w:344px">
+<div class="stack a-start fill" style="--gap:var(--space-4)">
+<p class="card-title fill">B. Nueva página única</p>
+<div class="stack a-start fill" style="--gap:var(--space-16)">
+<div class="row a-center fill keep" style="--gap:var(--space-16)">
+<p class="table-body fill">Las mismas preguntas en el mismo orden, en una página.</p>
+</div>
+</div>
+</div>
+<div class="media fixed" style="--w:183px"><img src="../assets/img/registration/card-b-new-single-page-screens.webp" width="183" height="439" alt="El nuevo formulario de una sola página" loading="lazy" decoding="async"></div>
+</div>
+</div>
+</section>
+<section id="que-se-lanzo" class="stack a-start" style="--gap:var(--space-40)">
+<div class="stack a-start fill" style="--gap:var(--space-16);max-width:720px">
+<h2 class="h2">Qué se lanzó</h2>
+<p class="lead fill">El formulario de tres pasos se lanzó en web móvil y escritorio. Estos son los tres cambios que salieron de la investigación.</p>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-64)">
+<div class="row a-start fill cols-2" style="--gap:var(--grid-gutter)">
+<div class="stack a-start fill" style="--gap:var(--space-12);padding:var(--space-24) 0 var(--space-24) 0;max-width:760px">
+<p class="card-title fill">Tres pasos con nombre</p>
+<p class="body fill" style="max-width:648px">Cuenta, datos personales y marketing, cada uno en su pantalla. Los pasos numerados y con nombre sustituyen a la barra de progreso que la mayoría no veía.</p>
+</div>
+<div class="media fixed" style="--w:532px"><img src="../assets/img/registration/close-up-three-named-steps.webp" width="532" height="445" alt="Detalle de los tres pasos con nombre en la cabecera del formulario" loading="lazy" decoding="async"></div>
+</div>
+<div class="row a-start fill cols-2" style="--gap:var(--grid-gutter)">
+<div class="stack a-start fill" style="--gap:var(--space-12);padding:var(--space-24) 0 var(--space-24) 0;max-width:760px">
+<p class="card-title fill">Los datos de la cuenta, primero</p>
+<p class="body fill" style="max-width:648px">El correo y la contraseña van primero, así que quien ya tiene cuenta lo descubre en el paso 1, no en el 6 como en el formulario antiguo, y puede iniciar sesión desde la misma pantalla.</p>
+</div>
+<div class="stack a-center bg-card fixed" style="--gap:18px;padding:var(--space-24);border-radius:18px;--w:532px">
+<div class="media fill mockup"><img src="../assets/img/registration/what-shipped-sc-iphone-14.webp" width="532" height="557" alt="El formulario lanzado en móvil, con los datos de la cuenta primero" loading="lazy" decoding="async"></div>
+</div>
+</div>
+<div class="row a-start fill cols-2" style="--gap:var(--grid-gutter)">
+<div class="stack a-start fill" style="--gap:var(--space-12);padding:var(--space-24) 0 var(--space-24) 0;max-width:760px">
+<p class="card-title fill">Requisitos a la vista desde el principio</p>
+<p class="body fill" style="max-width:648px">Los requisitos de la contraseña aparecen bajo el campo antes de empezar a escribir, y cada uno se marca al cumplirse.</p>
+</div>
+<div class="media fixed" style="--w:532px"><img src="../assets/img/registration/close-up-password-rules.webp" width="532" height="350" alt="Detalle de las reglas de la contraseña bajo el campo" loading="lazy" decoding="async"></div>
+</div>
+</div>
+</section>
+<section id="resultados" class="stack a-start" style="--gap:var(--space-40)">
+<div class="row j-between a-start fill cols-1">
+<div class="stack a-start fixed" style="--gap:var(--space-40);--w:720px">
+<div class="stack a-start fixed" style="--gap:var(--space-24);--w:626px">
+<h2 class="h2 fill">Resultados</h2>
+</div>
+</div>
+</div>
+<div class="row a-start fill cols-2" style="--gap:var(--grid-gutter)">
+<div class="stack a-start fill" style="--gap:var(--space-8)">
+<p class="big-stat">61,49%</p>
+<p class="body fill">Conversión del registro con el formulario de tres pasos en su test A/B de cuatro semanas, por encima del objetivo del 60%. La nueva página única llegó al 60,94%, y los formularios antiguos, al 50,88% y al 52,27%.</p>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-8)">
+<p class="big-stat">40 s → 3 s</p>
+<p class="body fill">Tiempo medio hasta que quien ya tiene cuenta lo descubre. Con los formularios antiguos eran 40 segundos; tras el lanzamiento, Mixpanel registró 3.</p>
+</div>
+</div>
+</section>
+<section class="stack a-start" style="--gap:var(--space-64)">
+<hr>
+<div class="row a-start fill cols-split" style="--gap:var(--grid-gutter)">
+<h2 class="h2 fixed" style="--w:344px">Próximos pasos</h2>
+<div class="prose"><p class="body fill">Tras el lanzamiento, FullStory detectó rage clicks en los círculos de los pasos: la gente los pulsaba para volver atrás y no pasaba nada. Hacerlos clicables sería una mejora rápida y de poco esfuerzo, así que es lo primero que habría que revisar.</p><p class="body fill">La oportunidad más grande son esas 4 de cada 10 personas que empiezan el registro cuando ya tienen cuenta. El rediseño se lo dice antes, pero no evita que empiecen. El siguiente paso es averiguar por qué acaban en el formulario de registro en vez de iniciar sesión.</p></div>
+</div>
+<hr>
+<div id="que-aprendi" class="row a-start fill cols-split" style="--gap:var(--grid-gutter)">
+<h2 class="h2 fixed" style="--w:344px">Qué aprendí</h2>
+<div class="prose"><p class="body fill">Las valoraciones no muestran dónde se atasca la gente. Todo el mundo puntuó los formularios antiguos con un 7 sobre 7, pero las grabaciones mostraban exactamente dónde fallaban. Desde entonces, siempre veo las grabaciones en lugar de fiarme de las valoraciones.</p><p class="body fill">También fue la primera vez que revisé una implementación comparándola con mis diseños, y aprendí a hablar el mismo idioma que el equipo de desarrollo.</p></div>
+</div>
+<hr>
+<div class="row a-start fill cols-split" style="--gap:var(--grid-gutter)">
+<h2 class="h2 fixed" style="--w:344px">Qué haría diferente</h2>
+<p class="body fill">En el test de competidores, los participantes se registraban en webs reales, así que les pedí que usaran datos inventados y que pararan antes del último botón. Algunos siguieron igualmente. La próxima vez convertiría esa norma en un paso propio y comprobaría que se había entendido antes de empezar.</p>
+</div>
+<hr>
+</section>
+<section class="stack a-start" style="--gap:var(--space-24)">
+<h2 class="h2">¿Hablamos de este proyecto?</h2>
+<p class="body c-primary fill" style="max-width:648px">Te cuento encantada la investigación y el diseño final. Tienes mis datos de contacto abajo.</p>
+</section>
+<section class="stack a-start" style="--gap:var(--space-48);padding:0 0 var(--space-80) 0">
+<hr>
+<div class="row a-start fill cols-2" style="--gap:var(--grid-gutter)">
+<a class="proj-link prev" href="stayers-club.html"><span class="eyebrow">Proyecto anterior</span><span class="ui c-primary"><span aria-hidden=true>←</span> Hacer visible el progreso en Stayers Club</span></a>
+<a class="proj-link next" href="iberia.html"><span class="eyebrow">Siguiente proyecto</span><span class="ui c-primary">Repensar el multidestino de Iberia <span aria-hidden=true>→</span></span></a>
+</div>
+</section>
+  </main>
+</div>
+<footer class="site-footer" id="contact">
+  <div class="container">
+    <ul class="contact-list">
+      <li><img class="footer-icon" src="../assets/img/shared/footer-email-address.webp" srcset="../assets/img/shared/footer-email-address.webp 1x, ../assets/img/shared/footer-email-address@2x.webp 2x" width="88" height="88" alt="" loading="lazy" decoding="async"><span class="caption c-inverse-muted">Correo electrónico</span><a class="card-title c-inverse" href="mailto:raquelriquelmeperez@gmail.com">raquelriquelmeperez@gmail.com</a></li>
+      <li><img class="footer-icon" src="../assets/img/shared/footer-location.webp" srcset="../assets/img/shared/footer-location.webp 1x, ../assets/img/shared/footer-location@2x.webp 2x" width="88" height="88" alt="" loading="lazy" decoding="async"><span class="caption c-inverse-muted">Ubicación</span><span class="card-title c-inverse">El Campello, Alicante</span></li>
+      <li><img class="footer-icon" src="../assets/img/shared/footer-phone.webp" srcset="../assets/img/shared/footer-phone.webp 1x, ../assets/img/shared/footer-phone@2x.webp 2x" width="88" height="88" alt="" loading="lazy" decoding="async"><span class="caption c-inverse-muted">Teléfono</span><a class="card-title c-inverse" href="tel:+447864625064">+44 7864625064</a></li>
+    </ul>
+    <div class="footer-bar">
+      <nav aria-label="Pie de página"><ul class="footer-nav"><li><a href="index.html">Inicio</a></li><li><a href="index.html#case-studies">Proyectos</a></li><li><a href="index.html#about">Sobre mí</a></li><li><a href="#contact">Contacto</a></li></ul></nav>
+      <p class="footer-logo"><span class="footer-name">Raquel Riquelme Pérez</span><span class="caption">Diseñadora UX/UI</span></p>
+      <p class="caption c-inverse-muted">© 2026 Raquel Riquelme Pérez</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

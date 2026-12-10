@@ -1,0 +1,546 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Letting players deposit without leaving the game · Raquel Riquelme Pérez, UX/UI Designer</title>
+<meta name="description" content="Casino players can now deposit mid-game, so more of them get back to their game: up from 41% to 58%.">
+<link rel="canonical" href="https://raquelrpe.github.io/deposit-on-games.html">
+<link rel="alternate" hreflang="en" href="https://raquelrpe.github.io/deposit-on-games.html">
+<link rel="alternate" hreflang="es" href="https://raquelrpe.github.io/es/deposit-on-games.html">
+<link rel="alternate" hreflang="x-default" href="https://raquelrpe.github.io/deposit-on-games.html">
+<link rel="preload" href="assets/fonts/InterVariable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/site.css">
+<script src="js/site.js" defer></script>
+</head>
+<body class="case-study">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container nav-bar">
+    <nav aria-label="Main"><ul class="nav-links"><li><a href="index.html">Home</a></li><li><a href="index.html#case-studies">Projects</a></li><li><a href="index.html#about">About me</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+    <div class="nav-actions">
+      <div class="lang-switch"><span class="lang-opt" aria-current="true" lang="en"><abbr title="English" aria-label="English">EN</abbr></span><span class="lang-div" aria-hidden="true"></span><a class="lang-opt" href="es/deposit-on-games.html" hreflang="es" lang="es" aria-label="Español">ES</a></div>
+      <a class="icon-btn" href="https://www.linkedin.com/in/rriquelmeperez" target="_blank" rel="noopener" aria-label="LinkedIn (opens in a new tab)"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a>
+      <a class="icon-btn cv-btn" href="cv/Raquel_Riquelme_CV_EN.pdf" target="_blank" rel="noopener">CV<span class="sr-only"> (PDF) (opens in a new tab)</span></a>
+    </div>
+  </div>
+</header>
+<div class="container cs-layout">
+  <aside class="cs-side">
+    <a class="back-link ui" href="index.html"><span aria-hidden="true">←</span> Back</a>
+    <details class="toc" open>
+      <summary class="ui">On this page</summary>
+      <nav aria-label="Sections"><ul><li><a href="#overview">Overview</a></li><li><a href="#impact">Impact</a></li><li><a href="#starting-point">Starting point</a></li><li><a href="#player-survey">Player survey</a></li><li><a href="#who-i-designed-for">Who I designed for</a></li><li><a href="#journey-audit">Journey audit</a></li><li><a href="#competitor-analysis">Competitor analysis</a></li><li><a href="#design-process">Design process</a></li><li><a href="#what-shipped">What shipped</a></li><li><a href="#testing-the-redesign">Testing the redesign</a></li><li><a href="#results">Results</a></li><li><a href="#what-i-learned">What I learned</a></li></ul></nav>
+    </details>
+  </aside>
+  <main id="main" class="cs-main">
+<header class="cs-hero"><div class="stack a-start" style="--gap:var(--space-80)">
+<div class="stack a-start fill" style="--gap:var(--space-48)">
+<div class="stack a-start fill" style="--gap:var(--space-16)">
+<h1 class="h1 fill">Letting players deposit without leaving the game</h1>
+<p class="hero-sub" style="width:720px;max-width:100%">Casino players can now deposit mid-game, so more of them get back to their game: up from 41% to 58%.</p>
+</div>
+<dl class="meta"><div><dt>Role</dt><dd>Junior UX Designer</dd></div><div><dt>Team</dt><dd>Product, Front-end, Marketing, Compliance</dd></div><div><dt>Tools</dt><dd>Figma, Miro, Google Analytics</dd></div><div><dt>Timeline</dt><dd>Jul–Nov 2024</dd></div></dl>
+</div>
+<div class="stack a-center bg-card fill device-switch" style="--gap:var(--space-24);padding:var(--space-32);border-radius:var(--radius-container)"><div class="seg js-only" role="group" aria-label="View"><button type="button" class="seg-btn" aria-pressed="true" aria-controls="view-1-m view-1-d" data-show="view-1-m">Mobile Web</button><button type="button" class="seg-btn" aria-pressed="false" aria-controls="view-1-m view-1-d" data-show="view-1-d">Desktop</button></div><div class="device-panel" id="view-1-m"><div class="media fill mockup"><div class="screen-wrap"><img src="assets/img/deposit/hero-visual-games-iphone-14.webp" srcset="assets/img/deposit/hero-visual-games-iphone-14.webp 1x, assets/img/deposit/hero-visual-games-iphone-14@2x.webp 2x" width="1096" height="728" alt="The redesigned game screen on mobile, with the top bar showing balance, win and loss and session time" loading="lazy" decoding="async"><video class="screen-video" controls autoplay muted loop playsinline preload="metadata" poster="assets/img/deposit/video-deposit-mobile-journey-poster.webp" width="604" height="1308" style="left:36.223%;top:5.082%;width:27.555%;height:89.835%;border-radius:13.25% / 6.12%" aria-label="Video: the redesigned deposit journey on mobile. The player opens the in-game menu, deposits £20, sees the confirmation and is back in the same game with the new balance."><source src="assets/video/deposit-mobile-journey.mp4" type="video/mp4"></video></div></div><p class="ghost-wrap"><a href="https://www.figma.com/proto/lmU6nCescJEC738kyybVo7/Portfolio-prototypes?node-id=2-1199&amp;t=kPeiZFyH9u1KXEQS-1" target="_blank" rel="noopener" class="ghost"><span class="ghost-label">Try the prototype</span><span class="sr-only"> (opens in a new tab)</span><svg class="ghost-arrow" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M1.33 8c0-.3.23-.55.52-.59l.08-.01h12.13c.33 0 .6.27.6.6 0 .3-.22.55-.52.59l-.08.01H1.94a.6.6 0 0 1-.6-.6Z"/><path fill="currentColor" d="M8.74 3.68a.58.58 0 0 1 0-.84.62.62 0 0 1 .79-.06l.07.06 4.89 4.74c.22.21.24.54.06.77l-.06.07-4.89 4.74a.62.62 0 0 1-.86 0 .58.58 0 0 1-.06-.77l.06-.07L13.2 8 8.74 3.68Z"/></svg></a></p></div><div class="device-panel" id="view-1-d" hidden><div class="media center-media"><div class="video"><video controls autoplay muted loop playsinline preload="metadata" poster="assets/img/deposit/video-deposit-desktop-journey-poster.webp" width="1442" height="854" aria-label="Video: the redesigned deposit journey on desktop. The player opens the menu beside the game, deposits £20 and sees the confirmation, with the game still open."><source src="assets/video/deposit-desktop-journey.mp4" type="video/mp4"></video></div></div><p class="ghost-wrap"><a href="https://www.figma.com/proto/lmU6nCescJEC738kyybVo7/Portfolio-prototypes?node-id=2-940&amp;t=kPeiZFyH9u1KXEQS-0&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;starting-point-node-id=2%3A940&amp;show-proto-sidebar=1" target="_blank" rel="noopener" class="ghost"><span class="ghost-label">Try the prototype</span><span class="sr-only"> (opens in a new tab)</span><svg class="ghost-arrow" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M1.33 8c0-.3.23-.55.52-.59l.08-.01h12.13c.33 0 .6.27.6.6 0 .3-.22.55-.52.59l-.08.01H1.94a.6.6 0 0 1-.6-.6Z"/><path fill="currentColor" d="M8.74 3.68a.58.58 0 0 1 0-.84.62.62 0 0 1 .79-.06l.07.06 4.89 4.74c.22.21.24.54.06.77l-.06.07-4.89 4.74a.62.62 0 0 1-.86 0 .58.58 0 0 1-.06-.77l.06-.07L13.2 8 8.74 3.68Z"/></svg></a></p></div></div>
+</div></header>
+<section id="overview" class="stack a-start" style="--gap:var(--space-64)">
+<div class="row a-start fill cols-split" style="--gap:var(--grid-gutter)">
+<h2 class="h2 fixed" style="--w:344px">Challenge</h2>
+<p class="body c-primary fill">For regular slots players, depositing mid-game meant leaving the game, and only 41% made it back to it. Many of them also played on other sites, so a player who left the game to deposit could easily finish their session elsewhere. The challenge was to let them deposit inside the game itself, without disrupting how they already played. The games came from other providers, so nothing inside them could change: every fix had to sit around the game.</p>
+</div>
+<hr>
+<div class="row a-start fill cols-split" style="--gap:var(--grid-gutter)">
+<h2 class="h2 fixed" style="--w:344px">Solution</h2>
+<p class="body c-primary fill">I designed a persistent top bar that keeps the balance, win and loss and the session timer in view, and an in-game menu with Deposit and Withdraw that opens full-screen on mobile and as a side drawer on desktop. Players deposit through the existing deposit screen and carry on playing, without going back to the lobby.</p>
+</div>
+<hr>
+<div id="impact" class="row a-start fill cols-split" style="--gap:var(--grid-gutter)">
+<h2 class="h2 fixed" style="--w:344px">Impact</h2>
+<div class="grid a-start bg-page fill" style="border-radius:var(--radius-container);--cols:2;--row-gap:40px">
+<div class="stack j-center a-start fill" style="--gap:var(--space-8)">
+<p class="big-stat">58%</p>
+<p class="stat-label fill">Players back in their game after depositing, up from 41%</p>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-8)">
+<p class="big-stat">11s</p>
+<p class="stat-label fill">Time to deposit, down from 28s</p>
+</div>
+</div>
+</div>
+<hr>
+</section>
+<section id="starting-point" class="row a-start cols-2" style="--gap:var(--space-64)">
+<div class="stack a-start fixed" style="--gap:var(--space-40);--w:532px">
+<div class="stack a-start fill" style="--gap:var(--space-24)">
+<h2 class="h2 fill">Starting point</h2>
+<p class="lead fill">The project started when the Head of Gaming shared internal data and pointed out that competitors let players deposit without leaving the game. On our site, depositing meant leaving it, and most players who did never got back, so they stopped playing and spending.</p>
+</div>
+<div class="stack a-start fill">
+<p class="table-header c-primary fill">What we set out to improve</p>
+<div aria-hidden="true" style="height:12px"></div>
+<div class="row j-between a-start fill keep" style="padding:var(--space-12) 0 var(--space-12) 0;border-top:1px solid var(--stroke-default)">
+<p class="body">Players back in their game after depositing</p>
+<p class="body c-primary">41%</p>
+</div>
+<div class="row j-between a-start fill keep" style="padding:var(--space-12) 0 var(--space-12) 0;border-top:1px solid var(--stroke-default)">
+<p class="body">Time to deposit</p>
+<p class="body c-primary">28s</p>
+</div>
+</div>
+<div class="stack a-start fill">
+<p class="table-header c-primary fill">What the solution had to do</p>
+<div aria-hidden="true" style="height:12px"></div>
+<div class="row j-between a-start fill keep" style="padding:var(--space-12) 0 var(--space-12) 0;border-top:1px solid var(--stroke-default)">
+<p class="body fill">Work inside any game, on desktop and mobile</p>
+</div>
+<div class="row j-between a-start fill keep" style="padding:var(--space-12) 0 var(--space-12) 0;border-top:1px solid var(--stroke-default)">
+<p class="body fill">Offer the same payment methods as the rest of the site</p>
+</div>
+<div class="row j-between a-start fill keep" style="padding:var(--space-12) 0 var(--space-12) 0;border-top:1px solid var(--stroke-default)">
+<p class="body fill">Bring the game and any bonus round back exactly where the player left off</p>
+</div>
+<div class="row j-between a-start fill keep" style="padding:var(--space-12) 0 var(--space-12) 0;border-top:1px solid var(--stroke-default)">
+<p class="body fill">Apply responsible gambling controls to every deposit (limits, cooling-off, a confirmation step)</p>
+</div>
+</div>
+</div>
+<figure class="stack a-start fill stretch" style="--gap:var(--space-12)"><div class="media fill"><img src="assets/img/deposit/video-column-video-box.webp" srcset="assets/img/deposit/video-column-video-box.webp 1x, assets/img/deposit/video-column-video-box@2x.webp 2x" width="500" height="536" alt="The original game on mobile, with no way to deposit inside it" loading="lazy" decoding="async"></div>
+<figcaption class="caption fill" style="max-width:760px">The original game: there was no way to deposit without leaving it.</figcaption></figure>
+</section>
+<section id="player-survey" class="stack a-start" style="--gap:var(--space-24)">
+<h2 class="h2 fill">Player survey</h2>
+<div class="row a-start fill cols-split" style="--gap:var(--space-40)">
+<p class="lead fixed" style="--w:720px">With Marketing, I ran a monthly survey of players active in the last 12 months. It was a general survey about the website, with no questions about depositing, yet depositing during play kept coming up in players’ comments.</p>
+<div class="stack a-start fixed" style="--gap:var(--space-8);--w:344px">
+<p class="big-stat">88%</p>
+<p class="stat-label fill">Of negative comments were about depositing during play</p>
+</div>
+</div>
+</section>
+<section id="who-i-designed-for" class="stack a-start" style="--gap:var(--space-40)">
+<div class="stack a-start fill" style="--gap:var(--space-24)">
+<h2 class="h2">Who I designed for</h2>
+<p class="lead" style="width:720px;max-width:100%">Loyal regulars who deposited during play were the focus.</p>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-16)">
+<div class="stack a-start bg-card fill" style="--gap:var(--space-40);padding:var(--space-32);border-radius:var(--radius-container)">
+<div class="stack a-start fixed" style="--gap:var(--space-12);--w:626px">
+<h3 class="h3 fill">The regular player</h3>
+<p class="lead fill">Plays most days, makes small deposits to keep a bonus round going, and also plays on other sites.</p>
+<p class="caption fill">Adapted from a confidential internal persona and one month of the player survey</p>
+</div>
+<div class="row a-start fill cols-split" style="--gap:var(--grid-gutter)">
+<div class="stack a-start fixed" style="--gap:var(--space-32);--w:312px">
+<div class="stack a-start fill" style="--gap:var(--space-4)">
+<h3 class="h3">57%</h3>
+<p class="body fill">played daily or several times a week</p>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-4)">
+<h3 class="h3">65%</h3>
+<p class="body fill">deposited less than £50 a month</p>
+</div>
+</div>
+<div class="stack a-start bg-page fill stretch" style="--gap:var(--space-12);padding:var(--space-32);border-radius:var(--radius-card)">
+<p class="table-header c-primary fill">Frustrations</p>
+<div class="stack a-start fill" style="--gap:var(--space-8)">
+<ul class="body fill">
+<li>Lack of deposit options in the game</li>
+</ul>
+<ul class="body fill">
+<li>Leaving the game loses their progress</li>
+</ul>
+<ul class="body fill">
+<li>Running out of funds means quitting the game</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="journey-audit" class="stack a-start" style="--gap:var(--space-40)">
+<div class="stack a-start fill" style="--gap:var(--space-24)">
+<h2 class="h2 fill">Journey audit</h2>
+<p class="lead" style="width:720px;max-width:100%">To see where the session broke, I followed the regular player through every step, from deciding to deposit to getting back into the game. Their mood dropped at each step, and by the end the game had reset.</p>
+</div>
+<div class="stack a-start bg-card fill" style="--gap:var(--space-16);padding:var(--space-24);border-radius:var(--radius-card)">
+<div class="stack a-start fill journey-map" style="--gap:var(--space-8)" tabindex="0" role="region" aria-label="Journey map">
+<div class="row a-center fill cols-split" style="--gap:var(--space-8)">
+<div class="stack a-start fixed stretch" style="--gap:10px;padding:var(--space-12);border-radius:4px;--w:128px">
+<p class="table-header c-primary center fill">Stage</p>
+</div>
+<div class="row a-start bg-page fixed stretch keep" style="--gap:10px;padding:var(--space-12);border-radius:var(--radius-button);box-shadow:inset 0 0 0 1px var(--background-page);--w:176px">
+<p class="table-header c-primary fill">Playing a slot game</p>
+</div>
+<div class="row a-start bg-page fixed stretch keep" style="--gap:10px;padding:var(--space-12);border-radius:var(--radius-button);box-shadow:inset 0 0 0 1px var(--background-page);--w:176px">
+<p class="table-header c-primary fill">Exiting the game</p>
+</div>
+<div class="row a-start bg-page fixed stretch keep" style="--gap:10px;padding:var(--space-12);border-radius:var(--radius-button);box-shadow:inset 0 0 0 1px var(--background-page);--w:176px">
+<p class="table-header c-primary fill">Finding the deposit page</p>
+</div>
+<div class="row a-start bg-page fixed stretch keep" style="--gap:10px;padding:var(--space-12);border-radius:var(--radius-button);box-shadow:inset 0 0 0 1px var(--background-page);--w:176px">
+<p class="table-header c-primary fill">Adding funds</p>
+</div>
+<div class="row a-start bg-page fixed stretch keep" style="--gap:10px;padding:var(--space-12);border-radius:var(--radius-button);box-shadow:inset 0 0 0 1px var(--background-page);--w:176px">
+<p class="table-header c-primary fill">Returning to the game</p>
+</div>
+</div>
+<div class="row a-center fill cols-split" style="--gap:var(--space-8)">
+<div class="stack a-start fixed stretch" style="--gap:10px;padding:var(--space-12);border-radius:4px;--w:128px">
+<p class="table-header c-primary center fill">Goals</p>
+</div>
+<div class="stack a-start bg-page fixed stretch" style="--gap:var(--space-8);padding:var(--space-12);border-radius:var(--radius-button);box-shadow:inset 0 0 0 1px var(--background-page);--w:176px">
+<ul class="caption c-secondary fill">
+<li>Keep playing without interruption</li>
+</ul>
+<ul class="caption c-secondary fill">
+<li>Add money to keep playing</li>
+</ul>
+</div>
+<div class="stack a-start bg-page fixed stretch" style="--gap:var(--space-8);padding:var(--space-12);border-radius:var(--radius-button);box-shadow:inset 0 0 0 1px var(--background-page);--w:176px">
+<p class="caption c-secondary fill">Deposit money into their account</p>
+</div>
+<div class="stack a-start bg-page fixed stretch" style="--gap:var(--space-8);padding:var(--space-12);border-radius:var(--radius-button);box-shadow:inset 0 0 0 1px var(--background-page);--w:176px">
+<p class="caption c-secondary fill">Find where to deposit quickly</p>
+</div>
+<div class="stack a-start bg-page fixed stretch" style="--gap:var(--space-8);padding:var(--space-12);border-radius:var(--radius-button);box-shadow:inset 0 0 0 1px var(--background-page);--w:176px">
+<p class="caption c-secondary fill">Add funds and get back to the game</p>
+</div>
+<div class="stack a-start bg-page fixed stretch" style="--gap:var(--space-8);padding:var(--space-12);border-radius:var(--radius-button);box-shadow:inset 0 0 0 1px var(--background-page);--w:176px">
+<p class="caption c-secondary fill">Pick up where they left off</p>
+</div>
+</div>
+<div class="row a-center fill cols-split" style="--gap:var(--space-8)">
+<div class="stack a-start fixed stretch" style="--gap:10px;padding:var(--space-12);border-radius:4px;--w:128px">
+<p class="table-header c-primary center fill">Actions</p>
+</div>
+<div class="row a-start bg-page fixed stretch keep" style="--gap:10px;padding:var(--space-12);border-radius:var(--radius-button);box-shadow:inset 0 0 0 1px var(--background-page);--w:176px">
+<p class="caption c-secondary fill">Plays a slot game on web</p>
+</div>
+<div class="row a-start bg-page fixed stretch keep" style="--gap:10px;padding:var(--space-12);border-radius:var(--radius-button);box-shadow:inset 0 0 0 1px var(--background-page);--w:176px">
+<p class="caption c-secondary fill">Exits the game to deposit</p>
+</div>
+<div class="row a-start bg-page fixed stretch keep" style="--gap:10px;padding:var(--space-12);border-radius:var(--radius-button);box-shadow:inset 0 0 0 1px var(--background-page);--w:176px">
+<p class="caption c-secondary fill">Looks for the deposit screen or button</p>
+</div>
+<div class="stack a-start bg-page fixed stretch" style="--gap:10px;padding:var(--space-12);border-radius:var(--radius-button);box-shadow:inset 0 0 0 1px var(--background-page);--w:176px">
+<ul class="caption c-secondary fill">
+<li>Selects amount to deposit</li>
+</ul>
+<ul class="caption c-secondary fill">
+<li>Confirms the transaction</li>
+</ul>
+</div>
+<div class="stack a-start bg-page fixed stretch" style="--gap:var(--space-8);padding:var(--space-12);border-radius:var(--radius-button);box-shadow:inset 0 0 0 1px var(--background-page);--w:176px">
+<ul class="caption c-secondary fill">
+<li>Goes to the Games homepage</li>
+</ul>
+<ul class="caption c-secondary fill">
+<li>Finds and reopens the game</li>
+</ul>
+</div>
+</div>
+<div class="row a-center fill cols-split" style="--gap:var(--space-8)">
+<div class="stack a-start fixed stretch" style="--gap:10px;padding:var(--space-12);border-radius:4px;--w:128px">
+<p class="table-header c-primary center fill">Pain points</p>
+</div>
+<div class="stack a-start bg-page fixed stretch" style="--gap:10px;padding:var(--space-12);border-radius:var(--radius-button);box-shadow:inset 0 0 0 1px var(--background-page);--w:176px">
+<p class="caption c-secondary fill">Deposit is not available inside the game</p>
+</div>
+<div class="row a-start bg-page fixed stretch keep" style="--gap:10px;padding:var(--space-12);border-radius:var(--radius-button);box-shadow:inset 0 0 0 1px var(--background-page);--w:176px">
+<p class="caption c-secondary fill">No clear way out. Players must use the browser back button on desktop, or the back button in the mobile footer.</p>
+</div>
+<div class="row a-start bg-page fixed stretch keep" style="--gap:10px;padding:var(--space-12);border-radius:var(--radius-button);box-shadow:inset 0 0 0 1px var(--background-page);--w:176px">
+<p class="caption c-secondary fill">Deposit sits outside the game</p>
+</div>
+<div class="row a-start bg-page fixed stretch keep" style="--gap:10px;padding:var(--space-12);border-radius:var(--radius-button);box-shadow:inset 0 0 0 1px var(--background-page);--w:176px">
+<p class="caption c-secondary fill">–</p>
+</div>
+<div class="stack a-start bg-page fixed stretch" style="--gap:var(--space-8);padding:var(--space-12);border-radius:var(--radius-button);box-shadow:inset 0 0 0 1px var(--background-page);--w:176px">
+<ul class="caption c-secondary fill">
+<li>Has to find the game again</li>
+</ul>
+<ul class="caption c-secondary fill">
+<li>Session resets. Context and net position are lost</li>
+</ul>
+</div>
+</div>
+<div class="row a-center fill cols-split" style="--gap:var(--space-8)">
+<div class="stack a-start fixed stretch" style="--gap:10px;padding:var(--space-12);border-radius:4px;--w:128px">
+<p class="table-header c-primary center fill">Touchpoints</p>
+</div>
+<div class="row a-start bg-page fixed stretch keep" style="--gap:var(--space-8);padding:var(--space-12);border-radius:var(--radius-button);box-shadow:inset 0 0 0 1px var(--background-page);--w:176px">
+<ul class="caption c-secondary fill">
+<li>Slot game</li>
+</ul>
+</div>
+<div class="stack a-start bg-page fixed stretch" style="--gap:var(--space-8);padding:var(--space-12);border-radius:var(--radius-button);box-shadow:inset 0 0 0 1px var(--background-page);--w:176px">
+<ul class="caption c-secondary fill">
+<li>Browser back button</li>
+</ul>
+<ul class="caption c-secondary fill">
+<li>Mobile footer</li>
+</ul>
+</div>
+<div class="stack a-start wrap bg-page fixed stretch" style="--gap:var(--space-8);padding:var(--space-12);border-radius:var(--radius-button);box-shadow:inset 0 0 0 1px var(--background-page);--w:176px">
+<ul class="caption c-secondary fill">
+<li>Games homepage</li>
+</ul>
+<ul class="caption c-secondary fill">
+<li>Top navigation bar</li>
+</ul>
+<ul class="caption c-secondary fill">
+<li>‘My Account’ drawer</li>
+</ul>
+</div>
+<div class="stack a-start bg-page fixed stretch" style="--gap:var(--space-8);padding:var(--space-12);border-radius:var(--radius-button);box-shadow:inset 0 0 0 1px var(--background-page);--w:176px">
+<ul class="caption c-secondary fill">
+<li>Deposit flow</li>
+</ul>
+</div>
+<div class="stack a-start wrap bg-page fixed stretch" style="--gap:var(--space-8);padding:var(--space-12);border-radius:var(--radius-button);box-shadow:inset 0 0 0 1px var(--background-page);--w:176px">
+<ul class="caption c-secondary fill">
+<li>Games homepage</li>
+</ul>
+<ul class="caption c-secondary fill">
+<li>Slot game</li>
+</ul>
+</div>
+</div>
+<div class="row a-center fill cols-split" style="--gap:var(--space-8)">
+<div class="stack a-start fixed stretch" style="--gap:10px;padding:var(--space-12);border-radius:4px;--w:128px">
+<p class="table-header c-primary center fill">Emotion</p>
+</div>
+<div class="media fixed" style="--w:912px"><img src="assets/img/deposit/group-engaged.webp" srcset="assets/img/deposit/group-engaged.webp 1x, assets/img/deposit/group-engaged@2x.webp 2x" width="912" height="210" alt="Emotion curve across the journey: engaged, interrupted, searching, relieved but wary, frustrated" loading="lazy" decoding="async"></div>
+</div>
+</div>
+</div>
+</section>
+<section id="competitor-analysis" class="stack a-start" style="--gap:var(--space-40)">
+<div class="stack a-start fill" style="--gap:var(--space-24)">
+<h2 class="h2 fill">Competitor analysis</h2>
+<div class="stack a-start" style="--gap:var(--space-16)">
+<p class="lead" style="width:720px;max-width:100%">I compared how UK operators handle deposits during play, on mobile web and desktop: can a player deposit without leaving the game, and how many taps does it take?</p>
+</div>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-16);border-radius:var(--radius-card)">
+<div class="row a-start fill cols-3" style="--gap:var(--grid-gutter)">
+<div class="stack a-start fill" style="--gap:var(--space-24)">
+<div class="stack a-start fill" style="--gap:2px">
+<h3 class="h4 fill">Paddy Power</h3>
+<p class="body fill">Deposit in the in-game menu</p>
+</div>
+<div class="media"><img src="assets/img/deposit/paddy-power-screens.webp" srcset="assets/img/deposit/paddy-power-screens.webp 1x, assets/img/deposit/paddy-power-screens@2x.webp 2x" width="344" height="490" alt="Paddy Power on mobile and desktop: deposit sits in the in-game menu" loading="lazy" decoding="async"></div>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-24)">
+<div class="stack a-start fill" style="--gap:2px">
+<h3 class="h4 fill">William Hill</h3>
+<p class="body fill">Deposit button in the bottom bar</p>
+</div>
+<div class="media fill"><img src="assets/img/deposit/william-hill-screens.webp" srcset="assets/img/deposit/william-hill-screens.webp 1x, assets/img/deposit/william-hill-screens@2x.webp 2x" width="344" height="490" alt="William Hill on mobile and desktop: a Deposit button in the bottom bar" loading="lazy" decoding="async"></div>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-24)">
+<div class="stack a-start fill" style="--gap:2px">
+<h3 class="h4 fill">Bet365</h3>
+<p class="body fill">Deposit in the site header</p>
+</div>
+<div class="media fill"><img src="assets/img/deposit/bet365-screens.webp" srcset="assets/img/deposit/bet365-screens.webp 1x, assets/img/deposit/bet365-screens@2x.webp 2x" width="344" height="490" alt="Bet365 on mobile and desktop: deposit in the site header" loading="lazy" decoding="async"></div>
+</div>
+</div>
+</div>
+<div class="table-wrap" tabindex="0"><table class="tbl"><colgroup><col style="width:25.73%"><col style="width:17.15%"><col style="width:57.12%"></colgroup><thead><tr><th scope="col" style="padding:0px 32px 12px 0">Operator</th><th scope="col" style="padding:0px 32px 12px 0">Taps</th><th scope="col" style="padding:0px 0px 12px 0">What stood out</th></tr></thead><tbody><tr><td style="padding:16px 32px 16px 0">Paddy Power</td><td style="padding:16px 32px 16px 0">2</td><td style="padding:16px 0px 16px 0">A menu button that opens Deposit and Withdraw, the balance and recently played games</td></tr><tr><td style="padding:16px 32px 16px 0">William Hill</td><td style="padding:16px 32px 16px 0">1 (2 via menu)</td><td style="padding:16px 0px 16px 0">A Deposit button in the bottom bar, and again inside the menu, next to game suggestions</td></tr><tr><td style="padding:16px 32px 16px 0">Bet365</td><td style="padding:16px 32px 16px 0">1</td><td style="padding:16px 0px 16px 0">Game suggestions inside the game</td></tr><tr><td class="c-primary" style="padding:16px 32px 16px 0">Tote</td><td class="c-primary" style="padding:16px 32px 16px 0">–</td><td class="c-primary" style="padding:16px 0px 16px 0">No deposit inside the game: players had to leave it to deposit</td></tr></tbody></table></div>
+</section>
+<section id="design-process" class="stack a-start" style="--gap:var(--space-40)">
+<div class="stack a-start fill" style="--gap:var(--space-24)">
+<h2 class="h2 fill">Design process</h2>
+<p class="lead" style="width:720px;max-width:100%">I started on paper with three must-haves: deposit, exit and suggestions for other games. The games came from other providers, so nothing inside them could change. Everything had to sit around the game, on mobile web and desktop.</p>
+</div>
+<div class="stack j-center a-start bg-card fill device-switch" style="--gap:var(--space-40);padding:var(--space-32);border-radius:var(--radius-container)"><div class="seg js-only" role="group" aria-label="View"><button type="button" class="seg-btn" aria-pressed="true" aria-controls="view-2-m view-2-d" data-show="view-2-m">Mobile Web</button><button type="button" class="seg-btn" aria-pressed="false" aria-controls="view-2-m view-2-d" data-show="view-2-d">Desktop</button></div><div class="device-panel" id="view-2-m"><div class="row a-start fill cols-2" style="--gap:var(--grid-gutter);border-radius:var(--radius-card)">
+<figure class="stack a-center fill stretch" style="--gap:var(--space-24)"><div class="media fixed" style="--w:464px"><img src="assets/img/deposit/mweb-sketches-1.webp" srcset="assets/img/deposit/mweb-sketches-1.webp 1x, assets/img/deposit/mweb-sketches-1@2x.webp 2x" width="464" height="445" alt="Paper sketches of the deposit, exit and game-suggestion ideas for mobile web" loading="lazy" decoding="async"></div>
+<figcaption class="caption" style="width:464px;max-width:100%">Sketch</figcaption></figure>
+<figure class="stack a-center fill" style="--gap:var(--space-24)"><div class="media"><img src="assets/img/deposit/card-text-images.webp" srcset="assets/img/deposit/card-text-images.webp 1x, assets/img/deposit/card-text-images@2x.webp 2x" width="376" height="445" alt="Mobile wireframes of the top bar and in-game menu" loading="lazy" decoding="async"></div>
+<figcaption class="caption" style="width:376px;max-width:100%">Wireframe: the Deposit button in the top bar was later removed</figcaption></figure>
+</div><p class="ghost-wrap"><a href="https://www.figma.com/proto/lmU6nCescJEC738kyybVo7/Portfolio-prototypes?node-id=2-1199&amp;t=kPeiZFyH9u1KXEQS-1" target="_blank" rel="noopener" class="ghost"><span class="ghost-label">Try the prototype</span><span class="sr-only"> (opens in a new tab)</span><svg class="ghost-arrow" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M1.33 8c0-.3.23-.55.52-.59l.08-.01h12.13c.33 0 .6.27.6.6 0 .3-.22.55-.52.59l-.08.01H1.94a.6.6 0 0 1-.6-.6Z"/><path fill="currentColor" d="M8.74 3.68a.58.58 0 0 1 0-.84.62.62 0 0 1 .79-.06l.07.06 4.89 4.74c.22.21.24.54.06.77l-.06.07-4.89 4.74a.62.62 0 0 1-.86 0 .58.58 0 0 1-.06-.77l.06-.07L13.2 8 8.74 3.68Z"/></svg></a></p></div><div class="device-panel" id="view-2-d" hidden><div class="row cols-2 a-start" style="--gap:var(--grid-gutter)"><figure class="stack a-center fill" style="--gap:var(--space-24)"><img class="" src="assets/img/deposit/desktop-sketches.webp" srcset="assets/img/deposit/desktop-sketches.webp 1x, assets/img/deposit/desktop-sketches@2x.webp 2x" width="378" height="368" alt="Paper sketches of the deposit, exit and game-suggestion ideas for desktop" loading="lazy" decoding="async"><figcaption class="caption center">Sketch</figcaption></figure><figure class="stack a-center fill" style="--gap:var(--space-24)"><img class="" src="assets/img/deposit/desktop-wireframes.webp" srcset="assets/img/deposit/desktop-wireframes.webp 1x, assets/img/deposit/desktop-wireframes@2x.webp 2x" width="376" height="462" alt="Desktop wireframes of the top bar and the menu on the right" loading="lazy" decoding="async"><figcaption class="caption center">Wireframe: the Deposit button in the top bar was later removed</figcaption></figure></div></div></div>
+<div class="row a-start fill cols-3" style="--gap:var(--grid-gutter)">
+<div class="stack a-start fill" style="--gap:var(--space-12)">
+<p class="card-title fill">Deposit in the menu</p>
+<p class="body fill">My wireframe had Deposit in the top bar as well as the menu, one tap away, as on William Hill and Bet365. The Head of Gaming also wanted players to discover other games, so Deposit stayed only in the menu, next to game suggestions. A bottom sheet wouldn’t have worked on desktop.</p>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-12)">
+<p class="card-title fill">Balance always in view</p>
+<p class="body fill">Some games showed the player’s credit and some didn’t, so the balance sits in the top bar, always visible.</p>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-12)">
+<p class="card-title fill">Menu on the right on desktop</p>
+<p class="body fill">The menu opens on the right, where the deposit screen and My account already open, so it feels familiar.</p>
+</div>
+</div>
+</section>
+<section id="what-shipped" class="stack a-start" style="--gap:var(--space-40)">
+<div class="stack a-start fill" style="--gap:var(--space-24)">
+<h2 class="h2">What shipped</h2>
+<p class="lead" style="width:720px;max-width:100%">The top bar and in-game menu went live on mobile web and desktop. With limited developer time, we kept the existing deposit screen so we could ship sooner.</p>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-64)">
+<div class="row a-start fill cols-2" style="--gap:var(--grid-gutter)">
+<div class="stack a-start fixed step" style="--gap:var(--space-12);--w:532px">
+<p class="card-title">The full journey</p>
+<p class="body fill">Open the menu, deposit and carry straight on playing, without leaving the game.</p>
+</div>
+<div class="stack a-center bg-card fill device-switch" style="--gap:var(--space-24);padding:var(--space-32);border-radius:var(--radius-container)"><div class="seg js-only" role="group" aria-label="View"><button type="button" class="seg-btn" aria-pressed="true" aria-controls="view-3-m view-3-d" data-show="view-3-m">Mobile Web</button><button type="button" class="seg-btn" aria-pressed="false" aria-controls="view-3-m view-3-d" data-show="view-3-d">Desktop</button></div><div class="device-panel" id="view-3-m"><div class="media fill mockup"><div class="screen-wrap"><img src="assets/img/deposit/hero-visual-games-iphone-14-2.webp" srcset="assets/img/deposit/hero-visual-games-iphone-14-2.webp 1x, assets/img/deposit/hero-visual-games-iphone-14-2@2x.webp 2x" width="532" height="728" alt="The redesigned game screen on mobile, with the top bar showing balance, win and loss and session time" loading="lazy" decoding="async"><video class="screen-video" controls autoplay muted loop playsinline preload="metadata" poster="assets/img/deposit/video-deposit-mobile-journey-poster.webp" width="604" height="1308" style="left:21.617%;top:5.082%;width:56.767%;height:89.835%;border-radius:13.25% / 6.12%" aria-label="Video: the redesigned deposit journey on mobile. The player opens the in-game menu, deposits £20, sees the confirmation and is back in the same game with the new balance."><source src="assets/video/deposit-mobile-journey.mp4" type="video/mp4"></video></div></div></div><div class="device-panel" id="view-3-d" hidden><div class="media center-media"><div class="video"><video controls autoplay muted loop playsinline preload="metadata" poster="assets/img/deposit/video-deposit-desktop-journey-poster.webp" width="1442" height="854" aria-label="Video: the redesigned deposit journey on desktop. The player opens the menu beside the game, deposits £20 and sees the confirmation, with the game still open."><source src="assets/video/deposit-desktop-journey.mp4" type="video/mp4"></video></div></div><p class="ghost-wrap"><a href="https://www.figma.com/proto/lmU6nCescJEC738kyybVo7/Portfolio-prototypes?node-id=2-940&amp;t=kPeiZFyH9u1KXEQS-0&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;starting-point-node-id=2%3A940&amp;show-proto-sidebar=1" target="_blank" rel="noopener" class="ghost"><span class="ghost-label">Try the prototype</span><span class="sr-only"> (opens in a new tab)</span><svg class="ghost-arrow" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M1.33 8c0-.3.23-.55.52-.59l.08-.01h12.13c.33 0 .6.27.6.6 0 .3-.22.55-.52.59l-.08.01H1.94a.6.6 0 0 1-.6-.6Z"/><path fill="currentColor" d="M8.74 3.68a.58.58 0 0 1 0-.84.62.62 0 0 1 .79-.06l.07.06 4.89 4.74c.22.21.24.54.06.77l-.06.07-4.89 4.74a.62.62 0 0 1-.86 0 .58.58 0 0 1-.06-.77l.06-.07L13.2 8 8.74 3.68Z"/></svg></a></p></div></div>
+</div>
+<div class="row a-start fill cols-2" style="--gap:var(--grid-gutter)">
+<div class="stack a-start fixed step" style="--gap:var(--space-12);--w:532px">
+<p class="card-title fill">A persistent top bar</p>
+<p class="body fill">Balance, win and loss and the session timer stay in view above the game, so players always see where they stand.</p>
+</div>
+<div class="media fixed" style="--w:532px"><img src="assets/img/deposit/panel-top-bar-close-up.webp" srcset="assets/img/deposit/panel-top-bar-close-up.webp 1x, assets/img/deposit/panel-top-bar-close-up@2x.webp 2x" width="532" height="442" alt="Close-up of the top bar with balance, win and loss and session timer" loading="lazy" decoding="async"></div>
+</div>
+<div class="row a-start fill cols-2" style="--gap:var(--grid-gutter)">
+<div class="stack a-start fixed step" style="--gap:var(--space-12);--w:532px">
+<p class="card-title">An in-game menu</p>
+<p class="body fill">One tap opens a full-screen menu on mobile, or a drawer on the right on desktop. It shows the balance with Deposit and Withdraw, plus recently played and top games, so players never go back to the lobby.</p>
+</div>
+<div class="media fixed" style="--w:532px"><img src="assets/img/deposit/panel-in-game-menu-mobile.webp" srcset="assets/img/deposit/panel-in-game-menu-mobile.webp 1x, assets/img/deposit/panel-in-game-menu-mobile@2x.webp 2x" width="532" height="557" alt="The in-game menu on mobile with Deposit and Withdraw, balance and games" loading="lazy" decoding="async"></div>
+</div>
+</div>
+</section>
+<section id="testing-the-redesign" class="stack a-start" style="--gap:var(--space-24)">
+<div class="row j-between a-end fill cols-1">
+<div class="stack a-start fixed" style="--gap:var(--space-24);--w:720px">
+<h2 class="h2 fill">Testing the redesign</h2>
+<p class="lead fill">We tested the old deposit journey against the redesign: a 50/50 split over eight weeks, on mobile web and desktop. We measured how many players got back to their game after depositing, and how long a deposit took.</p>
+</div>
+</div>
+<div class="row a-start fill cols-2" style="--gap:var(--grid-gutter)">
+<div class="stack a-start bg-card fill stretch" style="--gap:var(--space-32);padding:var(--space-32);border-radius:var(--radius-card)">
+<div class="stack a-start fill" style="--gap:var(--space-12)">
+<p class="card-title fill">A. Old journey</p>
+<div class="stack a-start fill" style="--gap:var(--space-16)">
+<div class="row a-center fill cols-1" style="--gap:var(--space-16)">
+<p class="table-body fill">Players leave the game to deposit and lose their session.</p>
+</div>
+</div>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-16)">
+<div class="row a-center keep wrap" style="--gap:var(--space-4)">
+<div class="row j-center a-center bg-page keep" style="--gap:10px;padding:var(--space-8) 6px var(--space-8) 6px;border-radius:var(--radius-button)">
+<p class="caption c-secondary center">Game</p>
+</div>
+<p class="caption center">→</p>
+<div class="row j-center a-center bg-page keep" style="--gap:10px;padding:var(--space-8) 6px var(--space-8) 6px;border-radius:var(--radius-button)">
+<p class="caption c-secondary center">Exit game</p>
+</div>
+<p class="caption center">→</p>
+<div class="row j-center a-center bg-page keep" style="--gap:10px;padding:var(--space-8) 6px var(--space-8) 6px;border-radius:var(--radius-button)">
+<p class="caption c-secondary center">Find deposit</p>
+</div>
+<p class="caption center">→</p>
+<div class="row j-center a-center bg-page keep" style="--gap:10px;padding:var(--space-8) 6px var(--space-8) 6px;border-radius:var(--radius-button)">
+<p class="caption c-secondary center">Deposit</p>
+</div>
+<p class="caption center">→</p>
+<div class="row j-center a-center bg-page keep" style="--gap:10px;padding:var(--space-8) 6px var(--space-8) 6px;border-radius:var(--radius-button)">
+<p class="caption c-secondary center">Find game</p>
+</div>
+</div>
+<p class="caption c-secondary fill">Most of the journey happens outside the game.</p>
+</div>
+</div>
+<div class="stack a-start bg-card fill" style="--gap:var(--space-32);padding:var(--space-32);border-radius:var(--radius-card)">
+<div class="stack a-start fill" style="--gap:var(--space-12)">
+<p class="card-title">B. Redesign</p>
+<div class="stack a-start fill" style="--gap:var(--space-16)">
+<div class="row a-start fill cols-1" style="--gap:var(--space-16)">
+<p class="table-body fill">Players deposit without leaving the game.</p>
+</div>
+</div>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-16)">
+<div class="row a-center keep wrap" style="--gap:var(--space-4)">
+<div class="row j-center a-center bg-page keep" style="--gap:10px;padding:var(--space-8) 6px var(--space-8) 6px;border-radius:var(--radius-button)">
+<p class="caption c-secondary center">Game</p>
+</div>
+<p class="caption center">→</p>
+<div class="row j-center a-center bg-page keep" style="--gap:10px;padding:var(--space-8) 6px var(--space-8) 6px;border-radius:var(--radius-button)">
+<p class="caption c-secondary center">In-game menu</p>
+</div>
+<p class="caption center">→</p>
+<div class="row j-center a-center bg-page keep" style="--gap:10px;padding:var(--space-8) 6px var(--space-8) 6px;border-radius:var(--radius-button)">
+<p class="caption c-secondary center">Deposit</p>
+</div>
+<p class="caption center">→</p>
+<div class="row j-center a-center bg-page keep" style="--gap:10px;padding:var(--space-8) 6px var(--space-8) 6px;border-radius:var(--radius-button)">
+<p class="caption c-secondary center">Back in game</p>
+</div>
+</div>
+<p class="caption c-secondary fill">Every step happens inside the game.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="results" class="stack a-start" style="--gap:var(--space-40)">
+<h2 class="h2">Results</h2>
+<div class="row a-start fill cols-2" style="--gap:var(--grid-gutter)">
+<div class="stack a-start fill" style="--gap:var(--space-8)">
+<p class="big-stat">58%</p>
+<p class="body fill">Players back in their game after depositing, up from 41% before the test.</p>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-8)">
+<p class="big-stat">11s</p>
+<p class="body fill">Time to deposit, down from 28s before the test.</p>
+</div>
+</div>
+<p class="body" style="width:720px;max-width:100%">Both figures come from Google Analytics, compared with the baseline before the test.</p>
+</section>
+<section class="stack a-start" style="--gap:var(--space-64)">
+<hr>
+<div class="row a-start fill cols-split" style="--gap:var(--grid-gutter)">
+<h2 class="h2 fixed" style="--w:344px">Next steps</h2>
+<div class="stack a-start fill" style="--gap:var(--space-32)">
+<div class="prose" style="gap:28px"><p class="body fill">Interview players about the changes we shipped, with compliance sign-off agreed up front, and track retention to see whether the gains hold.</p><p class="body fill">When developer time allows, redesign the deposit screen so it feels part of the same flow as the new top bar and menu.</p></div>
+</div>
+</div>
+<hr>
+<div id="what-i-learned" class="row a-start fill cols-split" style="--gap:var(--grid-gutter)">
+<h2 class="h2 fixed" style="--w:344px">What I learned</h2>
+<p class="body fill">I had only designed for horse racing before, so I had to learn a new audience quickly. Gaming moves at a completely different pace: a race bet can take minutes to settle, while a game round is over in seconds and the next one starts straight away. It taught me not to assume one product’s customers behave like another’s, even within the same company.</p>
+</div>
+<hr>
+<div class="row a-start fill cols-split" style="--gap:var(--grid-gutter)">
+<h2 class="h2 fixed" style="--w:344px">What I’d do differently</h2>
+<p class="body fill">Talking to real-money players needs compliance approval, so to move quickly we worked from survey data instead. Next time I’d get that sign-off at kick-off, so interviews can shape the design from day one.</p>
+</div>
+<hr>
+</section>
+<section class="stack a-start" style="--gap:var(--space-24)">
+<h2 class="h2">Want to talk about this project?</h2>
+<p class="body c-primary fill" style="max-width:648px">I’m happy to walk you through the prototype, the research and the A/B test. My contact details are below.</p>
+</section>
+<section class="stack a-start" style="--gap:var(--space-48);padding:0 0 var(--space-80) 0">
+<hr>
+<div class="row a-start fill cols-2" style="--gap:var(--grid-gutter)">
+<a class="proj-link prev" href="iberia.html"><span class="eyebrow">Previous project</span><span class="ui c-primary"><span aria-hidden=true>←</span> Rethinking multi-city booking for Iberia</span></a>
+<a class="proj-link next" href="stayers-club.html"><span class="eyebrow">Next project</span><span class="ui c-primary">Making Stayers Club progress visible <span aria-hidden=true>→</span></span></a>
+</div>
+</section>
+  </main>
+</div>
+<footer class="site-footer" id="contact">
+  <div class="container">
+    <ul class="contact-list">
+      <li><img class="footer-icon" src="assets/img/shared/footer-email-address.webp" srcset="assets/img/shared/footer-email-address.webp 1x, assets/img/shared/footer-email-address@2x.webp 2x" width="88" height="88" alt="" loading="lazy" decoding="async"><span class="caption c-inverse-muted">Email address</span><a class="card-title c-inverse" href="mailto:raquelriquelmeperez@gmail.com">raquelriquelmeperez@gmail.com</a></li>
+      <li><img class="footer-icon" src="assets/img/shared/footer-location.webp" srcset="assets/img/shared/footer-location.webp 1x, assets/img/shared/footer-location@2x.webp 2x" width="88" height="88" alt="" loading="lazy" decoding="async"><span class="caption c-inverse-muted">Location</span><span class="card-title c-inverse">El Campello, Alicante</span></li>
+      <li><img class="footer-icon" src="assets/img/shared/footer-phone.webp" srcset="assets/img/shared/footer-phone.webp 1x, assets/img/shared/footer-phone@2x.webp 2x" width="88" height="88" alt="" loading="lazy" decoding="async"><span class="caption c-inverse-muted">Phone</span><a class="card-title c-inverse" href="tel:+447864625064">+44 7864625064</a></li>
+    </ul>
+    <div class="footer-bar">
+      <nav aria-label="Footer"><ul class="footer-nav"><li><a href="index.html">Home</a></li><li><a href="index.html#case-studies">Projects</a></li><li><a href="index.html#about">About me</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+      <p class="footer-logo"><span class="footer-name">Raquel Riquelme Pérez</span><span class="caption">UX/UI Designer</span></p>
+      <p class="caption c-inverse-muted">© 2026 Raquel Riquelme Pérez</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

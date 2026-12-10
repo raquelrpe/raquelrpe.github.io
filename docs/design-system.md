@@ -1,0 +1,141 @@
+# Portfolio design system – type, colour, spacing, radii, grid and components (Dec 2026)
+
+Font: Inter. Line heights sit on a 4px grid. All labels and headers use sentence case: no uppercase, no extra letter-spacing.
+The visual reference is the "DS" frame on the Portfolio page in Figma. In code, these tokens live in `css/tokens.css`.
+
+## Text styles (local styles in the Figma file)
+| Style | Size / line height | Weight | Tracking | CSS class |
+|---|---|---|---|---|
+| Heading/H1 | 60/68 | SemiBold | -2% | `.h1` |
+| Heading/Hero subtitle | 24/32 | Regular | 0 | `.hero-sub` |
+| Heading/H2 | 40/48 | SemiBold | -1.5% | `.h2` |
+| Heading/H3 | 28/36 | SemiBold | -1% | `.h3` |
+| Heading/H4 | 20/28 | SemiBold | -0.5% | `.h4` |
+| Heading/Card title | 24/32 | Medium | 0 | `.card-title` |
+| Body/Lead | 22/32 | Regular | 0 | `.lead` |
+| Body/Body | 18/28 | Regular | 0 | `.body` |
+| Body/Caption | 14/20 | Regular | 0 | `.caption` |
+| Data/Big stat | 72/80 | Medium | -2% | `.big-stat` |
+| Data/Stat label | 16/24 | Regular | 0 | `.stat-label` |
+| Data/Table body | 16/24 | Regular | 0 | `.table-body` |
+| Data/Table header | 14/20 | SemiBold, sentence case | 0 | `.table-header` |
+| Quote/Key insight | 28/36 | Medium | -1% | `.key-insight` |
+| Quote/Participant quote | 24/32 | Italic | 0 | `.quote` |
+| Quote/Attribution | 14/20 | Medium | +2% | `.attribution` |
+| UI/Eyebrow | 14/20 | Medium, sentence case | 0 | `.eyebrow` |
+| UI/Button and link | 16/24 | Medium | 0 | `.ui` |
+
+## Colour (Figma variable collection "Colour")
+Always bind fills and strokes to these variables; don't use hard-coded hex values.
+
+| Variable | Value | Use |
+|---|---|---|
+| text/primary | #1A1A1A | Headings (H1–H4), card titles, big stats, emphasised text |
+| text/secondary | #4A4A4A | Body, lead, stat labels, table text, subheadings |
+| text/tertiary | #6B6B6B | Captions, date lines, meta labels, hero subtitle |
+| text/inverse | #FFFFFF | Text on dark backgrounds, button labels |
+| background/page | #FFFFFF | Page background |
+| background/card | #F7F8F9 | Cards, media boxes, image backgrounds, top nav (was #F5F6F7; lightened 10 Dec 2026) |
+| background/warm | #FBF6F1 | Warm tint (other case studies) |
+| background/salmon | #F7EDE2 | Salmon tint (other case studies) |
+| background/green | #D7D7C6 | Green tint (other case studies) |
+| stroke/default | #E5E5E5 | Dividers, table rules, image outlines |
+| stroke/green | #D7D7C6 | Green outline (other case studies) |
+| button/primary/default | #1A1A1A (alias of text/primary) | Primary button, resting |
+| button/primary/hover | #3A3A3A | Primary button on hover |
+| button/primary/pressed | #000000 | Primary button while pressed |
+
+Tote purple (#362237) appears only inside product screens. It is not a portfolio token and is never used for portfolio text.
+
+## Containers: fill, outline or nothing
+| Treatment | Tokens | Use for |
+|---|---|---|
+| Filled card | background/card, radius/container (24), layout/card-padding | Groups of visuals: sets of screens, sketches, wireframes, device mockups, before/after pairs. Featured artefacts (persona, journey map). |
+| Outline only | stroke/default 1px inside, radius/card (16), no fill | A single image or diagram placed straight on the page (e.g. Stayers-style comparisons, heatmaps, flow diagrams). Text-only cards such as participant quotes. |
+| No container | — | Text: findings, decisions, leads, stats rows, tables. Structure with headings and dividers instead. |
+
+- Cards in a set share one treatment, even if each card holds a single image (e.g. sketch / wireframe / final cards stay filled together).
+- Quick test: several visuals that belong together → fill; one image or a quote → outline; text → no container.
+
+## Captions and labels (agreed 10 Dec 2026)
+A missing caption should always be a choice, not an oversight.
+
+| Element | Rule | Example |
+|---|---|---|
+| Figure (image, diagram, video) | Caption only if it adds something the heading and lead don't. Write it as the takeaway (what to notice), not a description of what the image is. | "Gaze followed an F-shaped scan and skipped the dropdown." |
+| Figure already explained by the lead above, or paired with a title + body | No caption. The title/body does the job. | Iberia task flow; feature rows; "Return trip / Multi-city trip" |
+| Set of images (sketch → wireframe → final) | Short singular label under each: Sketch, Wireframe, Tested design, Final design. A short finding can follow a colon. | "Wireframe: the Deposit button in the top bar was later removed" |
+| Set of distinct options (e.g. six sketches) | One descriptive line per option. | Registration sketches |
+| Table | No caption. A heading or H4 title goes above the table. | "Methods, and the limit of each" |
+| Stats row, quote | No caption. Quotes use Quote/Attribution. | |
+
+- Style: Body/Caption, text/tertiary.
+- Position: below the figure, left-aligned, starting at the image's left edge (caption width = image width, height hugs). Never centred.
+- Spanish: same rules; labels are Boceto, Wireframe, Diseño testeado, Diseño final.
+- Body/Caption is also used for non-caption small text (stat sub-labels, journey-map cells, segment labels); these rules don't apply there.
+
+## Grid
+Content area: 1096px. 12 columns × 62px with 32px gutters (layout/grid-gutter). In Figma the grid sits on the case study frame, offset 524px, hidden by default (Ctrl+G to show).
+
+| Layout | Widths | Columns |
+|---|---|---|
+| Halves | 532 + 532 | 6 + 6 |
+| Thirds | 344 × 3 | 4 each |
+| Quarters | 250 × 4 | 3 each |
+| Label + content | 344 + 720 | 4 + 8 |
+| Reading column | 720 | 8 |
+| Wide list (e.g. "How might we") | 814 | 9 |
+
+Every column split uses the 32px gutter.
+
+### Responsive grid (agreed 10 Dec 2026)
+Figma only defines the desktop grid. Smaller screens use:
+
+| Breakpoint | Columns | Gutter | Side margin | Behaviour |
+|---|---|---|---|---|
+| Desktop ≥ 1100px | 12 × 62 | 32 | 24 (content centred at 1096) | As in Figma. Between 1100 and 1368px everything scales down evenly. |
+| Tablet 600–1099px | 8 | 24 | 32 | Halves (6 + 6) stay side by side as 4 + 4. Thirds and quarters go two per row (4 + 4). Label + content (4 + 8) stacks. Case study side menu becomes a collapsible "On this page". |
+| Phone < 600px | 4 | 16 | 20 | Everything stacks. H1 40/48, H2 32/40, H3 24/32, Big stat 56/64. |
+
+Always horizontal at every size: number badge + text, "label ··· value" rows, meta lines (Tote · Racing · 2024), journey-step chips (they wrap). The Deposit journey map keeps its matrix and scrolls sideways below 1100px.
+In code: `--grid-gutter` and `--page-margin` in `css/tokens.css`; row classes `cols-2`, `cols-3`, `cols-4`, `cols-split`, `keep`.
+
+## Spacing (Figma variable collection "Spacing")
+Primitives: space-4, 8, 12, 16, 24, 32, 40, 48, 64, 80, 112.
+
+| Token | Value | Use |
+|---|---|---|
+| layout/section-gap | 112 | Between case-study sections |
+| layout/divider-gap | 64 | Blocks within a section, rows split by a divider |
+| layout/header-to-content | 40 | Section intro to its content |
+| layout/grid-gutter | 32 | Grid gutter and all column gaps |
+| layout/card-padding | 32 | Card padding |
+| layout/heading-to-lead | 24 | Heading to intro paragraph |
+| layout/stack-md | 16 | Text groups in cards, list items, table row padding |
+| layout/stack-sm | 8 | Label to value, tight stacks |
+| layout/reading-column | 720 | Max width for paragraphs (8 columns) |
+
+## Corner radius (Figma variable collection "Radius")
+| Token | Value | Use |
+|---|---|---|
+| radius/button | 12 | Buttons |
+| radius/card | 16 | Images and cards |
+| radius/container | 24 | Large containers: media boxes, hero cards, impact card |
+| radius/full | 999 | Number badges |
+
+## Components
+### Button / Primary
+Primary call to action, e.g. "Read case study" on the homepage case study rows.
+
+- Variant property: State = Default, Hover, Pressed
+- Text property: Label (UI/Button and link, text/inverse)
+- Padding: space-12 top and bottom, space-16 left and right; radius/button
+- Fills: button/primary/default, /hover, /pressed
+- Prototype: Default changes to Hover on hover (150ms ease-out) and to Pressed on press (100ms); Hover changes to Pressed on press. Both revert automatically.
+- Use instances only; don't detach. Change the text through the Label property.
+
+### Language switch
+Top-nav language switch, codes "EN | ES". Variants Current=English / Current=Español. Current language is plain text; the other is an underlined link. Each code needs a full accessible name in code. 48px-tall options. Placed 24px left of LinkedIn/CV on every page.
+
+### Design Process (Deposit sketch/wireframe card)
+Local component used on EN and ES Deposit only. Caption widths are set in the component (464 under the sketch, 376 under the wireframes) because instances can't override them.

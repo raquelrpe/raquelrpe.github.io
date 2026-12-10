@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rethinking multi-city booking for Iberia · Raquel Riquelme Pérez, UX/UI Designer</title>
+<meta name="description" content="A research-led concept to help flexible travellers compare fares without starting over.">
+<link rel="canonical" href="https://raquelrpe.github.io/iberia.html">
+<link rel="alternate" hreflang="en" href="https://raquelrpe.github.io/iberia.html">
+<link rel="alternate" hreflang="es" href="https://raquelrpe.github.io/es/iberia.html">
+<link rel="alternate" hreflang="x-default" href="https://raquelrpe.github.io/iberia.html">
+<link rel="preload" href="assets/fonts/InterVariable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/site.css">
+<script src="js/site.js" defer></script>
+</head>
+<body class="case-study">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container nav-bar">
+    <nav aria-label="Main"><ul class="nav-links"><li><a href="index.html">Home</a></li><li><a href="index.html#case-studies">Projects</a></li><li><a href="index.html#about">About me</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+    <div class="nav-actions">
+      <div class="lang-switch"><span class="lang-opt" aria-current="true" lang="en"><abbr title="English" aria-label="English">EN</abbr></span><span class="lang-div" aria-hidden="true"></span><a class="lang-opt" href="es/iberia.html" hreflang="es" lang="es" aria-label="Español">ES</a></div>
+      <a class="icon-btn" href="https://www.linkedin.com/in/rriquelmeperez" target="_blank" rel="noopener" aria-label="LinkedIn (opens in a new tab)"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a>
+      <a class="icon-btn cv-btn" href="cv/Raquel_Riquelme_CV_EN.pdf" target="_blank" rel="noopener">CV<span class="sr-only"> (PDF) (opens in a new tab)</span></a>
+    </div>
+  </div>
+</header>
+<div class="container cs-layout">
+  <aside class="cs-side">
+    <a class="back-link ui" href="index.html"><span aria-hidden="true">←</span> Back</a>
+    <details class="toc" open>
+      <summary class="ui">On this page</summary>
+      <nav aria-label="Sections"><ul><li><a href="#overview">Overview</a></li><li><a href="#starting-point">Starting point</a></li><li><a href="#research-approach">Research approach</a></li><li><a href="#audit-and-benchmark">Audit and benchmark</a></li><li><a href="#what-the-sessions-showed">What the sessions showed</a></li><li><a href="#who-i-designed-for">Who I designed for</a></li><li><a href="#design-process">Design process</a></li><li><a href="#final-design">Final design</a></li><li><a href="#next-steps">Next steps</a></li><li><a href="#what-i-learned">What I learned</a></li></ul></nav>
+    </details>
+  </aside>
+  <main id="main" class="cs-main">
+<header class="cs-hero"><div class="stack a-start" style="--gap:var(--space-80)">
+<div class="stack a-start fill" style="--gap:56px">
+<div class="stack a-start fill" style="--gap:var(--space-16)">
+<h1 class="h1 fill">Rethinking multi-city booking for Iberia</h1>
+<p class="hero-sub" style="width:720px;max-width:100%">A research-led concept to help flexible travellers compare fares without starting over.</p>
+</div>
+<dl class="meta"><div><dt>Project</dt><dd>Academic concept, MMU · Not affiliated with Iberia</dd></div><div><dt>Role</dt><dd>Solo UX researcher and designer</dd></div><div><dt>Tools</dt><dd>Tobii Pro, Figma, Miro</dd></div><div><dt>Timeline</dt><dd>Jan–May 2025</dd></div></dl>
+</div>
+<div class="stack a-center bg-card fill" style="--gap:var(--space-24);padding:var(--space-40) var(--space-112) var(--space-40) var(--space-112);border-radius:var(--radius-container)">
+<div class="media fill"><img src="assets/img/iberia/macbook.webp" width="1064" height="571" alt="The redesigned Iberia multi-city results page on a laptop" loading="lazy" decoding="async"></div>
+<p class="ghost-wrap"><a href="https://www.figma.com/proto/x3U4Y4Mcx1Mk4Ph4OQ8BjZ/Iberia?node-id=46-41425&amp;viewport=431%2C1684%2C0.2&amp;t=GdMYnDOkY4IMUJoB-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;starting-point-node-id=46%3A41425&amp;show-proto-sidebar=1&amp;page-id=39%3A37454" target="_blank" rel="noopener" class="ghost"><span class="ghost-label">Try the prototype</span><span class="sr-only"> (opens in a new tab)</span><svg class="ghost-arrow" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M1.33 8c0-.3.23-.55.52-.59l.08-.01h12.13c.33 0 .6.27.6.6 0 .3-.22.55-.52.59l-.08.01H1.94a.6.6 0 0 1-.6-.6Z"/><path fill="currentColor" d="M8.74 3.68a.58.58 0 0 1 0-.84.62.62 0 0 1 .79-.06l.07.06 4.89 4.74c.22.21.24.54.06.77l-.06.07-4.89 4.74a.62.62 0 0 1-.86 0 .58.58 0 0 1-.06-.77l.06-.07L13.2 8 8.74 3.68Z"/></svg></a></p>
+</div>
+</div></header>
+<section id="overview" class="stack a-start" style="--gap:var(--space-64)">
+<div class="row a-start fill cols-split" style="--gap:var(--grid-gutter)">
+<h2 class="h2 fixed" style="--w:344px">Challenge</h2>
+<p class="body c-primary fill">To check whether flying a day later is cheaper, travellers have to change their dates. “Change search” then sends them back to the homepage and wipes their itinerary. And the total price only appears after both flights are picked, so people find out the cost too late and start again.</p>
+</div>
+<hr>
+<div class="row a-start fill cols-split" style="--gap:var(--grid-gutter)">
+<h2 class="h2 fixed" style="--w:344px">Solution</h2>
+<p class="body c-primary fill">I moved trip type to the top so multi-city is seen first, and added prices to the calendar with a flexible-dates option. People can now edit dates on the results page without starting over, and a grid compares flight combinations side by side.</p>
+</div>
+<hr>
+<div class="row a-start fill cols-split" style="--gap:var(--grid-gutter)">
+<h2 class="h2 fixed" style="--w:344px">Key findings</h2>
+<div class="row a-start bg-page fill cols-2" style="--gap:var(--grid-gutter);border-radius:var(--radius-container)">
+<div class="stack a-start fill stretch" style="--gap:var(--space-8)">
+<p class="big-stat">5 of 5</p>
+<p class="stat-label fill">restarted their search to change a date</p>
+</div>
+<div class="stack j-center a-start fill stretch" style="--gap:var(--space-8)">
+<p class="big-stat">3 of 5</p>
+<p class="stat-label fill">missed the trip-type option on the homepage</p>
+</div>
+</div>
+</div>
+<hr>
+</section>
+<section id="starting-point" class="stack j-end a-start" style="--gap:var(--space-40)">
+<div class="stack a-start fill" style="--gap:var(--space-24)">
+<h2 class="h2 fill">Starting point</h2>
+<p class="lead" style="width:720px;max-width:100%">Multi-city trips are common: 94% of long-haul travellers planning to visit Europe in early 2025 intended to see more than one country (European Travel Commission). Yet comparing multi-city fares on Iberia is slow, which gives flexible travellers a reason to book elsewhere. So the question was: </p>
+<p class="card-title c-secondary" style="width:720px;max-width:100%">How might we let flexible travellers compare dates and prices without losing their itinerary?</p>
+</div>
+<div class="row a-start fill cols-2" style="--gap:var(--grid-gutter)">
+<div class="stack a-start fill" style="--gap:var(--space-16)">
+<div class="stack a-start fill" style="--gap:2px">
+<h3 class="h4 fill">Return trip</h3>
+<p class="body fill">Prices for nearby dates, and the search can be edited on the same page.</p>
+</div>
+<div class="media fill"><img src="assets/img/iberia/image-return-trip.webp" width="532" height="202" alt="Iberia return-trip results with prices for nearby dates" loading="lazy" decoding="async"></div>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-16)">
+<div class="stack a-start fill" style="--gap:2px">
+<h3 class="h4 fill">Multi-city trip</h3>
+<p class="body fill">No prices by date, and “Change search” sends people back to the homepage.</p>
+</div>
+<div class="media fill"><img src="assets/img/iberia/image-multi-city.webp" width="532" height="202" alt="Iberia multi-city results with the prompt to go back to the homepage" loading="lazy" decoding="async"></div>
+</div>
+</div>
+</section>
+<section id="research-approach" class="stack a-start" style="--gap:var(--space-40)">
+<div class="stack a-start fill" style="--gap:var(--space-24)">
+<h2 class="h2 fill">Research approach</h2>
+<p class="lead" style="width:720px;max-width:100%">I combined an audit and benchmark with eye-tracking sessions and interviews, to see both what was missing and where real travellers struggled. I covered research, definition, ideation and prototyping, but stopped before testing the redesign.</p>
+</div>
+<div class="row a-center bg-page fill cols-2" style="--gap:var(--grid-gutter);border-radius:var(--radius-container)">
+<div class="stack a-start fixed" style="--gap:var(--space-8);--w:344px">
+<p class="big-stat">5</p>
+<p class="stat-label fill" style="max-width:200px">participants who fly at least once a year</p>
+</div>
+<div class="stack a-start fixed" style="--gap:var(--space-8);--w:344px">
+<p class="big-stat">45–60</p>
+<p class="stat-label fill" style="max-width:200px">minutes per moderated session, on desktop</p>
+</div>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-64)">
+<div class="stack a-start fill" style="--gap:var(--space-24)">
+<h3 class="h4">Research goals</h3>
+<div class="row a-start cols-3" style="--gap:var(--grid-gutter)">
+<div class="stack a-start bg-card fixed stretch" style="--gap:var(--space-12);padding:var(--space-24);border-radius:var(--radius-card);--w:344px">
+<span class="badge">1</span>
+<p class="body c-primary fill">Find where people hesitate, get lost or restart</p>
+</div>
+<div class="stack a-start bg-card fixed" style="--gap:var(--space-12);padding:var(--space-24);border-radius:var(--radius-card);--w:344px">
+<span class="badge">2</span>
+<p class="body c-primary fill">Understand how flexible travellers build itineraries and compare prices</p>
+</div>
+<div class="stack a-start bg-card fixed stretch" style="--gap:var(--space-12);padding:var(--space-24);border-radius:var(--radius-card);--w:344px">
+<span class="badge">3</span>
+<p class="body c-primary fill">Find which features hurt efficiency or confidence</p>
+</div>
+</div>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-24)">
+<h3 class="h4">Methods, and the limit of each</h3>
+<div class="table-wrap" tabindex="0"><table class="tbl"><colgroup><col style="width:25.73%"><col style="width:42.88%"><col style="width:31.39%"></colgroup><thead><tr><th scope="col" style="padding:0px 32px 12px 0">Method</th><th scope="col" style="padding:0px 32px 12px 0">What it showed</th><th scope="col" style="padding:0px 0px 12px 0">Limit</th></tr></thead><tbody><tr><td style="padding:16px 32px 16px 0">Customer analysis</td><td style="padding:16px 32px 16px 0">Who I was designing for: leisure travellers booking independently on desktop</td><td style="padding:16px 0px 16px 0">Kairos Future data, not Iberia’s own users</td></tr><tr><td style="padding:16px 32px 16px 0">UX audit</td><td style="padding:16px 32px 16px 0">Multi-city has no price comparison across dates; return trips do</td><td style="padding:16px 0px 16px 0">My own expert review, not yet tested with users</td></tr><tr><td style="padding:16px 32px 16px 0">Benchmark</td><td style="padding:16px 32px 16px 0">Search engines compare prices across dates; Iberia doesn’t</td><td style="padding:16px 0px 16px 0">Can’t see Iberia’s technical constraints</td></tr><tr><td style="padding:16px 32px 16px 0">Eye tracking</td><td style="padding:16px 32px 16px 0">Where attention went and where people stalled</td><td style="padding:16px 0px 16px 0">Shows where, not why, and only five people</td></tr><tr><td style="padding:16px 32px 16px 0">Interviews</td><td style="padding:16px 32px 16px 0">Why people behaved as they did, in their own words</td><td style="padding:16px 0px 16px 0">Self-reported, and I interpreted it</td></tr></tbody></table></div>
+</div>
+</div>
+</section>
+<section id="audit-and-benchmark" class="stack a-start" style="--gap:var(--space-112)">
+<div class="stack a-start fill" style="--gap:var(--space-40)">
+<div class="stack a-start fill" style="--gap:var(--space-24)">
+<h2 class="h2 fill">Audit</h2>
+<p class="lead" style="width:720px;max-width:100%">I mapped both Iberia flows step by step. Return trips let people compare prices across nearby dates and edit their search on the same page. Multi-city does neither: there are no prices by date, and “Change search” sends people back to the homepage.</p>
+</div>
+<div class="media fill"><img src="assets/img/iberia/audit-diagram.webp" srcset="assets/img/iberia/audit-diagram.webp 1x, assets/img/iberia/audit-diagram@2x.webp 2x" width="1098" height="510" alt="Step-by-step map of Iberia’s return trip and multiple journeys flows, marking what works well and the pain points" loading="lazy" decoding="async"></div>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-40)">
+<h2 class="h2 fill">Benchmark</h2>
+<p class="lead" style="width:720px;max-width:100%">I compared Iberia with three other airlines and three flight search engines. The search engines show prices across nearby dates for both trip types; most airlines only do it for return trips. In the table, green means a feature is there, yellow means partly, and salmon means it’s missing.</p>
+<div class="media fill"><img src="assets/img/iberia/row-airlines.webp" width="1096" height="445" alt="Benchmark table comparing Iberia, British Airways, Finnair, Lufthansa, Skyscanner, Google Flights and Momondo on prices on the calendar, day-price comparison and editing a search, for return and multi-city trips" loading="lazy" decoding="async"></div>
+</div>
+</section>
+<section id="what-the-sessions-showed" class="stack a-start" style="--gap:var(--space-40)">
+<div class="stack a-start fill" style="--gap:var(--space-24)">
+<h2 class="h2 fill">What the sessions showed</h2>
+<p class="lead" style="width:720px;max-width:100%">Five people who fly at least once a year each tried to book the same multi-city trip for two: Manchester to Madrid, then Barcelona back to Manchester. Midway, they compared prices across a ±3 day range and changed a date. I recorded their gaze with Tobii Pro and interviewed them straight after.</p>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-16);border-radius:var(--radius-card)">
+<div class="stack a-start wrap fill" style="--gap:var(--space-64)">
+<div class="row a-start fixed cols-2" style="--gap:var(--grid-gutter);--w:1096px">
+<div class="stack a-start fill" style="--gap:var(--space-12);max-width:760px">
+<div class="row a-start keep" style="--gap:var(--space-12)">
+<div class="row a-start bg-card keep" style="padding:var(--space-8);border-radius:6px">
+<p class="caption c-secondary">Eye tracking</p>
+</div>
+</div>
+<p class="card-title fill">3 of 5 missed multi-city at first</p>
+<p class="body fill" style="max-width:648px">They began searching as if it were a return trip and overlooked the trip-type dropdown. Some noticed after a pause, and others only on the results page, having already searched.</p>
+</div>
+<figure class="stack a-start fill" style="--gap:var(--space-12);padding:var(--space-48) 0 0 0"><div class="media fill"><img src="assets/img/iberia/image-gaze-plot-homepage-search.webp" width="532" height="289" alt="Gaze plot over the Iberia homepage search" loading="lazy" decoding="async"></div>
+<figcaption class="caption c-secondary fill">Gaze followed an F-shaped scan and skipped the dropdown.</figcaption></figure>
+</div>
+<div class="row a-start fixed cols-2" style="--gap:var(--grid-gutter);--w:1096px">
+<div class="stack a-start fill" style="--gap:var(--space-12);max-width:760px">
+<div class="row a-start keep" style="--gap:var(--space-12)">
+<div class="row a-start bg-card keep" style="padding:var(--space-8);border-radius:6px">
+<p class="caption c-secondary">Interviews</p>
+</div>
+</div>
+<p class="card-title fill">Restarting became the strategy</p>
+<p class="body fill" style="max-width:648px">Participants expected to edit their search inside the results. Without that, they started over each time, repeating the whole search. They asked for a calendar so they could compare days without searching again.</p>
+</div>
+<div class="stack a-start fixed stretch" style="--gap:var(--space-12);padding:var(--space-48) 0 0 0;border-radius:var(--radius-container);--w:532px">
+<div class="row a-center keep" style="--gap:var(--space-12)">
+<div class="media fixed" style="--w:56px"><img src="assets/img/iberia/participant-avatar.webp" width="56" height="56" alt="Illustrated avatar, head in hand" loading="lazy" decoding="async"></div>
+<p class="attribution">Participant 2</p>
+</div>
+<div class="row a-center bg-card fill cols-1" style="--gap:10px;padding:var(--space-16) var(--space-24) var(--space-16) var(--space-24);border-radius:8px">
+<p class="quote fill">Trial and error of trying to find the cheapest price.</p>
+</div>
+</div>
+</div>
+<div class="row a-start fixed cols-2" style="--gap:var(--grid-gutter);--w:1096px">
+<div class="stack a-start fill" style="--gap:var(--space-12);max-width:760px">
+<div class="row a-start keep" style="--gap:var(--space-12)">
+<div class="row a-start bg-card keep" style="padding:var(--space-8);border-radius:6px">
+<p class="caption c-secondary">Eye tracking</p>
+</div>
+<div class="row a-start bg-card keep" style="padding:var(--space-8);border-radius:6px">
+<p class="caption c-secondary">Interviews</p>
+</div>
+</div>
+<p class="card-title fill">The real price arrived too late</p>
+<p class="body fill" style="max-width:648px">The total only appeared once both flights were chosen. All five revised their dates after seeing it, and several assumed earlier prices were for the whole group.</p>
+</div>
+<div class="stack a-start fixed stretch" style="--gap:var(--space-12);padding:var(--space-48) 0 0 0;border-radius:var(--radius-container);--w:532px">
+<div class="row a-center keep" style="--gap:var(--space-12)">
+<div class="media fixed" style="--w:56px"><img src="assets/img/iberia/participant-avatar-2.webp" width="56" height="56" alt="Illustrated avatar of a woman with glasses" loading="lazy" decoding="async"></div>
+<p class="attribution">Participant 3</p>
+</div>
+<div class="row a-center bg-card fill cols-1" style="--gap:10px;padding:var(--space-16) var(--space-24) var(--space-16) var(--space-24);border-radius:8px">
+<p class="quote fill">I kind of forgot that it was per person.</p>
+</div>
+</div>
+</div>
+<div class="row a-start fixed cols-2" style="--gap:var(--grid-gutter);--w:1096px">
+<div class="stack a-start fill" style="--gap:var(--space-12);max-width:760px">
+<div class="row a-start keep" style="--gap:var(--space-12)">
+<div class="row a-start bg-card keep" style="padding:var(--space-8);border-radius:6px">
+<p class="caption c-secondary">Eye tracking</p>
+</div>
+</div>
+<p class="card-title fill">Hesitation at the fare step</p>
+<p class="body fill" style="max-width:648px">All participants paused to compare extras between flights, and the Flexible Fare prompt caused longer pauses. This suggests they wanted confirmation before continuing. Nobody mentioned it in interviews, so I treated it as a hypothesis, not a finding.</p>
+</div>
+<figure class="stack a-start fill" style="--gap:var(--space-12);padding:var(--space-48) 0 0 0"><div class="media fill"><img src="assets/img/iberia/evidence-images.webp" width="532" height="192" alt="Gaze plot and heatmap of the fare step" loading="lazy" decoding="async"></div>
+<figcaption class="caption c-secondary fill">Gaze plot (left) and heatmap (right) of the fare step.</figcaption></figure>
+</div>
+</div>
+</div>
+</section>
+<section id="who-i-designed-for" class="stack a-start" style="--gap:var(--space-40)">
+<div class="stack a-start fill" style="--gap:var(--space-24)">
+<h2 class="h2">Who I designed for</h2>
+<p class="lead" style="width:720px;max-width:100%">Based on this research and public travel-segmentation data, not on Iberia’s own users.</p>
+</div>
+<div class="media fill"><img src="assets/img/iberia/persona.webp" srcset="assets/img/iberia/persona.webp 1x, assets/img/iberia/persona@2x.webp 2x" width="1096" height="744" alt="Persona card for Sophie, the flexible traveller I designed for" loading="lazy" decoding="async"></div>
+</section>
+<section id="design-process" class="stack a-start" style="--gap:var(--space-64)">
+<h2 class="h2 fill">Design process</h2>
+<div class="stack a-start fill" style="--gap:var(--space-32)">
+<div class="stack a-start fill" style="--gap:var(--space-16)">
+<h3 class="h3">What the design had to do</h3>
+<p class="body fill" style="max-width:648px">I turned the findings into six requirements, each tied to evidence from the research, and ranked them with MoSCoW. The four must-haves became the core of the final design.</p>
+</div>
+<div class="table-wrap" tabindex="0"><table class="tbl"><colgroup><col style="width:5.57%"><col style="width:23.54%"><col style="width:22.81%"><col style="width:34.03%"><col style="width:14.05%"></colgroup><thead><tr><th scope="col" style="padding:0px 32px 12px 0">ID</th><th scope="col" style="padding:0px 32px 12px 0">Requirement</th><th scope="col" style="padding:0px 32px 12px 0">Screen</th><th scope="col" style="padding:0px 32px 12px 0">Evidence</th><th scope="col" style="padding:0px 0px 12px 0">Priority (MoSCoW)</th></tr></thead><tbody><tr><td style="padding:16px 32px 16px 0">R1</td><td style="padding:16px 32px 16px 0">Make trip type visible</td><td style="padding:16px 32px 16px 0">Homepage</td><td style="padding:16px 32px 16px 0">3 of 5 missed it</td><td style="padding:16px 0px 16px 0">Must-have</td></tr><tr><td style="padding:16px 32px 16px 0">R2</td><td style="padding:16px 32px 16px 0">Prices on the calendar</td><td style="padding:16px 32px 16px 0">Homepage, search</td><td style="padding:16px 32px 16px 0">No date prices in multi-city</td><td style="padding:16px 0px 16px 0">Must-have</td></tr><tr><td style="padding:16px 32px 16px 0">R3</td><td style="padding:16px 32px 16px 0">Edit without restarting</td><td style="padding:16px 32px 16px 0">Search results</td><td style="padding:16px 32px 16px 0">5 of 5 restarted</td><td style="padding:16px 0px 16px 0">Must-have</td></tr><tr><td style="padding:16px 32px 16px 0">R4</td><td style="padding:16px 32px 16px 0">Compare dates in results</td><td style="padding:16px 32px 16px 0">Search results</td><td style="padding:16px 32px 16px 0">Participants asked for a date calendar</td><td style="padding:16px 0px 16px 0">Must-have</td></tr><tr><td style="padding:16px 32px 16px 0">R5</td><td style="padding:16px 32px 16px 0">Label per person vs total</td><td style="padding:16px 32px 16px 0">Search results, summary</td><td style="padding:16px 32px 16px 0">Several assumed group prices</td><td style="padding:16px 0px 16px 0">Should-have</td></tr><tr><td style="padding:16px 32px 16px 0">R6</td><td style="padding:16px 32px 16px 0">Clarify fare differences</td><td style="padding:16px 32px 16px 0">Search results</td><td style="padding:16px 32px 16px 0">Hesitation at the fare step</td><td style="padding:16px 0px 16px 0">Should-have</td></tr></tbody></table></div>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-32)">
+<div class="stack a-start fill" style="--gap:var(--space-16)">
+<h3 class="h3">Redesigned flow</h3>
+<p class="body fill" style="max-width:648px">I redesigned the multi-city flow around the six requirements. The changes focus on three things: making trip type visible, editing a search without restarting, and comparing prices across dates.</p>
+</div>
+<div class="media fixed" style="--w:1096px"><img src="assets/img/iberia/figure-return-trip.webp" srcset="assets/img/iberia/figure-return-trip.webp 1x, assets/img/iberia/figure-return-trip@2x.webp 2x" width="1096" height="387" alt="Redesigned multiple journeys flow, with notes on moving the option to the homepage, showing outbound and return flights side by side, and editing the search without starting over" loading="lazy" decoding="async"></div>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-32)">
+<div class="stack a-start fill" style="--gap:var(--space-16)">
+<h3 class="h3">Patterns I borrowed</h3>
+<p class="body fill" style="max-width:648px">Skyscanner, Google Flights and Momondo all show prices across nearby dates, using calendars, grids and colour coding. I borrowed those patterns so people can compare dates at a glance instead of searching one day at a time.</p>
+</div>
+<div class="row a-start fill cols-3" style="--gap:var(--grid-gutter)">
+<div class="stack a-start fill" style="--gap:var(--space-16)">
+<div class="stack a-start fill" style="--gap:2px">
+<h4 class="h4 fill">Colour-coded calendars</h4>
+<p class="body fill">Booking sites colour each date by price, so cheaper days stand out</p>
+</div>
+<div class="media fill"><img src="assets/img/iberia/images-colour-coded-calendars-on-four-booking-si.webp" width="344" height="240" alt="Colour-coded calendars on four booking sites" loading="lazy" decoding="async"></div>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-16)">
+<div class="stack a-start fill" style="--gap:2px">
+<h4 class="h4 fill">Prices by month</h4>
+<p class="body fill">Skyscanner’s “Flexible dates” shows the cheapest fare each month</p>
+</div>
+<div class="media fixed" style="--w:344px"><img src="assets/img/iberia/image-skyscanner-flexible-dates-view-with-prices.webp" width="344" height="240" alt="Skyscanner “Flexible dates” view with prices by month" loading="lazy" decoding="async"></div>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-16)">
+<div class="stack a-start fill" style="--gap:2px">
+<h4 class="h4 fill">Outbound and return grid</h4>
+<p class="body fill">A date grid shows the best-value pair at a glance</p>
+</div>
+<div class="media fixed" style="--w:344px"><img src="assets/img/iberia/image-date-grid-with-outbound-and-return-prices.webp" width="344" height="240" alt="Date grid with outbound and return prices" loading="lazy" decoding="async"></div>
+</div>
+</div>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-32)">
+<div class="stack a-start fill" style="--gap:var(--space-16)">
+<h3 class="h3">Sketches and wireframes</h3>
+<p class="body fill" style="max-width:648px">I sketched and wireframed a flexible-date calendar, a two-flight price grid and an editable results view, then built the high-fidelity screens from there.</p>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-64)">
+<div class="stack a-start fill" style="--gap:var(--space-64)">
+<div class="stack a-start fill" style="--gap:var(--space-24)">
+<div class="row a-end fill cols-1" style="--gap:var(--space-16)">
+<h4 class="h4 c-secondary">Main journey</h4>
+</div>
+<div class="row a-start fill cols-2" style="--gap:var(--grid-gutter)">
+<figure class="stack a-start fill" style="--gap:var(--space-12)"><div class="media fill"><img src="assets/img/iberia/image-main-journey-sketch.webp" width="532" height="121" alt="Main journey sketch" loading="lazy" decoding="async"></div>
+<figcaption class="caption fill">Sketch</figcaption></figure>
+<figure class="stack a-start fill" style="--gap:var(--space-12)"><div class="media fill"><img src="assets/img/iberia/image-main-journey-wireframe.webp" width="532" height="121" alt="Main journey wireframe" loading="lazy" decoding="async"></div>
+<figcaption class="caption fill">Wireframe</figcaption></figure>
+</div>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-24)">
+<div class="row a-end fill cols-1" style="--gap:var(--space-16)">
+<h4 class="h4 c-secondary">Price comparison tools</h4>
+</div>
+<div class="row a-start fill cols-2" style="--gap:var(--grid-gutter)">
+<figure class="stack a-start fill" style="--gap:var(--space-12)"><div class="media fill"><img src="assets/img/iberia/image-price-comparison-tools-sketch.webp" width="532" height="155" alt="Price comparison tools sketch" loading="lazy" decoding="async"></div>
+<figcaption class="caption fill">Sketch</figcaption></figure>
+<figure class="stack a-start fill" style="--gap:var(--space-12)"><div class="media fill"><img src="assets/img/iberia/image-price-comparison-tools-wireframe.webp" width="532" height="155" alt="Price comparison tools wireframe" loading="lazy" decoding="async"></div>
+<figcaption class="caption fill">Wireframe</figcaption></figure>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="final-design" class="stack a-start" style="--gap:var(--space-40)">
+<h2 class="h2">Final design</h2>
+<div class="stack a-start fill" style="--gap:var(--space-64)">
+<div class="row a-start fill cols-2" style="--gap:var(--grid-gutter)">
+<div class="stack a-start fixed" style="--gap:var(--space-12);--w:532px">
+<div class="stack a-start fill" style="--gap:var(--space-4)">
+<p class="card-title fill">Search starts with trip type in view</p>
+<p class="caption fill">Meets R1</p>
+</div>
+<p id="desc-iberia-01-trip-type" class="body fill">Multi-city now sits where people look first, so nobody sets up the wrong trip. I moved the trip type dropdown to the top of the page and let people start a multi-city search straight from the homepage, which removes a context switch. The return-trip layout follows the same pattern, so both flows feel consistent.</p>
+</div>
+<div class="video fixed" style="--w:532px"><video controls autoplay muted loop playsinline preload="metadata" poster="assets/img/iberia/video-iberia-01-trip-type-mp4-poster.webp" width="532" height="322" aria-label="Video: Search starts with trip type in view" aria-describedby="desc-iberia-01-trip-type"><source src="assets/video/iberia-01-trip-type.mp4" type="video/mp4"></video></div>
+</div>
+<div class="row a-start fill cols-2" style="--gap:var(--grid-gutter)">
+<div class="stack a-start fixed" style="--gap:var(--space-12);--w:532px">
+<div class="stack a-start fill" style="--gap:var(--space-4)">
+<p class="card-title fill">Prices on the calendar</p>
+<p class="caption fill">Meets R2</p>
+</div>
+<p id="desc-iberia-02-calendar-prices" class="body fill">Each date shows its price, colour-coded, so travellers can see cheaper days at a glance. The calendar borrows this pattern from Skyscanner and Google Flights, and a new “Flexible dates” option searches a whole month, which suits price-driven users like Sophie.</p>
+</div>
+<div class="video fixed" style="--w:532px"><video controls autoplay muted loop playsinline preload="metadata" poster="assets/img/iberia/video-iberia-02-calendar-prices-mp4-poster.webp" width="532" height="322" aria-label="Video: Prices on the calendar" aria-describedby="desc-iberia-02-calendar-prices"><source src="assets/video/iberia-02-calendar-prices.mp4" type="video/mp4"></video></div>
+</div>
+<div class="row a-start fill cols-2" style="--gap:var(--grid-gutter)">
+<div class="stack a-start fixed" style="--gap:var(--space-12);--w:532px">
+<div class="stack a-start fill" style="--gap:var(--space-4)">
+<p class="card-title fill">Edit without restarting</p>
+<p class="caption fill">Meets R3</p>
+</div>
+<p id="desc-iberia-03-edit-search" class="body fill">People can now change travel dates directly on the results page, as they already can on return trips, so they no longer restart and lose their progress.</p>
+</div>
+<div class="video fixed" style="--w:532px"><video controls autoplay muted loop playsinline preload="metadata" poster="assets/img/iberia/video-iberia-03-edit-search-mp4-poster.webp" width="532" height="322" aria-label="Video: Edit without restarting" aria-describedby="desc-iberia-03-edit-search"><source src="assets/video/iberia-03-edit-search.mp4" type="video/mp4"></video></div>
+</div>
+<div class="row a-start fill cols-2" style="--gap:var(--grid-gutter)">
+<div class="stack a-start fixed" style="--gap:var(--space-12);--w:532px">
+<div class="stack a-start fill" style="--gap:var(--space-4)">
+<p class="card-title fill">Compare flight combinations side by side</p>
+<p class="caption fill">Meets R4</p>
+</div>
+<p id="desc-iberia-04-date-grid" class="body fill">A date grid shows outbound and return prices side by side, as Google Flights does. With three or more flights the grid doesn’t appear, so the calendar stays.</p>
+</div>
+<div class="video fixed" style="--w:532px"><video controls autoplay muted loop playsinline preload="metadata" poster="assets/img/iberia/video-iberia-04-date-grid-mp4-poster.webp" width="532" height="322" aria-label="Video: Compare flight combinations side by side" aria-describedby="desc-iberia-04-date-grid"><source src="assets/video/iberia-04-date-grid.mp4" type="video/mp4"></video></div>
+</div>
+<div class="row a-start fill cols-2" style="--gap:var(--grid-gutter)">
+<div class="stack a-start fixed" style="--gap:var(--space-12);--w:532px">
+<div class="stack a-start fill" style="--gap:var(--space-4)">
+<p class="card-title fill">See the real price before choosing</p>
+<p class="caption fill">Meets R5 and R6</p>
+</div>
+<p class="body fill">Each fare shows the price per person with the total underneath and what’s included, and the final price for every traveller appears before checkout.</p>
+</div>
+<div class="media fixed" style="--w:532px"><img src="assets/img/iberia/image-fare-step-with-fares-totals-and-final-pric.webp" width="532" height="459" alt="Fare step with fares, totals and the final price" loading="lazy" decoding="async"></div>
+</div>
+</div>
+</section>
+<section class="stack a-start" style="--gap:var(--space-64)">
+<hr>
+<div id="next-steps" class="row a-start fill cols-split" style="--gap:var(--grid-gutter)">
+<h2 class="h2 fixed" style="--w:344px">Next steps</h2>
+<div class="stack a-start fill" style="--gap:var(--space-32)">
+<p class="body fill">This was an academic concept, so the redesign was never tested. If I took it further, I’d test it against the current flow, measuring search restarts, task success and time to a suitable fare. With access to Iberia’s analytics, I’d also track conversion, abandonment and NPS.</p>
+</div>
+</div>
+<hr>
+<div id="what-i-learned" class="row a-start fill cols-split" style="--gap:var(--grid-gutter)">
+<h2 class="h2 fixed" style="--w:344px">What I learned</h2>
+<p class="body fill">The research was solid; the validation was where I ran short. Gaze data shows where people struggle, not why: the fare-label confusion only showed up in the heatmaps, so I treated it as a hypothesis. And five convenience participants showed the problems clearly, but not how common they are.</p>
+</div>
+<hr>
+<div class="row a-start fill cols-split" style="--gap:var(--grid-gutter)">
+<h2 class="h2 fixed" style="--w:344px">What I’d do differently</h2>
+<p class="body fill">I went from findings to high fidelity without validating wireframes. Next time, I’d show rough wireframes to five people before polishing anything. I’d pair gaze data with a follow-up question and widen the sample. On a live project, I’d also talk to Iberia’s product team about pricing rules and API limits before designing the fare grid.</p>
+</div>
+<hr>
+</section>
+<section class="stack a-start" style="--gap:var(--space-24)">
+<h2 class="h2">Want to talk about this project?</h2>
+<p class="body c-primary fill" style="max-width:648px">I’m happy to walk you through the prototype and the research. My contact details are below.</p>
+</section>
+<section class="stack a-start" style="--gap:var(--space-48);padding:0 0 var(--space-80) 0">
+<hr>
+<div class="row a-start fill cols-2" style="--gap:var(--grid-gutter)">
+<a class="proj-link prev" href="registration.html"><span class="eyebrow">Previous project</span><span class="ui c-primary"><span aria-hidden=true>←</span> Redesigning Tote’s sign-up form</span></a>
+<a class="proj-link next" href="deposit-on-games.html"><span class="eyebrow">Next project</span><span class="ui c-primary">Letting players deposit without leaving the game <span aria-hidden=true>→</span></span></a>
+</div>
+</section>
+  </main>
+</div>
+<footer class="site-footer" id="contact">
+  <div class="container">
+    <ul class="contact-list">
+      <li><img class="footer-icon" src="assets/img/shared/footer-email-address.webp" srcset="assets/img/shared/footer-email-address.webp 1x, assets/img/shared/footer-email-address@2x.webp 2x" width="88" height="88" alt="" loading="lazy" decoding="async"><span class="caption c-inverse-muted">Email address</span><a class="card-title c-inverse" href="mailto:raquelriquelmeperez@gmail.com">raquelriquelmeperez@gmail.com</a></li>
+      <li><img class="footer-icon" src="assets/img/shared/footer-location.webp" srcset="assets/img/shared/footer-location.webp 1x, assets/img/shared/footer-location@2x.webp 2x" width="88" height="88" alt="" loading="lazy" decoding="async"><span class="caption c-inverse-muted">Location</span><span class="card-title c-inverse">El Campello, Alicante</span></li>
+      <li><img class="footer-icon" src="assets/img/shared/footer-phone.webp" srcset="assets/img/shared/footer-phone.webp 1x, assets/img/shared/footer-phone@2x.webp 2x" width="88" height="88" alt="" loading="lazy" decoding="async"><span class="caption c-inverse-muted">Phone</span><a class="card-title c-inverse" href="tel:+447864625064">+44 7864625064</a></li>
+    </ul>
+    <div class="footer-bar">
+      <nav aria-label="Footer"><ul class="footer-nav"><li><a href="index.html">Home</a></li><li><a href="index.html#case-studies">Projects</a></li><li><a href="index.html#about">About me</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+      <p class="footer-logo"><span class="footer-name">Raquel Riquelme Pérez</span><span class="caption">UX/UI Designer</span></p>
+      <p class="caption c-inverse-muted">© 2026 Raquel Riquelme Pérez</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

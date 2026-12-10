@@ -1,0 +1,546 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Depositar sin salir del juego · Raquel Riquelme Pérez, Diseñadora UX/UI</title>
+<meta name="description" content="Los jugadores de casino ya pueden depositar sin salir del juego, y los que volvían a jugar tras depositar pasaron del 41% al 58%.">
+<link rel="canonical" href="https://raquelrpe.github.io/es/deposit-on-games.html">
+<link rel="alternate" hreflang="en" href="https://raquelrpe.github.io/deposit-on-games.html">
+<link rel="alternate" hreflang="es" href="https://raquelrpe.github.io/es/deposit-on-games.html">
+<link rel="alternate" hreflang="x-default" href="https://raquelrpe.github.io/deposit-on-games.html">
+<link rel="preload" href="../assets/fonts/InterVariable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/tokens.css">
+<link rel="stylesheet" href="../css/site.css">
+<script src="../js/site.js" defer></script>
+</head>
+<body class="case-study">
+<a class="skip-link" href="#main">Saltar al contenido</a>
+<header class="site-header">
+  <div class="container nav-bar">
+    <nav aria-label="Principal"><ul class="nav-links"><li><a href="index.html">Inicio</a></li><li><a href="index.html#case-studies">Proyectos</a></li><li><a href="index.html#about">Sobre mí</a></li><li><a href="#contact">Contacto</a></li></ul></nav>
+    <div class="nav-actions">
+      <div class="lang-switch"><a class="lang-opt" href="../deposit-on-games.html" hreflang="en" lang="en" aria-label="English">EN</a><span class="lang-div" aria-hidden="true"></span><span class="lang-opt" aria-current="true" lang="es"><abbr title="Español" aria-label="Español">ES</abbr></span></div>
+      <a class="icon-btn" href="https://www.linkedin.com/in/rriquelmeperez" target="_blank" rel="noopener" aria-label="LinkedIn (se abre en una pestaña nueva)"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a>
+      <a class="icon-btn cv-btn" href="../cv/Raquel_Riquelme_CV_ES.pdf" target="_blank" rel="noopener">CV<span class="sr-only"> (PDF) (se abre en una pestaña nueva)</span></a>
+    </div>
+  </div>
+</header>
+<div class="container cs-layout">
+  <aside class="cs-side">
+    <a class="back-link ui" href="index.html"><span aria-hidden="true">←</span> Volver</a>
+    <details class="toc" open>
+      <summary class="ui">En esta página</summary>
+      <nav aria-label="Secciones"><ul><li><a href="#resumen">Resumen</a></li><li><a href="#impacto">Impacto</a></li><li><a href="#punto-de-partida">Punto de partida</a></li><li><a href="#encuesta-a-jugadores">Encuesta a jugadores</a></li><li><a href="#para-quien-disene">Para quién diseñé</a></li><li><a href="#auditoria-del-customer-journey">Auditoría del customer journey</a></li><li><a href="#analisis-de-la-competencia">Análisis de la competencia</a></li><li><a href="#proceso-de-diseno">Proceso de diseño</a></li><li><a href="#que-se-lanzo">Qué se lanzó</a></li><li><a href="#test-del-rediseno">Test del rediseño</a></li><li><a href="#resultados">Resultados</a></li><li><a href="#que-aprendi">Qué aprendí</a></li></ul></nav>
+    </details>
+  </aside>
+  <main id="main" class="cs-main">
+<header class="cs-hero"><div class="stack a-start" style="--gap:var(--space-80)">
+<div class="stack a-start fill" style="--gap:var(--space-48)">
+<div class="stack a-start fill" style="--gap:var(--space-16)">
+<h1 class="h1 fill">Depositar sin salir del juego</h1>
+<p class="hero-sub" style="width:720px;max-width:100%">Los jugadores de casino ya pueden depositar sin salir del juego, y los que volvían a jugar tras depositar pasaron del 41% al 58%.</p>
+</div>
+<dl class="meta"><div><dt>Rol</dt><dd>Diseñadora UX júnior</dd></div><div><dt>Equipo</dt><dd>Producto, Front-end, Marketing, Compliance</dd></div><div><dt>Herramientas</dt><dd>Figma, Miro, Google Analytics</dd></div><div><dt>Fechas</dt><dd>Julio – noviembre de 2024</dd></div></dl>
+</div>
+<div class="stack a-center bg-card fill device-switch" style="--gap:var(--space-24);padding:var(--space-32);border-radius:var(--radius-container)"><div class="seg js-only" role="group" aria-label="Vista"><button type="button" class="seg-btn" aria-pressed="true" aria-controls="view-1-m view-1-d" data-show="view-1-m">Web móvil</button><button type="button" class="seg-btn" aria-pressed="false" aria-controls="view-1-m view-1-d" data-show="view-1-d">Escritorio</button></div><div class="device-panel" id="view-1-m"><div class="media fill mockup"><div class="screen-wrap"><img src="../assets/img/deposit/hero-visual-games-iphone-14.webp" srcset="../assets/img/deposit/hero-visual-games-iphone-14.webp 1x, ../assets/img/deposit/hero-visual-games-iphone-14@2x.webp 2x" width="1096" height="728" alt="La pantalla de juego rediseñada en móvil, con la barra superior que muestra saldo, ganancias y pérdidas y tiempo de sesión" loading="lazy" decoding="async"><video class="screen-video" controls autoplay muted loop playsinline preload="metadata" poster="../assets/img/deposit/video-deposit-mobile-journey-poster.webp" width="604" height="1308" style="left:36.223%;top:5.082%;width:27.555%;height:89.835%;border-radius:13.25% / 6.12%" aria-label="Vídeo: el recorrido de depósito rediseñado en el móvil. El jugador abre el menú del juego, deposita 20 £, ve la confirmación y vuelve a la misma partida con el nuevo saldo."><source src="../assets/video/deposit-mobile-journey.mp4" type="video/mp4"></video></div></div><p class="ghost-wrap"><a href="https://www.figma.com/proto/lmU6nCescJEC738kyybVo7/Portfolio-prototypes?node-id=2-1199&amp;t=kPeiZFyH9u1KXEQS-1" target="_blank" rel="noopener" class="ghost"><span class="ghost-label">Ver el prototipo</span><span class="sr-only"> (se abre en una pestaña nueva)</span><svg class="ghost-arrow" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M1.33 8c0-.3.23-.55.52-.59l.08-.01h12.13c.33 0 .6.27.6.6 0 .3-.22.55-.52.59l-.08.01H1.94a.6.6 0 0 1-.6-.6Z"/><path fill="currentColor" d="M8.74 3.68a.58.58 0 0 1 0-.84.62.62 0 0 1 .79-.06l.07.06 4.89 4.74c.22.21.24.54.06.77l-.06.07-4.89 4.74a.62.62 0 0 1-.86 0 .58.58 0 0 1-.06-.77l.06-.07L13.2 8 8.74 3.68Z"/></svg></a></p></div><div class="device-panel" id="view-1-d" hidden><div class="media center-media"><div class="video"><video controls autoplay muted loop playsinline preload="metadata" poster="../assets/img/deposit/video-deposit-desktop-journey-poster.webp" width="1442" height="854" aria-label="Vídeo: el recorrido de depósito rediseñado en escritorio. El jugador abre el menú junto al juego, deposita 20 £ y ve la confirmación sin cerrar el juego."><source src="../assets/video/deposit-desktop-journey.mp4" type="video/mp4"></video></div></div><p class="ghost-wrap"><a href="https://www.figma.com/proto/lmU6nCescJEC738kyybVo7/Portfolio-prototypes?node-id=2-940&amp;t=kPeiZFyH9u1KXEQS-0&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;starting-point-node-id=2%3A940&amp;show-proto-sidebar=1" target="_blank" rel="noopener" class="ghost"><span class="ghost-label">Ver el prototipo</span><span class="sr-only"> (se abre en una pestaña nueva)</span><svg class="ghost-arrow" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M1.33 8c0-.3.23-.55.52-.59l.08-.01h12.13c.33 0 .6.27.6.6 0 .3-.22.55-.52.59l-.08.01H1.94a.6.6 0 0 1-.6-.6Z"/><path fill="currentColor" d="M8.74 3.68a.58.58 0 0 1 0-.84.62.62 0 0 1 .79-.06l.07.06 4.89 4.74c.22.21.24.54.06.77l-.06.07-4.89 4.74a.62.62 0 0 1-.86 0 .58.58 0 0 1-.06-.77l.06-.07L13.2 8 8.74 3.68Z"/></svg></a></p></div></div>
+</div></header>
+<section id="resumen" class="stack a-start" style="--gap:var(--space-64)">
+<div class="row a-start fill cols-split" style="--gap:var(--grid-gutter)">
+<h2 class="h2 fixed" style="--w:344px">El reto</h2>
+<p class="body c-primary fill">Para los jugadores habituales de tragaperras, depositar en mitad del juego significaba salir de él, y solo el 41% conseguía volver. Muchos también jugaban en otras webs, así que quien salía del juego para depositar podía acabar fácilmente su sesión en otro sitio. El reto era que pudieran depositar dentro del propio juego, sin alterar su forma de jugar. Los juegos eran de otros proveedores, así que no se podía cambiar nada dentro de ellos: cada solución tenía que ir en torno al juego.</p>
+</div>
+<hr>
+<div class="row a-start fill cols-split" style="--gap:var(--grid-gutter)">
+<h2 class="h2 fixed" style="--w:344px">La solución</h2>
+<p class="body c-primary fill">Diseñé una barra superior fija que mantiene a la vista el saldo, las ganancias y pérdidas y el tiempo de sesión, y un menú dentro del juego con Depositar y Retirar, que se abre a pantalla completa en móvil y como panel lateral en escritorio. Los jugadores depositan desde la pantalla de depósito existente y siguen jugando, sin volver al lobby.</p>
+</div>
+<hr>
+<div id="impacto" class="row a-start fill cols-split" style="--gap:var(--grid-gutter)">
+<h2 class="h2 fixed" style="--w:344px">Impacto</h2>
+<div class="grid a-start bg-page fill" style="border-radius:var(--radius-container);--cols:2;--row-gap:40px">
+<div class="stack j-center a-start fill" style="--gap:var(--space-8)">
+<p class="big-stat">58%</p>
+<p class="stat-label fill">Jugadores que vuelven al juego tras depositar, frente al 41% anterior</p>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-8)">
+<p class="big-stat">11 s</p>
+<p class="stat-label fill">Tiempo para depositar, frente a 28 s antes</p>
+</div>
+</div>
+</div>
+<hr>
+</section>
+<section id="punto-de-partida" class="row a-start cols-2" style="--gap:var(--space-64)">
+<div class="stack a-start fixed" style="--gap:var(--space-40);--w:532px">
+<div class="stack a-start fill" style="--gap:var(--space-24)">
+<h2 class="h2 fill">Punto de partida</h2>
+<p class="lead fill">El proyecto empezó cuando el Head of Gaming compartió datos internos y señaló que la competencia permitía depositar sin salir del juego. En nuestra web, depositar obligaba a salir, y la mayoría de quienes salían no volvían, así que dejaban de jugar y de gastar.</p>
+</div>
+<div class="stack a-start fill">
+<p class="table-header c-primary fill">Qué queríamos mejorar</p>
+<div aria-hidden="true" style="height:12px"></div>
+<div class="row j-between a-start fill keep" style="padding:var(--space-12) 0 var(--space-12) 0;border-top:1px solid var(--stroke-default)">
+<p class="body">Jugadores que vuelven al juego tras depositar</p>
+<p class="body c-primary">41%</p>
+</div>
+<div class="row j-between a-start fill keep" style="padding:var(--space-12) 0 var(--space-12) 0;border-top:1px solid var(--stroke-default)">
+<p class="body">Tiempo para depositar</p>
+<p class="body c-primary">28 s</p>
+</div>
+</div>
+<div class="stack a-start fill">
+<p class="table-header c-primary fill">Qué tenía que cumplir la solución</p>
+<div aria-hidden="true" style="height:12px"></div>
+<div class="row j-between a-start fill keep" style="padding:var(--space-12) 0 var(--space-12) 0;border-top:1px solid var(--stroke-default)">
+<p class="body fill">Funcionar dentro de cualquier juego, en escritorio y móvil</p>
+</div>
+<div class="row j-between a-start fill keep" style="padding:var(--space-12) 0 var(--space-12) 0;border-top:1px solid var(--stroke-default)">
+<p class="body fill">Ofrecer los mismos métodos de pago que el resto de la web</p>
+</div>
+<div class="row j-between a-start fill keep" style="padding:var(--space-12) 0 var(--space-12) 0;border-top:1px solid var(--stroke-default)">
+<p class="body fill">Devolver el juego, y cualquier ronda de bonificación, justo donde el jugador lo dejó</p>
+</div>
+<div class="row j-between a-start fill keep" style="padding:var(--space-12) 0 var(--space-12) 0;border-top:1px solid var(--stroke-default)">
+<p class="body fill">Aplicar los controles de juego responsable a cada depósito (límites, autoexclusión temporal y un paso de confirmación)</p>
+</div>
+</div>
+</div>
+<figure class="stack a-start fill stretch" style="--gap:var(--space-12)"><div class="media fill"><img src="../assets/img/deposit/video-column-video-box.webp" srcset="../assets/img/deposit/video-column-video-box.webp 1x, ../assets/img/deposit/video-column-video-box@2x.webp 2x" width="500" height="536" alt="El juego original en móvil, sin forma de depositar dentro de él" loading="lazy" decoding="async"></div>
+<figcaption class="caption fill" style="max-width:760px">El juego original en curso: no había forma de depositar sin salir de él.</figcaption></figure>
+</section>
+<section id="encuesta-a-jugadores" class="stack a-start" style="--gap:var(--space-24)">
+<h2 class="h2 fill">Encuesta a jugadores</h2>
+<div class="row a-start fill cols-split" style="--gap:var(--space-40)">
+<p class="lead fixed" style="--w:720px">Con Marketing, lancé una encuesta mensual a jugadores activos en los últimos 12 meses. Era una encuesta general sobre la web, sin preguntas sobre depósitos, pero depositar durante el juego salía una y otra vez en los comentarios.</p>
+<div class="stack a-start fixed" style="--gap:var(--space-8);--w:344px">
+<p class="big-stat">88%</p>
+<p class="stat-label fill">De los comentarios negativos trataban sobre depositar durante el juego</p>
+</div>
+</div>
+</section>
+<section id="para-quien-disene" class="stack a-start" style="--gap:var(--space-40)">
+<div class="stack a-start fill" style="--gap:var(--space-24)">
+<h2 class="h2">Para quién diseñé</h2>
+<p class="lead" style="width:720px;max-width:100%">Me centré en los jugadores habituales y fieles que depositaban durante el juego.</p>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-16)">
+<div class="stack a-start bg-card fill" style="--gap:var(--space-40);padding:var(--space-32);border-radius:var(--radius-container)">
+<div class="stack a-start fixed" style="--gap:var(--space-12);--w:626px">
+<h3 class="h3 fill">El jugador habitual</h3>
+<p class="lead fill">Juega casi todos los días, hace depósitos pequeños para mantener una ronda de bonificación y también juega en otras webs.</p>
+<p class="caption fill">Adaptado de un user persona interno y confidencial, y de un mes de la encuesta a jugadores</p>
+</div>
+<div class="row a-start fill cols-split" style="--gap:var(--grid-gutter)">
+<div class="stack a-start fixed" style="--gap:var(--space-32);--w:312px">
+<div class="stack a-start fill" style="--gap:var(--space-4)">
+<h3 class="h3">57%</h3>
+<p class="body fill">jugaba a diario o varias veces por semana</p>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-4)">
+<h3 class="h3">65%</h3>
+<p class="body fill">depositaba menos de 50 £ al mes</p>
+</div>
+</div>
+<div class="stack a-start bg-page fill stretch" style="--gap:var(--space-12);padding:var(--space-32);border-radius:var(--radius-card)">
+<p class="table-header c-primary fill">Frustraciones</p>
+<div class="stack a-start fill" style="--gap:var(--space-8)">
+<ul class="body fill">
+<li>No hay forma de depositar dentro del juego</li>
+</ul>
+<ul class="body fill">
+<li>Salir del juego hace perder el progreso</li>
+</ul>
+<ul class="body fill">
+<li>Quedarse sin saldo obliga a abandonar el juego</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="auditoria-del-customer-journey" class="stack a-start" style="--gap:var(--space-40)">
+<div class="stack a-start fill" style="--gap:var(--space-24)">
+<h2 class="h2 fill">Auditoría del customer journey</h2>
+<p class="lead" style="width:720px;max-width:100%">Para ver dónde se rompía la sesión, seguí al jugador habitual paso a paso, desde que decide depositar hasta que vuelve al juego. Su estado de ánimo empeoraba en cada paso y, al final, el juego se había reiniciado.</p>
+</div>
+<div class="stack a-start bg-card fill" style="--gap:var(--space-16);padding:var(--space-24);border-radius:var(--radius-card)">
+<div class="stack a-start fill journey-map" style="--gap:var(--space-8)" tabindex="0" role="region" aria-label="Mapa del recorrido">
+<div class="row a-center fill cols-split" style="--gap:var(--space-8)">
+<div class="stack a-start fixed stretch" style="--gap:10px;padding:var(--space-12);border-radius:4px;--w:128px">
+<p class="table-header c-primary center fill">Etapa</p>
+</div>
+<div class="row a-start bg-page fixed stretch keep" style="--gap:10px;padding:var(--space-12);border-radius:var(--radius-button);box-shadow:inset 0 0 0 1px var(--background-page);--w:176px">
+<p class="table-header c-primary fill">Jugar a una tragaperras</p>
+</div>
+<div class="row a-start bg-page fixed stretch keep" style="--gap:10px;padding:var(--space-12);border-radius:var(--radius-button);box-shadow:inset 0 0 0 1px var(--background-page);--w:176px">
+<p class="table-header c-primary fill">Salir del juego</p>
+</div>
+<div class="row a-start bg-page fixed stretch keep" style="--gap:10px;padding:var(--space-12);border-radius:var(--radius-button);box-shadow:inset 0 0 0 1px var(--background-page);--w:176px">
+<p class="table-header c-primary fill">Buscar la página de depósito</p>
+</div>
+<div class="row a-start bg-page fixed stretch keep" style="--gap:10px;padding:var(--space-12);border-radius:var(--radius-button);box-shadow:inset 0 0 0 1px var(--background-page);--w:176px">
+<p class="table-header c-primary fill">Añadir saldo</p>
+</div>
+<div class="row a-start bg-page fixed stretch keep" style="--gap:10px;padding:var(--space-12);border-radius:var(--radius-button);box-shadow:inset 0 0 0 1px var(--background-page);--w:176px">
+<p class="table-header c-primary fill">Volver al juego</p>
+</div>
+</div>
+<div class="row a-center fill cols-split" style="--gap:var(--space-8)">
+<div class="stack a-start fixed stretch" style="--gap:10px;padding:var(--space-12);border-radius:4px;--w:128px">
+<p class="table-header c-primary center fill">Objetivos</p>
+</div>
+<div class="stack a-start bg-page fixed stretch" style="--gap:var(--space-8);padding:var(--space-12);border-radius:var(--radius-button);box-shadow:inset 0 0 0 1px var(--background-page);--w:176px">
+<ul class="caption c-secondary fill">
+<li>Seguir jugando sin interrupciones</li>
+</ul>
+<ul class="caption c-secondary fill">
+<li>Añadir dinero para seguir jugando</li>
+</ul>
+</div>
+<div class="stack a-start bg-page fixed stretch" style="--gap:var(--space-8);padding:var(--space-12);border-radius:var(--radius-button);box-shadow:inset 0 0 0 1px var(--background-page);--w:176px">
+<p class="caption c-secondary fill">Depositar dinero en su cuenta</p>
+</div>
+<div class="stack a-start bg-page fixed stretch" style="--gap:var(--space-8);padding:var(--space-12);border-radius:var(--radius-button);box-shadow:inset 0 0 0 1px var(--background-page);--w:176px">
+<p class="caption c-secondary fill">Encontrar rápido dónde depositar</p>
+</div>
+<div class="stack a-start bg-page fixed stretch" style="--gap:var(--space-8);padding:var(--space-12);border-radius:var(--radius-button);box-shadow:inset 0 0 0 1px var(--background-page);--w:176px">
+<p class="caption c-secondary fill">Añadir saldo y volver al juego</p>
+</div>
+<div class="stack a-start bg-page fixed stretch" style="--gap:var(--space-8);padding:var(--space-12);border-radius:var(--radius-button);box-shadow:inset 0 0 0 1px var(--background-page);--w:176px">
+<p class="caption c-secondary fill">Seguir donde lo dejó</p>
+</div>
+</div>
+<div class="row a-center fill cols-split" style="--gap:var(--space-8)">
+<div class="stack a-start fixed stretch" style="--gap:10px;padding:var(--space-12);border-radius:4px;--w:128px">
+<p class="table-header c-primary center fill">Acciones</p>
+</div>
+<div class="row a-start bg-page fixed stretch keep" style="--gap:10px;padding:var(--space-12);border-radius:var(--radius-button);box-shadow:inset 0 0 0 1px var(--background-page);--w:176px">
+<p class="caption c-secondary fill">Juega a una tragaperras en la web</p>
+</div>
+<div class="row a-start bg-page fixed stretch keep" style="--gap:10px;padding:var(--space-12);border-radius:var(--radius-button);box-shadow:inset 0 0 0 1px var(--background-page);--w:176px">
+<p class="caption c-secondary fill">Sale del juego para depositar</p>
+</div>
+<div class="row a-start bg-page fixed stretch keep" style="--gap:10px;padding:var(--space-12);border-radius:var(--radius-button);box-shadow:inset 0 0 0 1px var(--background-page);--w:176px">
+<p class="caption c-secondary fill">Busca la pantalla o el botón de depósito</p>
+</div>
+<div class="stack a-start bg-page fixed stretch" style="--gap:10px;padding:var(--space-12);border-radius:var(--radius-button);box-shadow:inset 0 0 0 1px var(--background-page);--w:176px">
+<ul class="caption c-secondary fill">
+<li>Elige el importe</li>
+</ul>
+<ul class="caption c-secondary fill">
+<li>Confirma la operación</li>
+</ul>
+</div>
+<div class="stack a-start bg-page fixed stretch" style="--gap:var(--space-8);padding:var(--space-12);border-radius:var(--radius-button);box-shadow:inset 0 0 0 1px var(--background-page);--w:176px">
+<ul class="caption c-secondary fill">
+<li>Va a la página principal de Juegos</li>
+</ul>
+<ul class="caption c-secondary fill">
+<li>Busca el juego y lo vuelve a abrir</li>
+</ul>
+</div>
+</div>
+<div class="row a-center fill cols-split" style="--gap:var(--space-8)">
+<div class="stack a-start fixed stretch" style="--gap:10px;padding:var(--space-12);border-radius:4px;--w:128px">
+<p class="table-header c-primary center fill">Puntos de dolor</p>
+</div>
+<div class="stack a-start bg-page fixed stretch" style="--gap:10px;padding:var(--space-12);border-radius:var(--radius-button);box-shadow:inset 0 0 0 1px var(--background-page);--w:176px">
+<p class="caption c-secondary fill">No se puede depositar dentro del juego</p>
+</div>
+<div class="row a-start bg-page fixed stretch keep" style="--gap:10px;padding:var(--space-12);border-radius:var(--radius-button);box-shadow:inset 0 0 0 1px var(--background-page);--w:176px">
+<p class="caption c-secondary fill">No hay una salida clara. Hay que usar el botón Atrás del navegador en escritorio o el del pie de página en móvil.</p>
+</div>
+<div class="row a-start bg-page fixed stretch keep" style="--gap:10px;padding:var(--space-12);border-radius:var(--radius-button);box-shadow:inset 0 0 0 1px var(--background-page);--w:176px">
+<p class="caption c-secondary fill">El depósito está fuera del juego</p>
+</div>
+<div class="row a-start bg-page fixed stretch keep" style="--gap:10px;padding:var(--space-12);border-radius:var(--radius-button);box-shadow:inset 0 0 0 1px var(--background-page);--w:176px">
+<p class="caption c-secondary fill">–</p>
+</div>
+<div class="stack a-start bg-page fixed stretch" style="--gap:var(--space-8);padding:var(--space-12);border-radius:var(--radius-button);box-shadow:inset 0 0 0 1px var(--background-page);--w:176px">
+<ul class="caption c-secondary fill">
+<li>Tiene que volver a buscar el juego</li>
+</ul>
+<ul class="caption c-secondary fill">
+<li>La sesión se reinicia. Se pierden el contexto y el balance de la sesión</li>
+</ul>
+</div>
+</div>
+<div class="row a-center fill cols-split" style="--gap:var(--space-8)">
+<div class="stack a-start fixed stretch" style="--gap:10px;padding:var(--space-12);border-radius:4px;--w:128px">
+<p class="table-header c-primary center fill">Puntos de contacto</p>
+</div>
+<div class="row a-start bg-page fixed stretch keep" style="--gap:var(--space-8);padding:var(--space-12);border-radius:var(--radius-button);box-shadow:inset 0 0 0 1px var(--background-page);--w:176px">
+<ul class="caption c-secondary fill">
+<li>Tragaperras</li>
+</ul>
+</div>
+<div class="stack a-start bg-page fixed stretch" style="--gap:var(--space-8);padding:var(--space-12);border-radius:var(--radius-button);box-shadow:inset 0 0 0 1px var(--background-page);--w:176px">
+<ul class="caption c-secondary fill">
+<li>Botón Atrás del navegador</li>
+</ul>
+<ul class="caption c-secondary fill">
+<li>Pie de página en móvil</li>
+</ul>
+</div>
+<div class="stack a-start bg-page fixed stretch" style="--gap:var(--space-8);padding:var(--space-12);border-radius:var(--radius-button);box-shadow:inset 0 0 0 1px var(--background-page);--w:176px">
+<ul class="caption c-secondary fill">
+<li>Página principal de Juegos</li>
+</ul>
+<ul class="caption c-secondary fill">
+<li>Barra de navegación superior</li>
+</ul>
+<ul class="caption c-secondary fill">
+<li>Panel «My Account»</li>
+</ul>
+</div>
+<div class="stack a-start bg-page fixed stretch" style="--gap:var(--space-8);padding:var(--space-12);border-radius:var(--radius-button);box-shadow:inset 0 0 0 1px var(--background-page);--w:176px">
+<ul class="caption c-secondary fill">
+<li>Flujo de depósito</li>
+</ul>
+</div>
+<div class="stack a-start wrap bg-page fixed stretch" style="--gap:var(--space-8);padding:var(--space-12);border-radius:var(--radius-button);box-shadow:inset 0 0 0 1px var(--background-page);--w:176px">
+<ul class="caption c-secondary fill">
+<li>Página principal de Juegos</li>
+</ul>
+<ul class="caption c-secondary fill">
+<li>Tragaperras</li>
+</ul>
+</div>
+</div>
+<div class="row a-center fill cols-split" style="--gap:var(--space-8)">
+<div class="stack a-start fixed stretch" style="--gap:10px;padding:var(--space-12);border-radius:4px;--w:128px">
+<p class="table-header c-primary center fill">Emoción</p>
+</div>
+<div class="media fixed" style="--w:912px"><img src="../assets/img/deposit/es/group-engaged.webp" srcset="../assets/img/deposit/es/group-engaged.webp 1x, ../assets/img/deposit/es/group-engaged@2x.webp 2x" width="912" height="210" alt="Curva de emociones a lo largo del recorrido: implicado, interrumpido, buscando, aliviado pero con dudas, frustrado" loading="lazy" decoding="async"></div>
+</div>
+</div>
+</div>
+</section>
+<section id="analisis-de-la-competencia" class="stack a-start" style="--gap:var(--space-40)">
+<div class="stack a-start fill" style="--gap:var(--space-24)">
+<h2 class="h2 fill">Análisis de la competencia</h2>
+<div class="stack a-start" style="--gap:var(--space-16)">
+<p class="lead" style="width:720px;max-width:100%">Comparé cómo gestionan los operadores británicos los depósitos durante el juego, en web móvil y escritorio: ¿se puede depositar sin salir del juego? ¿Cuántos toques hacen falta?</p>
+</div>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-16);border-radius:var(--radius-card)">
+<div class="row a-start fill cols-3" style="--gap:var(--grid-gutter)">
+<div class="stack a-start fill" style="--gap:var(--space-24)">
+<div class="stack a-start fill" style="--gap:2px">
+<h3 class="h4 fill">Paddy Power</h3>
+<p class="body fill">Depósito en el menú del juego</p>
+</div>
+<div class="media fill"><img src="../assets/img/deposit/paddy-power-screens.webp" srcset="../assets/img/deposit/paddy-power-screens.webp 1x, ../assets/img/deposit/paddy-power-screens@2x.webp 2x" width="344" height="490" alt="Paddy Power en móvil y escritorio: el depósito está en el menú del juego" loading="lazy" decoding="async"></div>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-24)">
+<div class="stack a-start fill" style="--gap:2px">
+<h3 class="h4 fill">William Hill</h3>
+<p class="body fill">Botón de depósito en la barra inferior</p>
+</div>
+<div class="media fill"><img src="../assets/img/deposit/william-hill-screens.webp" srcset="../assets/img/deposit/william-hill-screens.webp 1x, ../assets/img/deposit/william-hill-screens@2x.webp 2x" width="344" height="490" alt="William Hill en móvil y escritorio: un botón de depósito en la barra inferior" loading="lazy" decoding="async"></div>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-24)">
+<div class="stack a-start fill" style="--gap:2px">
+<h3 class="h4 fill">Bet365</h3>
+<p class="body fill">Depósito en la cabecera de la web</p>
+</div>
+<div class="media fill"><img src="../assets/img/deposit/bet365-screens.webp" srcset="../assets/img/deposit/bet365-screens.webp 1x, ../assets/img/deposit/bet365-screens@2x.webp 2x" width="344" height="490" alt="Bet365 en móvil y escritorio: el depósito en la cabecera de la web" loading="lazy" decoding="async"></div>
+</div>
+</div>
+</div>
+<div class="table-wrap" tabindex="0"><table class="tbl"><colgroup><col style="width:25.73%"><col style="width:17.15%"><col style="width:57.12%"></colgroup><thead><tr><th scope="col" style="padding:0px 32px 12px 0">Operador</th><th scope="col" style="padding:0px 32px 12px 0">Toques</th><th scope="col" style="padding:0px 0px 12px 0">Qué destacaba</th></tr></thead><tbody><tr><td style="padding:16px 32px 16px 0">Paddy Power</td><td style="padding:16px 32px 16px 0">2</td><td style="padding:16px 0px 16px 0">Un botón de menú que abre Depositar y Retirar, el saldo y los juegos recientes</td></tr><tr><td style="padding:16px 32px 16px 0">William Hill</td><td style="padding:16px 32px 16px 0">1 (2 desde el menú)</td><td style="padding:16px 0px 16px 0">Un botón de depósito en la barra inferior, y otro dentro del menú, junto a sugerencias de juegos</td></tr><tr><td style="padding:16px 32px 16px 0">Bet365</td><td style="padding:16px 32px 16px 0">1</td><td style="padding:16px 0px 16px 0">Sugerencias de juegos dentro del juego</td></tr><tr><td class="c-primary" style="padding:16px 32px 16px 0">Tote</td><td class="c-primary" style="padding:16px 32px 16px 0">–</td><td class="c-primary" style="padding:16px 0px 16px 0">Sin depósito dentro del juego: había que salir para depositar</td></tr></tbody></table></div>
+</section>
+<section id="proceso-de-diseno" class="stack a-start" style="--gap:var(--space-40)">
+<div class="stack a-start fill" style="--gap:var(--space-24)">
+<h2 class="h2 fill">Proceso de diseño</h2>
+<p class="lead" style="width:720px;max-width:100%">Empecé en papel con tres imprescindibles: depositar, salir y sugerencias de otros juegos. Los juegos eran de otros proveedores, así que no se podía cambiar nada dentro de ellos. Todo tenía que ir en torno al juego, en web móvil y escritorio.</p>
+</div>
+<div class="stack j-center a-start bg-card fill device-switch" style="--gap:var(--space-40);padding:var(--space-32);border-radius:var(--radius-container)"><div class="seg js-only" role="group" aria-label="Vista"><button type="button" class="seg-btn" aria-pressed="true" aria-controls="view-2-m view-2-d" data-show="view-2-m">Web móvil</button><button type="button" class="seg-btn" aria-pressed="false" aria-controls="view-2-m view-2-d" data-show="view-2-d">Escritorio</button></div><div class="device-panel" id="view-2-m"><div class="row a-start fill cols-2" style="--gap:var(--grid-gutter);border-radius:var(--radius-card)">
+<figure class="stack a-center fill stretch" style="--gap:var(--space-24)"><div class="media fixed" style="--w:464px"><img src="../assets/img/deposit/mweb-sketches-1.webp" srcset="../assets/img/deposit/mweb-sketches-1.webp 1x, ../assets/img/deposit/mweb-sketches-1@2x.webp 2x" width="464" height="445" alt="Bocetos en papel de las ideas de depósito, salida y sugerencias de juegos para web móvil" loading="lazy" decoding="async"></div>
+<figcaption class="caption" style="width:464px;max-width:100%">Boceto</figcaption></figure>
+<figure class="stack a-center fill" style="--gap:var(--space-24)"><div class="media"><img src="../assets/img/deposit/card-text-images.webp" srcset="../assets/img/deposit/card-text-images.webp 1x, ../assets/img/deposit/card-text-images@2x.webp 2x" width="376" height="445" alt="Wireframes móviles de la barra superior y el menú del juego" loading="lazy" decoding="async"></div>
+<figcaption class="caption" style="width:376px;max-width:100%">Wireframe: el botón de depósito de la barra superior se quitó después</figcaption></figure>
+</div><p class="ghost-wrap"><a href="https://www.figma.com/proto/lmU6nCescJEC738kyybVo7/Portfolio-prototypes?node-id=2-1199&amp;t=kPeiZFyH9u1KXEQS-1" target="_blank" rel="noopener" class="ghost"><span class="ghost-label">Ver el prototipo</span><span class="sr-only"> (se abre en una pestaña nueva)</span><svg class="ghost-arrow" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M1.33 8c0-.3.23-.55.52-.59l.08-.01h12.13c.33 0 .6.27.6.6 0 .3-.22.55-.52.59l-.08.01H1.94a.6.6 0 0 1-.6-.6Z"/><path fill="currentColor" d="M8.74 3.68a.58.58 0 0 1 0-.84.62.62 0 0 1 .79-.06l.07.06 4.89 4.74c.22.21.24.54.06.77l-.06.07-4.89 4.74a.62.62 0 0 1-.86 0 .58.58 0 0 1-.06-.77l.06-.07L13.2 8 8.74 3.68Z"/></svg></a></p></div><div class="device-panel" id="view-2-d" hidden><div class="row cols-2 a-start" style="--gap:var(--grid-gutter)"><figure class="stack a-center fill" style="--gap:var(--space-24)"><img class="" src="../assets/img/deposit/desktop-sketches.webp" srcset="../assets/img/deposit/desktop-sketches.webp 1x, ../assets/img/deposit/desktop-sketches@2x.webp 2x" width="378" height="368" alt="Bocetos en papel de las ideas de depósito, salida y sugerencias de juegos para escritorio" loading="lazy" decoding="async"><figcaption class="caption center">Boceto</figcaption></figure><figure class="stack a-center fill" style="--gap:var(--space-24)"><img class="" src="../assets/img/deposit/desktop-wireframes.webp" srcset="../assets/img/deposit/desktop-wireframes.webp 1x, ../assets/img/deposit/desktop-wireframes@2x.webp 2x" width="376" height="462" alt="Wireframes de escritorio de la barra superior y el menú a la derecha" loading="lazy" decoding="async"><figcaption class="caption center">Wireframe: el botón de depósito de la barra superior se quitó después</figcaption></figure></div></div></div>
+<div class="row a-start fill cols-3" style="--gap:var(--grid-gutter)">
+<div class="stack a-start fill" style="--gap:var(--space-12)">
+<p class="card-title fill">Depositar desde el menú</p>
+<p class="body fill">Mi wireframe tenía el depósito en la barra superior además de en el menú, a un toque, como en William Hill y Bet365. El Head of Gaming también quería que los jugadores descubrieran otros juegos, así que el depósito se quedó solo en el menú, junto a las sugerencias de juegos. Un bottom sheet no habría funcionado en escritorio.</p>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-12)">
+<p class="card-title fill">El saldo, siempre a la vista</p>
+<p class="body fill">Algunos juegos mostraban el crédito del jugador y otros no, así que el saldo va en la barra superior, siempre visible.</p>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-12)">
+<p class="card-title fill">Menú a la derecha en escritorio</p>
+<p class="body fill">El menú se abre a la derecha, donde ya se abren la pantalla de depósito y «My Account», así que resulta familiar.</p>
+</div>
+</div>
+</section>
+<section id="que-se-lanzo" class="stack a-start" style="--gap:var(--space-40)">
+<div class="stack a-start fill" style="--gap:var(--space-24)">
+<h2 class="h2">Qué se lanzó</h2>
+<p class="lead" style="width:720px;max-width:100%">La barra superior y el menú del juego se lanzaron en web móvil y escritorio. Con poco tiempo de desarrollo disponible, mantuvimos la pantalla de depósito existente para lanzar antes.</p>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-64)">
+<div class="row a-start fill cols-2" style="--gap:var(--grid-gutter)">
+<div class="stack a-start fixed step" style="--gap:var(--space-12);--w:532px">
+<p class="card-title">El recorrido completo</p>
+<p class="body fill">Abrir el menú, depositar y seguir jugando, sin salir del juego.</p>
+</div>
+<div class="stack a-center bg-card fill device-switch" style="--gap:var(--space-24);padding:var(--space-32);border-radius:var(--radius-container)"><div class="seg js-only" role="group" aria-label="Vista"><button type="button" class="seg-btn" aria-pressed="true" aria-controls="view-3-m view-3-d" data-show="view-3-m">Web móvil</button><button type="button" class="seg-btn" aria-pressed="false" aria-controls="view-3-m view-3-d" data-show="view-3-d">Escritorio</button></div><div class="device-panel" id="view-3-m"><div class="media fill mockup"><div class="screen-wrap"><img src="../assets/img/deposit/hero-visual-games-iphone-14-2.webp" srcset="../assets/img/deposit/hero-visual-games-iphone-14-2.webp 1x, ../assets/img/deposit/hero-visual-games-iphone-14-2@2x.webp 2x" width="532" height="728" alt="La pantalla de juego rediseñada en móvil, con la barra superior que muestra saldo, ganancias y pérdidas y tiempo de sesión" loading="lazy" decoding="async"><video class="screen-video" controls autoplay muted loop playsinline preload="metadata" poster="../assets/img/deposit/video-deposit-mobile-journey-poster.webp" width="604" height="1308" style="left:21.617%;top:5.082%;width:56.767%;height:89.835%;border-radius:13.25% / 6.12%" aria-label="Vídeo: el recorrido de depósito rediseñado en el móvil. El jugador abre el menú del juego, deposita 20 £, ve la confirmación y vuelve a la misma partida con el nuevo saldo."><source src="../assets/video/deposit-mobile-journey.mp4" type="video/mp4"></video></div></div></div><div class="device-panel" id="view-3-d" hidden><div class="media center-media"><div class="video"><video controls autoplay muted loop playsinline preload="metadata" poster="../assets/img/deposit/video-deposit-desktop-journey-poster.webp" width="1442" height="854" aria-label="Vídeo: el recorrido de depósito rediseñado en escritorio. El jugador abre el menú junto al juego, deposita 20 £ y ve la confirmación sin cerrar el juego."><source src="../assets/video/deposit-desktop-journey.mp4" type="video/mp4"></video></div></div><p class="ghost-wrap"><a href="https://www.figma.com/proto/lmU6nCescJEC738kyybVo7/Portfolio-prototypes?node-id=2-940&amp;t=kPeiZFyH9u1KXEQS-0&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;starting-point-node-id=2%3A940&amp;show-proto-sidebar=1" target="_blank" rel="noopener" class="ghost"><span class="ghost-label">Ver el prototipo</span><span class="sr-only"> (se abre en una pestaña nueva)</span><svg class="ghost-arrow" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M1.33 8c0-.3.23-.55.52-.59l.08-.01h12.13c.33 0 .6.27.6.6 0 .3-.22.55-.52.59l-.08.01H1.94a.6.6 0 0 1-.6-.6Z"/><path fill="currentColor" d="M8.74 3.68a.58.58 0 0 1 0-.84.62.62 0 0 1 .79-.06l.07.06 4.89 4.74c.22.21.24.54.06.77l-.06.07-4.89 4.74a.62.62 0 0 1-.86 0 .58.58 0 0 1-.06-.77l.06-.07L13.2 8 8.74 3.68Z"/></svg></a></p></div></div>
+</div>
+<div class="row a-start fill cols-2" style="--gap:var(--grid-gutter)">
+<div class="stack a-start fixed step" style="--gap:var(--space-12);--w:532px">
+<p class="card-title fill">Una barra superior fija</p>
+<p class="body fill">El saldo, las ganancias y pérdidas y el tiempo de sesión quedan a la vista sobre el juego, para que el jugador sepa siempre cómo va.</p>
+</div>
+<div class="media fixed" style="--w:532px"><img src="../assets/img/deposit/panel-top-bar-close-up.webp" srcset="../assets/img/deposit/panel-top-bar-close-up.webp 1x, ../assets/img/deposit/panel-top-bar-close-up@2x.webp 2x" width="532" height="442" alt="Detalle de la barra superior con saldo, ganancias y pérdidas y temporizador de sesión" loading="lazy" decoding="async"></div>
+</div>
+<div class="row a-start fill cols-2" style="--gap:var(--grid-gutter)">
+<div class="stack a-start fixed step" style="--gap:var(--space-12);--w:532px">
+<p class="card-title">Un menú dentro del juego</p>
+<p class="body fill">Con un toque se abre un menú a pantalla completa en móvil, o un panel a la derecha en escritorio. Muestra el saldo con Depositar y Retirar, además de los juegos recientes y los más populares, para que nadie tenga que volver al lobby.</p>
+</div>
+<div class="media fixed" style="--w:532px"><img src="../assets/img/deposit/panel-in-game-menu-mobile.webp" srcset="../assets/img/deposit/panel-in-game-menu-mobile.webp 1x, ../assets/img/deposit/panel-in-game-menu-mobile@2x.webp 2x" width="532" height="557" alt="El menú del juego en móvil con Depositar y Retirar, saldo y juegos" loading="lazy" decoding="async"></div>
+</div>
+</div>
+</section>
+<section id="test-del-rediseno" class="stack a-start" style="--gap:var(--space-24)">
+<div class="row j-between a-end fill cols-1">
+<div class="stack a-start fixed" style="--gap:var(--space-24);--w:720px">
+<h2 class="h2 fill">Test del rediseño</h2>
+<p class="lead fill">Comparamos el recorrido de depósito antiguo con el rediseño: tráfico repartido al 50% durante ocho semanas, en web móvil y escritorio. Medimos cuántos jugadores volvían al juego tras depositar y cuánto tardaban en depositar.</p>
+</div>
+</div>
+<div class="row a-start fill cols-2" style="--gap:var(--grid-gutter)">
+<div class="stack a-start bg-card fill stretch" style="--gap:var(--space-32);padding:var(--space-32);border-radius:var(--radius-card)">
+<div class="stack a-start fill" style="--gap:var(--space-12)">
+<p class="card-title fill">A. Recorrido antiguo</p>
+<div class="stack a-start fill" style="--gap:var(--space-16)">
+<div class="row a-center fill cols-1" style="--gap:var(--space-16)">
+<p class="table-body fill">Los jugadores salen del juego para depositar y pierden la sesión.</p>
+</div>
+</div>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-16)">
+<div class="row a-center wrap fill keep wrap" style="--gap:var(--space-4)">
+<div class="row j-center a-center bg-page keep" style="--gap:10px;padding:var(--space-8) 6px var(--space-8) 6px;border-radius:var(--radius-button)">
+<p class="caption c-secondary center">Juego</p>
+</div>
+<p class="caption center">→</p>
+<div class="row j-center a-center bg-page keep" style="--gap:10px;padding:var(--space-8) 6px var(--space-8) 6px;border-radius:var(--radius-button)">
+<p class="caption c-secondary center">Salir</p>
+</div>
+<p class="caption center">→</p>
+<div class="row j-center a-center bg-page keep" style="--gap:10px;padding:var(--space-8) 6px var(--space-8) 6px;border-radius:var(--radius-button)">
+<p class="caption c-secondary center">Buscar depósito</p>
+</div>
+<p class="caption center">→</p>
+<div class="row j-center a-center bg-page keep" style="--gap:10px;padding:var(--space-8) 6px var(--space-8) 6px;border-radius:var(--radius-button)">
+<p class="caption c-secondary center">Depositar</p>
+</div>
+<p class="caption center">→</p>
+<div class="row j-center a-center bg-page keep" style="--gap:10px;padding:var(--space-8) 6px var(--space-8) 6px;border-radius:var(--radius-button)">
+<p class="caption c-secondary center">Buscar juego</p>
+</div>
+</div>
+<p class="caption c-secondary fill">Casi todo el recorrido ocurre fuera del juego.</p>
+</div>
+</div>
+<div class="stack a-start bg-card fill" style="--gap:var(--space-32);padding:var(--space-32);border-radius:var(--radius-card)">
+<div class="stack a-start fill" style="--gap:var(--space-12)">
+<p class="card-title">B. Rediseño</p>
+<div class="stack a-start fill" style="--gap:var(--space-16)">
+<div class="row a-start fill cols-1" style="--gap:var(--space-16)">
+<p class="table-body fill">Los jugadores depositan sin salir del juego.</p>
+</div>
+</div>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-16)">
+<div class="row a-center keep wrap" style="--gap:var(--space-4)">
+<div class="row j-center a-center bg-page keep" style="--gap:10px;padding:var(--space-8) 6px var(--space-8) 6px;border-radius:var(--radius-button)">
+<p class="caption c-secondary center">Juego</p>
+</div>
+<p class="caption center">→</p>
+<div class="row j-center a-center bg-page keep" style="--gap:10px;padding:var(--space-8) 6px var(--space-8) 6px;border-radius:var(--radius-button)">
+<p class="caption c-secondary center">Menú del juego</p>
+</div>
+<p class="caption center">→</p>
+<div class="row j-center a-center bg-page keep" style="--gap:10px;padding:var(--space-8) 6px var(--space-8) 6px;border-radius:var(--radius-button)">
+<p class="caption c-secondary center">Depositar</p>
+</div>
+<p class="caption center">→</p>
+<div class="row j-center a-center bg-page keep" style="--gap:10px;padding:var(--space-8) 6px var(--space-8) 6px;border-radius:var(--radius-button)">
+<p class="caption c-secondary center">De vuelta al juego</p>
+</div>
+</div>
+<p class="caption c-secondary fill">Todos los pasos ocurren dentro del juego.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="resultados" class="stack a-start" style="--gap:var(--space-40)">
+<h2 class="h2">Resultados</h2>
+<div class="row a-start fill cols-2" style="--gap:var(--grid-gutter)">
+<div class="stack a-start fill" style="--gap:var(--space-8)">
+<p class="big-stat">58%</p>
+<p class="body fill">Jugadores que vuelven al juego tras depositar, frente al 41% antes del test.</p>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-8)">
+<p class="big-stat">11 s</p>
+<p class="body fill">Tiempo para depositar, frente a 28 s antes del test.</p>
+</div>
+</div>
+<p class="body" style="width:720px;max-width:100%">Las dos cifras salen de Google Analytics, comparadas con el punto de partida antes del test.</p>
+</section>
+<section class="stack a-start" style="--gap:var(--space-64)">
+<hr>
+<div class="row a-start fill cols-split" style="--gap:var(--grid-gutter)">
+<h2 class="h2 fixed" style="--w:344px">Próximos pasos</h2>
+<div class="stack a-start fill" style="--gap:var(--space-32)">
+<div class="prose" style="gap:28px"><p class="body fill">Entrevistar a jugadores sobre los cambios lanzados, con la aprobación de Compliance acordada desde el principio, y hacer seguimiento de la retención para ver si las mejoras se mantienen.</p><p class="body fill">Cuando haya tiempo de desarrollo, rediseñar la pantalla de depósito para que forme parte del mismo flujo que la nueva barra superior y el menú.</p></div>
+</div>
+</div>
+<hr>
+<div id="que-aprendi" class="row a-start fill cols-split" style="--gap:var(--grid-gutter)">
+<h2 class="h2 fixed" style="--w:344px">Qué aprendí</h2>
+<p class="body fill">Hasta entonces solo había diseñado para hípica, así que tuve que conocer rápido a un público nuevo. El casino va a un ritmo completamente distinto: una apuesta a una carrera puede tardar minutos en resolverse, mientras que una ronda de juego dura segundos y la siguiente empieza enseguida. Aprendí a no dar por hecho que los clientes de un producto se comportan como los de otro, ni siquiera dentro de la misma empresa.</p>
+</div>
+<hr>
+<div class="row a-start fill cols-split" style="--gap:var(--grid-gutter)">
+<h2 class="h2 fixed" style="--w:344px">Qué haría diferente</h2>
+<p class="body fill">Hablar con clientes que juegan con dinero real requiere la aprobación de Compliance, así que, para avanzar rápido, trabajamos con los datos de la encuesta. La próxima vez conseguiría esa aprobación al arrancar el proyecto, para que las entrevistas guíen el diseño desde el primer día.</p>
+</div>
+<hr>
+</section>
+<section class="stack a-start" style="--gap:var(--space-24)">
+<h2 class="h2">¿Hablamos de este proyecto?</h2>
+<p class="body c-primary fill" style="max-width:648px">Te enseño encantada el prototipo, la investigación y el test A/B. Tienes mis datos de contacto abajo.</p>
+</section>
+<section class="stack a-start" style="--gap:var(--space-48);padding:0 0 var(--space-80) 0">
+<hr>
+<div class="row a-start fill cols-2" style="--gap:var(--grid-gutter)">
+<a class="proj-link prev" href="iberia.html"><span class="eyebrow">Proyecto anterior</span><span class="ui c-primary"><span aria-hidden=true>←</span> Repensar el multidestino de Iberia</span></a>
+<a class="proj-link next" href="stayers-club.html"><span class="eyebrow">Siguiente proyecto</span><span class="ui c-primary">Hacer visible el progreso en Stayers Club <span aria-hidden=true>→</span></span></a>
+</div>
+</section>
+  </main>
+</div>
+<footer class="site-footer" id="contact">
+  <div class="container">
+    <ul class="contact-list">
+      <li><img class="footer-icon" src="../assets/img/shared/footer-email-address.webp" srcset="../assets/img/shared/footer-email-address.webp 1x, ../assets/img/shared/footer-email-address@2x.webp 2x" width="88" height="88" alt="" loading="lazy" decoding="async"><span class="caption c-inverse-muted">Correo electrónico</span><a class="card-title c-inverse" href="mailto:raquelriquelmeperez@gmail.com">raquelriquelmeperez@gmail.com</a></li>
+      <li><img class="footer-icon" src="../assets/img/shared/footer-location.webp" srcset="../assets/img/shared/footer-location.webp 1x, ../assets/img/shared/footer-location@2x.webp 2x" width="88" height="88" alt="" loading="lazy" decoding="async"><span class="caption c-inverse-muted">Ubicación</span><span class="card-title c-inverse">El Campello, Alicante</span></li>
+      <li><img class="footer-icon" src="../assets/img/shared/footer-phone.webp" srcset="../assets/img/shared/footer-phone.webp 1x, ../assets/img/shared/footer-phone@2x.webp 2x" width="88" height="88" alt="" loading="lazy" decoding="async"><span class="caption c-inverse-muted">Teléfono</span><a class="card-title c-inverse" href="tel:+447864625064">+44 7864625064</a></li>
+    </ul>
+    <div class="footer-bar">
+      <nav aria-label="Pie de página"><ul class="footer-nav"><li><a href="index.html">Inicio</a></li><li><a href="index.html#case-studies">Proyectos</a></li><li><a href="index.html#about">Sobre mí</a></li><li><a href="#contact">Contacto</a></li></ul></nav>
+      <p class="footer-logo"><span class="footer-name">Raquel Riquelme Pérez</span><span class="caption">Diseñadora UX/UI</span></p>
+      <p class="caption c-inverse-muted">© 2026 Raquel Riquelme Pérez</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

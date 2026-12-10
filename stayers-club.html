@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Making Stayers Club progress visible · Raquel Riquelme Pérez, UX/UI Designer</title>
+<meta name="description" content="Helping racing customers see whether their bets count towards Tote’s weekly loyalty scheme">
+<link rel="canonical" href="https://raquelrpe.github.io/stayers-club.html">
+<link rel="alternate" hreflang="en" href="https://raquelrpe.github.io/stayers-club.html">
+<link rel="alternate" hreflang="es" href="https://raquelrpe.github.io/es/stayers-club.html">
+<link rel="alternate" hreflang="x-default" href="https://raquelrpe.github.io/stayers-club.html">
+<link rel="preload" href="assets/fonts/InterVariable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/site.css">
+<script src="js/site.js" defer></script>
+</head>
+<body class="case-study">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container nav-bar">
+    <nav aria-label="Main"><ul class="nav-links"><li><a href="index.html">Home</a></li><li><a href="index.html#case-studies">Projects</a></li><li><a href="index.html#about">About me</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+    <div class="nav-actions">
+      <div class="lang-switch"><span class="lang-opt" aria-current="true" lang="en"><abbr title="English" aria-label="English">EN</abbr></span><span class="lang-div" aria-hidden="true"></span><a class="lang-opt" href="es/stayers-club.html" hreflang="es" lang="es" aria-label="Español">ES</a></div>
+      <a class="icon-btn" href="https://www.linkedin.com/in/rriquelmeperez" target="_blank" rel="noopener" aria-label="LinkedIn (opens in a new tab)"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a>
+      <a class="icon-btn cv-btn" href="cv/Raquel_Riquelme_CV_EN.pdf" target="_blank" rel="noopener">CV<span class="sr-only"> (PDF) (opens in a new tab)</span></a>
+    </div>
+  </div>
+</header>
+<div class="container cs-layout">
+  <aside class="cs-side">
+    <a class="back-link ui" href="index.html"><span aria-hidden="true">←</span> Back</a>
+    <details class="toc" open>
+      <summary class="ui">On this page</summary>
+      <nav aria-label="Sections"><ul><li><a href="#overview">Overview</a></li><li><a href="#impact">Impact</a></li><li><a href="#starting-point">Starting point</a></li><li><a href="#journey-audit">Journey audit</a></li><li><a href="#other-loyalty-schemes">Other loyalty schemes</a></li><li><a href="#design-process">Design process</a></li><li><a href="#testing-with-customers">Testing with customers</a></li><li><a href="#what-shipped">What shipped</a></li><li><a href="#results">Results</a></li><li><a href="#after-launch">After launch</a></li><li><a href="#what-i-learned">What I learned</a></li></ul></nav>
+    </details>
+  </aside>
+  <main id="main" class="cs-main">
+<header class="cs-hero"><div class="stack a-start" style="--gap:var(--space-80)">
+<div class="stack a-start fill" style="--gap:var(--space-64)">
+<div class="stack a-start fill" style="--gap:var(--space-16)">
+<h1 class="h1 fill">Making Stayers Club progress visible</h1>
+<p class="hero-sub" style="width:720px;max-width:100%">Helping racing customers see whether their bets count towards Tote’s weekly loyalty scheme</p>
+</div>
+<dl class="meta"><div><dt>Role</dt><dd>Junior UX Designer</dd></div><div><dt>Team</dt><dd>UX, Product, Engineering, Marketing, Compliance</dd></div><div><dt>Tools</dt><dd>Figma, Google Analytics, Miro, UserTesting, FullStory</dd></div><div><dt>Timeline</dt><dd>Mar–Dec 2024</dd></div></dl>
+</div>
+<div class="stack a-center bg-card fill" style="--gap:var(--space-24);padding:var(--space-32);border-radius:var(--radius-container)">
+<div class="media fill mockup"><img src="assets/img/stayers/hero-visual-games-iphone-14.webp" width="1096" height="728" alt="The betslip on mobile with the Stayers Club tracker at the top" loading="lazy" decoding="async"></div>
+<p class="ghost-wrap"><a href="https://www.figma.com/proto/x3U4Y4Mcx1Mk4Ph4OQ8BjZ/Iberia?node-id=46-41425&amp;viewport=431%2C1684%2C0.2&amp;t=GdMYnDOkY4IMUJoB-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;starting-point-node-id=46%3A41425&amp;show-proto-sidebar=1&amp;page-id=39%3A37454" target="_blank" rel="noopener" class="ghost"><span class="ghost-label">Watch the full journey (1 min)</span><span class="sr-only"> (opens in a new tab)</span><svg class="ghost-arrow" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M1.33 8c0-.3.23-.55.52-.59l.08-.01h12.13c.33 0 .6.27.6.6 0 .3-.22.55-.52.59l-.08.01H1.94a.6.6 0 0 1-.6-.6Z"/><path fill="currentColor" d="M8.74 3.68a.58.58 0 0 1 0-.84.62.62 0 0 1 .79-.06l.07.06 4.89 4.74c.22.21.24.54.06.77l-.06.07-4.89 4.74a.62.62 0 0 1-.86 0 .58.58 0 0 1-.06-.77l.06-.07L13.2 8 8.74 3.68Z"/></svg></a></p>
+</div>
+</div></header>
+<section id="overview" class="stack a-start" style="--gap:var(--space-64)">
+<div class="row a-start fill cols-split" style="--gap:var(--grid-gutter)">
+<h2 class="h2 fixed" style="--w:344px">Challenge</h2>
+<p class="body fill">Stayers Club was Tote’s weekly loyalty scheme for horse racing: customers opted in, placed six qualifying bets in a week and earned free bet credit the following week. But once they’d opted in, nothing in the journey showed their progress. They couldn’t tell if their bets were counting, so some bet extra or contacted Customer Care to check.</p>
+</div>
+<hr>
+<div class="row a-start fill cols-split" style="--gap:var(--grid-gutter)">
+<h2 class="h2 fixed" style="--w:344px">Solution</h2>
+<p class="body fill">I put progress where customers bet. A tracker at the top of the betslip shows how many qualifying bets they’ve placed and how many days they have left that week, and a Stayers Club tick next to Place Bet shows whether the bet will count. The bet receipt tells them the moment they qualify. I also cut the promotion page to about a third of its length on mobile web.</p>
+</div>
+<hr>
+<div id="impact" class="row a-start fill cols-split" style="--gap:var(--grid-gutter)">
+<h2 class="h2 fixed" style="--w:344px">Impact</h2>
+<div class="grid a-start bg-page fill" style="border-radius:var(--radius-container);--cols:2;--row-gap:48px">
+<div class="stack a-start fill" style="--gap:var(--space-8)">
+<p class="big-stat">83%</p>
+<p class="stat-label fill">Fewer “did my bet count?” contacts, per opted-in customer</p>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-8)">
+<p class="big-stat">≈1/3</p>
+<p class="stat-label fill">The length of the promotion page on mobile web, compared with the original</p>
+</div>
+</div>
+</div>
+<hr>
+</section>
+<section id="starting-point" class="stack a-start" style="--gap:var(--space-80)">
+<div class="stack a-start fill" style="--gap:var(--space-24)">
+<h2 class="h2 fill">Starting point</h2>
+<div class="stack a-start fill" style="--gap:var(--space-48)">
+<div class="row j-between a-start fill cols-split">
+<p class="lead fixed" style="--w:626px">For the business, Stayers Club worked: Tote’s internal data showed that customers who joined and qualified brought in the most revenue per active customer. But once they’d joined, customers couldn’t easily tell where they stood.</p>
+<div class="row a-start fixed keep" style="--gap:var(--grid-gutter);--w:344px">
+<div class="stack a-start fixed" style="--gap:var(--space-8);--w:344px">
+<p class="big-stat c-tertiary">8%</p>
+<p class="stat-label" style="width:344px;max-width:100%">Of opted-in customers contacted Customer Care to check their bets</p>
+<p class="stat-label c-tertiary" style="width:344px;max-width:100%">Average, January–March 2024</p>
+</div>
+</div>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-32)">
+<p class="lead" style="width:720px;max-width:100%">Stakeholders asked us to improve the journey, with a goal of 10% more customers opted in and qualifying. That gave us two questions:</p>
+<div class="stack a-start fixed" style="--gap:var(--space-16);--w:814px">
+<div class="row a-start fill cols-split" style="--gap:var(--space-8)">
+<p class="card-title c-secondary fixed" style="--w:24px">1.</p>
+<p class="card-title c-secondary fill">How might we get eligible customers to join?</p>
+</div>
+<div class="row a-start fill cols-split" style="--gap:var(--space-8)">
+<p class="card-title fixed" style="--w:24px">2.</p>
+<p class="card-title fill">How might we make sure those who join know their bets count?</p>
+</div>
+</div>
+<p class="lead" style="width:720px;max-width:100%">Only the work for the second question shipped, so that’s what this case study follows.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="journey-audit" class="stack a-start" style="--gap:var(--space-64)">
+<div class="row a-start fill cols-2" style="--gap:var(--grid-gutter)">
+<div class="stack j-between a-end fill">
+<div class="stack a-start fill" style="--gap:var(--space-24)">
+<h2 class="h2">Journey audit</h2>
+<p class="lead fill">I audited the original journey. The main finding: once a customer had opted in, nothing changed. There was no progress and no sign that a bet had counted towards the scheme.</p>
+<p class="lead fill">The promotion page that explained the scheme was long and text‑heavy, so even the rules were hard to check.</p>
+<p class="lead fill">Not knowing whether a bet had counted meant some customers bet extra just to be sure, or contacted Customer Care to check their qualifying bets. For the business, that meant avoidable queries, and extra bets that helped short-term revenue in a way that wasn’t good for customers.</p>
+</div>
+</div>
+<figure class="stack a-start fill stretch" style="--gap:var(--space-12)"><div class="media fill"><img src="assets/img/stayers/video-column-video-box.webp" width="532" height="536" alt="The original journey on mobile web, from the homepage banner to placing a bet" loading="lazy" decoding="async"></div>
+<figcaption class="caption fill" style="max-width:760px">The original journey on mobile web, from the homepage banner, through opting in, to placing a qualifying bet.</figcaption></figure>
+</div>
+</section>
+<section id="other-loyalty-schemes" class="stack a-start" style="--gap:var(--space-40)">
+<div class="stack a-start fill" style="--gap:var(--space-24)">
+<h2 class="h2">Other loyalty schemes</h2>
+<p class="lead fill" style="max-width:720px">I started by looking at how other loyalty schemes show progress, inside and outside betting. Three things stood out: Sky Bet Club spells out the target and shows progress right in the betslip, Asda tells you how close you are and how long is left, and Costa’s stamp card fills towards a reward you can see.</p>
+</div>
+<div class="row a-start fill cols-3" style="--gap:var(--grid-gutter)">
+<div class="stack a-start fill" style="--gap:var(--space-16)">
+<div class="stack a-start fill" style="--gap:2px">
+<h3 class="h4 fill">Sky Bet Club</h3>
+<p class="body fill">Target, progress and days left, right in the betslip</p>
+</div>
+<div class="media fixed" style="--w:344px"><img src="assets/img/stayers/image-sky-bet-betslip-showing-sky-bet-club-progr.webp" srcset="assets/img/stayers/image-sky-bet-betslip-showing-sky-bet-club-progr.webp 1x, assets/img/stayers/image-sky-bet-betslip-showing-sky-bet-club-progr@2x.webp 2x" width="344" height="373" alt="Sky Bet betslip showing Sky Bet Club progress (£0.00 of £30) and days left" loading="lazy" decoding="async"></div>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-16)">
+<div class="stack a-start fill" style="--gap:2px">
+<h3 class="h4 fill">Asda</h3>
+<p class="body fill">A segmented bar and “3 days left” show progress and urgency together</p>
+</div>
+<div class="media fixed" style="--w:344px"><img src="assets/img/stayers/image-asda-rewards-mission-screen-with-a-progres.webp" srcset="assets/img/stayers/image-asda-rewards-mission-screen-with-a-progres.webp 1x, assets/img/stayers/image-asda-rewards-mission-screen-with-a-progres@2x.webp 2x" width="344" height="373" alt="Asda Rewards mission screen with a progress bar and days left" loading="lazy" decoding="async"></div>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-16)">
+<div class="stack a-start fill" style="--gap:2px">
+<h3 class="h4 fill">Costa</h3>
+<p class="body fill">A numbered stamp card filling towards a reward you can see</p>
+</div>
+<div class="media fixed" style="--w:344px"><img src="assets/img/stayers/image-costa-stamp-card-with-numbered-slots-and-a.webp" srcset="assets/img/stayers/image-costa-stamp-card-with-numbered-slots-and-a.webp 1x, assets/img/stayers/image-costa-stamp-card-with-numbered-slots-and-a@2x.webp 2x" width="344" height="373" alt="Costa stamp card with numbered slots and a free drink at the end" loading="lazy" decoding="async"></div>
+</div>
+</div>
+</section>
+<section id="design-process" class="stack a-start" style="--gap:var(--space-40)">
+<div class="stack a-start fill" style="--gap:var(--space-24)">
+<h2 class="h2">Design process</h2>
+<p class="lead fill" style="max-width:720px">I sketched ideas for mobile web and desktop together, then worked out two things: what progress should look like, and where it should live.</p>
+</div>
+<div class="row a-start fill cols-3" style="--gap:var(--grid-gutter)">
+<div class="stack a-start fill stretch" style="--gap:var(--space-12)">
+<div class="stack j-center a-center bg-card fill" style="--gap:var(--space-24);padding:var(--space-24);border-radius:var(--radius-container)">
+<figure class="stack a-start fill" style="--gap:var(--space-12)"><div class="media fill"><img src="assets/img/stayers/before-marketing-banner-img.webp" srcset="assets/img/stayers/before-marketing-banner-img.webp 1x, assets/img/stayers/before-marketing-banner-img@2x.webp 2x" width="296" height="170" alt="The marketing banner that showed Stayers Club as a progress bar" loading="lazy" decoding="async"></div>
+<figcaption class="caption fill">Marketing’s banner, where each reward was already a ring</figcaption></figure>
+<div class="media fill"><img src="assets/img/stayers/betslip-widget-sketch.webp" srcset="assets/img/stayers/betslip-widget-sketch.webp 1x, assets/img/stayers/betslip-widget-sketch@2x.webp 2x" width="296" height="120" alt="Sketch of a progress widget inside the betslip" loading="lazy" decoding="async"></div>
+<div class="media fixed" style="--w:294px"><img src="assets/img/stayers/widget-options-sketch.webp" srcset="assets/img/stayers/widget-options-sketch.webp 1x, assets/img/stayers/widget-options-sketch@2x.webp 2x" width="294" height="89" alt="Sketches of different widget options" loading="lazy" decoding="async"></div>
+<div class="media fixed" style="--w:294px"><img src="assets/img/stayers/sketch-opted-in-customers.webp" srcset="assets/img/stayers/sketch-opted-in-customers.webp 1x, assets/img/stayers/sketch-opted-in-customers@2x.webp 2x" width="294" height="163" alt="Sketch of the view for opted-in customers" loading="lazy" decoding="async"></div>
+</div>
+<p class="caption fill">Sketch</p>
+</div>
+<figure class="stack a-start fill" style="--gap:var(--space-12)"><div class="media fill"><img src="assets/img/stayers/mweb-betslip-1.webp" srcset="assets/img/stayers/mweb-betslip-1.webp 1x, assets/img/stayers/mweb-betslip-1@2x.webp 2x" width="344" height="736" alt="Mobile web wireframe of the betslip with the tracker" loading="lazy" decoding="async"></div>
+<figcaption class="caption fill">Wireframe</figcaption></figure>
+<figure class="stack a-start fill" style="--gap:var(--space-12)"><div class="media fill"><img src="assets/img/stayers/final-betslip.webp" srcset="assets/img/stayers/final-betslip.webp 1x, assets/img/stayers/final-betslip@2x.webp 2x" width="344" height="736" alt="The betslip design that was tested, with the Stayers Club tracker" loading="lazy" decoding="async"></div>
+<figcaption class="caption fill">Tested design</figcaption></figure>
+</div>
+<div class="row a-start fill cols-3" style="--gap:var(--grid-gutter)">
+<div class="stack a-start fill" style="--gap:var(--space-12)">
+<p class="card-title fill">Rings, not a progress bar</p>
+<p class="body fill">A progress bar was the obvious choice, but Marketing’s banners already showed each reward as a ring. Turning those into live trackers kept the scheme recognisable and on brand.</p>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-12)">
+<p class="card-title fill">Progress inside the betslip</p>
+<p class="body fill">Customers see their progress at the moment they place a bet, and it updates straight away. It works on mobile web as well as desktop, similar to Sky Bet’s Club.</p>
+</div>
+<div class="stack a-start fill" style="--gap:var(--space-12)">
+<p class="card-title fill">Stake validation</p>
+<p class="body fill">A green validation tick shows whether a bet will count before it’s placed, so customers never have to guess.</p>
+</div>
+</div>
+</section>
+<section id="testing-with-customers" class="stack a-start" style="--gap:var(--space-48)">
+<div class="row a-start fill cols-2" style="--gap:var(--grid-gutter)">
+<div class="stack a-start fill" style="--gap:var(--space-24)">
+<h2 class="h2">Testing with customers</h2>
+<p class="lead" style="width:532px;max-width:100%">Before development, I ran an unmoderated usability test with seven customers who already used other loyalty schemes. Across four think-aloud tasks, they opted in, placed qualifying bets and explained what they expected to earn.</p>
+</div>
+<figure class="stack a-start fixed" style="--gap:var(--space-12);--w:532px"><div class="media fill"><img src="assets/img/stayers/image-betslip-tracker-as-tested-three-states-wit.webp" width="532" height="391" alt="Betslip tracker as tested: three states with chevrons on the rings" loading="lazy" decoding="async"></div>
+<figcaption class="caption fill">The tracker as tested, with chevrons on the ring. Testers misread them, so the reward number became the main element.</figcaption></figure>
+</div>
+<div class="table-wrap" tabindex="0"><table class="tbl"><colgroup><col style="width:51.46%"><col style="width:48.54%"></colgroup><thead><tr><th scope="col" style="padding:0px 32px 12px 0">Where they got stuck</th><th scope="col" style="padding:0px 0px 12px 0">What I changed</th></tr></thead><tbody><tr><td style="padding:16px 32px 16px 0">The receipt banner was noticed late</td><td style="padding:16px 0px 16px 0">Added a clear message when a customer qualifies: “🎉 You have qualified to receive £x Stayers Credit!”</td></tr><tr><td style="padding:16px 32px 16px 0">The chevrons on the ring were misread</td><td style="padding:16px 0px 16px 0">Made the reward number the main element and shrank the chevrons</td></tr><tr><td style="padding:16px 32px 16px 0">Several expected £2 and £5 credit, not just the highest reward</td><td style="padding:16px 0px 16px 0">The same message names the exact amount, so it should be clear which reward they’ll get</td></tr><tr><td style="padding:16px 32px 16px 0">What Stayers Credit is, and where to use it, wasn’t clear</td><td style="padding:16px 0px 16px 0">Not changed. It was deprioritised, and FullStory later showed the same confusion</td></tr></tbody></table></div>
+<p class="lead" style="width:720px;max-width:100%">The changes shipped, but there wasn’t time to re-test them before handover.</p>
+</section>
+<section id="what-shipped" class="stack a-start" style="--gap:var(--space-40)">
+<h2 class="h2">What shipped</h2>
+<div class="stack a-start fill" style="--gap:var(--space-64)">
+<div class="row a-start fill cols-2" style="--gap:var(--grid-gutter)">
+<div class="stack a-start fill" style="--gap:var(--space-12);padding:var(--space-24) 0 var(--space-24) 0;max-width:760px">
+<p class="card-title fill">Progress that’s always visible</p>
+<p class="body fill" style="max-width:648px">Progress now sits where customers place their bets. A tracker at the top of the betslip shows how many qualifying bets they’ve placed and how many days are left, and a Stayers Club tick next to Place Bet shows whether the bet will count. The same tick appears on the bet receipt and in Open bets.</p>
+<p class="body fill" style="max-width:648px">I wanted customers to feel confident about their bets, not pressured into placing extra ones.</p>
+</div>
+<div class="stack a-center bg-card fixed" style="--gap:18px;padding:var(--space-24);border-radius:18px;--w:532px">
+<div class="media fill mockup"><img src="assets/img/stayers/what-shipped-sc-iphone-14.webp" width="532" height="557" alt="The shipped betslip with the tracker always visible" loading="lazy" decoding="async"></div>
+<p class="ghost-wrap"><a href="https://www.figma.com/proto/K3YTXpetnrMORddYgkMBvy/Porftolio?node-id=852-186331&amp;t=giuGZwa7n6XlfiRn-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=469%3A183&amp;starting-point-node-id=852%3A186331&amp;show-proto-sidebar=1" target="_blank" rel="noopener" class="ghost"><span class="ghost-label">View Prototype</span><span class="sr-only"> (opens in a new tab)</span><svg class="ghost-arrow" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M1.33 8c0-.3.23-.55.52-.59l.08-.01h12.13c.33 0 .6.27.6.6 0 .3-.22.55-.52.59l-.08.01H1.94a.6.6 0 0 1-.6-.6Z"/><path fill="currentColor" d="M8.74 3.68a.58.58 0 0 1 0-.84.62.62 0 0 1 .79-.06l.07.06 4.89 4.74c.22.21.24.54.06.77l-.06.07-4.89 4.74a.62.62 0 0 1-.86 0 .58.58 0 0 1-.06-.77l.06-.07L13.2 8 8.74 3.68Z"/></svg></a></p>
+</div>
+</div>
+<div class="row a-start fill cols-2" style="--gap:var(--grid-gutter)">
+<div class="stack a-start fill" style="--gap:var(--space-12);padding:var(--space-24) 0 var(--space-24) 0;max-width:760px">
+<p class="card-title fill">One place for the detail</p>
+<p class="body fill" style="max-width:648px">The promotion page now opens with the three rewards and the steps to earn them, with the terms folded into accordions at the bottom. On mobile web it’s about a third of its original length, so customers get the essentials without scrolling through legal text.</p>
+</div>
+<div class="stack a-center bg-card fixed" style="--gap:18px;padding:var(--space-24);border-radius:18px;--w:532px">
+<div class="media fill mockup"><img src="assets/img/stayers/what-shipped-sc-iphone-14-2.webp" width="532" height="557" alt="The shipped betslip with the tracker always visible" loading="lazy" decoding="async"></div>
+<p class="ghost-wrap"><a href="https://www.figma.com/proto/K3YTXpetnrMORddYgkMBvy/Porftolio?node-id=852-185081&amp;t=GOlcrIGgLxxL8kkM-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=469%3A183&amp;starting-point-node-id=852%3A185081&amp;show-proto-sidebar=1" target="_blank" rel="noopener" class="ghost"><span class="ghost-label">View Prototype</span><span class="sr-only"> (opens in a new tab)</span><svg class="ghost-arrow" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M1.33 8c0-.3.23-.55.52-.59l.08-.01h12.13c.33 0 .6.27.6.6 0 .3-.22.55-.52.59l-.08.01H1.94a.6.6 0 0 1-.6-.6Z"/><path fill="currentColor" d="M8.74 3.68a.58.58 0 0 1 0-.84.62.62 0 0 1 .79-.06l.07.06 4.89 4.74c.22.21.24.54.06.77l-.06.07-4.89 4.74a.62.62 0 0 1-.86 0 .58.58 0 0 1-.06-.77l.06-.07L13.2 8 8.74 3.68Z"/></svg></a></p>
+</div>
+</div>
+<div class="row a-start fill cols-2" style="--gap:var(--grid-gutter)">
+<div class="stack a-start fill" style="--gap:var(--space-12);padding:var(--space-24) 0 var(--space-24) 0;max-width:760px">
+<p class="card-title fill">Always the right reward</p>
+<p class="body fill" style="max-width:648px">Each reward has its own ring that fills with every qualifying bet. When a customer reaches a higher reward, it replaces the lower one, so the tracker always shows what they’ll actually get. After testing, I added a message on the bet receipt that confirms it straight away.</p>
+</div>
+<div class="stack a-center bg-card fixed" style="--gap:18px;padding:var(--space-24);border-radius:18px;--w:532px">
+<div class="media fill mockup"><img src="assets/img/stayers/what-shipped-sc-iphone-14-3.webp" width="532" height="557" alt="The shipped betslip with the tracker always visible" loading="lazy" decoding="async"></div>
+<p class="ghost-wrap"><a href="https://www.figma.com/proto/K3YTXpetnrMORddYgkMBvy/Porftolio?node-id=852-186394&amp;t=9UX2q3qzhP5Z62yU-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=469%3A183&amp;starting-point-node-id=852%3A186394&amp;show-proto-sidebar=1" target="_blank" rel="noopener" class="ghost"><span class="ghost-label">View Prototype</span><span class="sr-only"> (opens in a new tab)</span><svg class="ghost-arrow" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M1.33 8c0-.3.23-.55.52-.59l.08-.01h12.13c.33 0 .6.27.6.6 0 .3-.22.55-.52.59l-.08.01H1.94a.6.6 0 0 1-.6-.6Z"/><path fill="currentColor" d="M8.74 3.68a.58.58 0 0 1 0-.84.62.62 0 0 1 .79-.06l.07.06 4.89 4.74c.22.21.24.54.06.77l-.06.07-4.89 4.74a.62.62 0 0 1-.86 0 .58.58 0 0 1-.06-.77l.06-.07L13.2 8 8.74 3.68Z"/></svg></a></p>
+</div>
+</div>
+</div>
+</section>
+<section id="results" class="stack a-start" style="--gap:var(--space-24)">
+<h2 class="h2 fill">Results</h2>
+<div class="row j-between a-start fill cols-split">
+<div class="stack a-start fixed" style="--gap:var(--space-16);--w:626px">
+<p class="lead fill">The redesign went live on desktop and mobile web in July 2024. Customers could now see for themselves whether their bets counted, and far fewer needed to contact Customer Care. That’s how I measured success, as the opt-in goal belonged to the part that didn’t ship.</p>
+</div>
+<div class="stack a-start fixed" style="--gap:var(--space-8);--w:344px">
+<p class="big-stat">83%</p>
+<p class="stat-label" style="width:344px;max-width:100%">Fewer “did my bet count?” contacts, per opted-in customer</p>
+<p class="caption" style="width:344px;max-width:100%">Aug–Oct 2024 vs Jan–Mar 2024</p>
+</div>
+</div>
+</section>
+<section id="after-launch" class="stack a-start" style="--gap:var(--space-40)">
+<div class="stack a-start fill" style="--gap:var(--space-24)">
+<h2 class="h2 fill">After launch</h2>
+<p class="lead" style="width:720px;max-width:100%">From October to December 2024, I watched FullStory session replays to see how customers used the new journey. Three issues stood out.</p>
+</div>
+<figure class="stack a-start fill" style="--gap:var(--space-12);padding:0 0 var(--space-16) 0"><div class="overlay"><img src="assets/img/stayers/image-live-site-opt-in-banner-still-says-opt-in-.webp" srcset="assets/img/stayers/image-live-site-opt-in-banner-still-says-opt-in-.webp 1x, assets/img/stayers/image-live-site-opt-in-banner-still-says-opt-in-@2x.webp 2x" width="1096" height="500" alt="The live site: the opt-in banner still says “Opt-in here”, and the betslip tracker is squeezed" loading="lazy" decoding="async"><span class="badge badge-abs" style="left:24.00%;top:51.60%">1</span><span class="badge badge-abs" style="left:83.12%;top:24.40%">2</span></div>
+<p class="caption" style="width:720px;max-width:100%">The live site, November 2024: the opt-in banner (1) and the squeezed tracker (2).</p></figure>
+<div class="table-wrap" tabindex="0"><table class="tbl"><colgroup><col style="width:4.74%"><col style="width:46.72%"><col style="width:48.54%"></colgroup><thead><tr><th scope="col" style="padding:0px 24px 12px 0"><span class="sr-only">#</span></th><th scope="col" style="padding:0px 24px 12px 0">What I saw</th><th scope="col" style="padding:0px 0px 12px 0">What I recommended</th></tr></thead><tbody><tr><td style="padding:16px 24px 16px 0"><span class="badge">1</span></td><td style="padding:16px 24px 16px 0">The opt-in banner still invited customers to opt in after they had, which confused them</td><td style="padding:16px 0px 16px 0">Replace the banner for opted-in customers with something relevant to them</td></tr><tr><td style="padding:16px 24px 16px 0"><span class="badge">2</span></td><td style="padding:16px 24px 16px 0">At higher zoom levels, the betslip tracker didn’t adapt: its text wrapped onto several lines and squeezed the rings</td><td style="padding:16px 0px 16px 0">Work closely with developers to check the tracker at every breakpoint</td></tr><tr><td style="padding:16px 24px 16px 0">–</td><td style="padding:16px 24px 16px 0">Information about the scheme itself was hard to find, such as where Stayers Credit could be used</td><td style="padding:16px 0px 16px 0">Make the explanation on the promotion page clearer about how the scheme and Stayers Credit work</td></tr></tbody></table></div>
+<p class="lead" style="width:720px;max-width:100%">I also recommended making Stayers Club easier to find and join. I shared all of this with the team, but Tote turned off Stayers Club before any of it was made.</p>
+</section>
+<section class="stack a-start" style="--gap:var(--space-64)">
+<hr>
+<div id="what-i-learned" class="row a-start fill cols-split" style="--gap:var(--grid-gutter)">
+<h2 class="h2 fixed" style="--w:344px">What I learned</h2>
+<div class="prose" style="gap:28px"><p class="body fill">Evidence settles debates that opinions can’t. Tote’s data, testing and session replays turned what the team “just knew” into proof, and made the case for progress that’s always visible.</p><p class="body fill">It also showed me that business goals and customer needs don’t have to compete: what was clearer for customers was better for the business too.</p></div>
+</div>
+<hr>
+<div class="row a-start fill cols-split" style="--gap:var(--grid-gutter)">
+<h2 class="h2 fixed" style="--w:344px">What I’d do differently</h2>
+<p class="body fill">I spent too long designing from internal assumptions before looking at the evidence, and some early concepts, like listing every qualifying bet or nudging customers on low stakes, needed back-end work that wasn’t feasible for an MVP. Next time I’d validate the problem with real customer evidence first, check feasibility with engineers before high-fidelity design, and push for issues found in testing, like the confusion about Stayers Credit, to be fixed before launch.</p>
+</div>
+<hr>
+</section>
+<section class="stack a-start" style="--gap:var(--space-24)">
+<h2 class="h2">Want to talk about this project?</h2>
+<p class="body fill" style="max-width:648px">I’m happy to walk you through the research, the designs and the results. My contact details are below.</p>
+</section>
+<section class="stack a-start" style="--gap:var(--space-48);padding:0 0 var(--space-80) 0">
+<hr>
+<div class="row a-start fill cols-2" style="--gap:var(--grid-gutter)">
+<a class="proj-link prev" href="deposit-on-games.html"><span class="eyebrow">Previous project</span><span class="ui c-primary"><span aria-hidden=true>←</span> Letting players deposit without leaving the game</span></a>
+<a class="proj-link next" href="registration.html"><span class="eyebrow">Next project</span><span class="ui c-primary">Redesigning Tote’s sign-up form <span aria-hidden=true>→</span></span></a>
+</div>
+</section>
+  </main>
+</div>
+<footer class="site-footer" id="contact">
+  <div class="container">
+    <ul class="contact-list">
+      <li><img class="footer-icon" src="assets/img/shared/footer-email-address.webp" srcset="assets/img/shared/footer-email-address.webp 1x, assets/img/shared/footer-email-address@2x.webp 2x" width="88" height="88" alt="" loading="lazy" decoding="async"><span class="caption c-inverse-muted">Email address</span><a class="card-title c-inverse" href="mailto:raquelriquelmeperez@gmail.com">raquelriquelmeperez@gmail.com</a></li>
+      <li><img class="footer-icon" src="assets/img/shared/footer-location.webp" srcset="assets/img/shared/footer-location.webp 1x, assets/img/shared/footer-location@2x.webp 2x" width="88" height="88" alt="" loading="lazy" decoding="async"><span class="caption c-inverse-muted">Location</span><span class="card-title c-inverse">El Campello, Alicante</span></li>
+      <li><img class="footer-icon" src="assets/img/shared/footer-phone.webp" srcset="assets/img/shared/footer-phone.webp 1x, assets/img/shared/footer-phone@2x.webp 2x" width="88" height="88" alt="" loading="lazy" decoding="async"><span class="caption c-inverse-muted">Phone</span><a class="card-title c-inverse" href="tel:+447864625064">+44 7864625064</a></li>
+    </ul>
+    <div class="footer-bar">
+      <nav aria-label="Footer"><ul class="footer-nav"><li><a href="index.html">Home</a></li><li><a href="index.html#case-studies">Projects</a></li><li><a href="index.html#about">About me</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+      <p class="footer-logo"><span class="footer-name">Raquel Riquelme Pérez</span><span class="caption">UX/UI Designer</span></p>
+      <p class="caption c-inverse-muted">© 2026 Raquel Riquelme Pérez</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
