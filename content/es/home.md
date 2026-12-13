@@ -60,7 +60,7 @@ Leer caso de estudio
 
 ## Sobre mí
 
-Empecé diseñando mobiliario a medida, donde un plano solo vale si se puede fabricar y vivir con él. Sigo diseñando así: cada idea tiene que funcionar con personas reales y restricciones reales.
+Los muebles me enseñaron que un plano solo vale cuando se ha fabricado y alguien lo usa a diario. Sigo juzgando mis pantallas igual: una idea no está terminada hasta que funciona con personas reales y restricciones reales.
 
 Di el salto al digital con un grado universitario compaginado con el trabajo (degree apprenticeship) y, desde entonces, he diseñado recorridos de fidelización, pago y registro en Tote, y una plataforma de salud mental desde cero como voluntaria.
 

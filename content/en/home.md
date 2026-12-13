@@ -60,7 +60,7 @@ Read case study
 
 ## About me
 
-I started out designing bespoke fitted furniture, where a drawing only counts if it can be built and lived with. I still design that way: every idea has to hold up against real people and real constraints.
+Furniture taught me that a drawing only counts once it’s been built and lived with. I still judge my screens that way: an idea isn’t finished until it holds up with real people and real constraints.
 
 I moved into digital through a degree apprenticeship, and since then I’ve designed loyalty, payment and sign-up journeys at Tote, and a mental health platform from scratch as a volunteer.
 
