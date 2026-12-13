@@ -97,6 +97,8 @@ Figma only defines the desktop grid. Smaller screens use:
 | Tablet 600–1099px | 8 | 24 | 32 | Halves (6 + 6) stay side by side as 4 + 4. Thirds and quarters go two per row (4 + 4). Label + content (4 + 8) stacks. Case study side menu becomes a collapsible "On this page". |
 | Phone < 600px | 4 | 16 | 20 | Everything stacks. H1 40/48, H2 32/40, H3 24/32, Big stat 56/64. |
 
+Case study pages (agreed 13 Dec 2026): the 12-column content grid is extended by 3 columns on the left, 15 columns in all (1378px). The side menu takes 2 columns (156px), the next column and its two gutters stay empty (126px), and the content takes 12 columns (1096px). The nav and footer use the same 1378px width so their left edge lines up with the side menu. Between 1100 and 1426px everything scales down in the same proportions.
+
 Always horizontal at every size: number badge + text, "label ··· value" rows, meta lines (Tote · Racing · 2024), journey-step chips (they wrap). The Deposit journey map keeps its matrix and scrolls sideways below 1100px.
 In code: `--grid-gutter` and `--page-margin` in `css/tokens.css`; row classes `cols-2`, `cols-3`, `cols-4`, `cols-split`, `keep`.
 

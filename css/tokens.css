@@ -60,7 +60,7 @@
   --stack-sm: var(--space-8);
   --reading-column: 720px;
   --content-width: 1096px;   /* 12 columns x 62px + 11 x 32px gutters */
-  --page-width: 1320px;      /* nav, footer, case study side menu + content */
+  --page-width: 1378px;      /* nav, footer, case study side menu + content: 15 columns x 62px + 14 x 32px */
   --page-margin: 24px;
 
   /* Grid per breakpoint (Figma defines desktop only; tablet and phone agreed 10 Dec 2026)
