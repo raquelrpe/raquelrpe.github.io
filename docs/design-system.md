@@ -141,3 +141,6 @@ Top-nav language switch, codes "EN | ES". Variants Current=English / Current=Esp
 
 ### Design Process (Deposit sketch/wireframe card)
 Local component used on EN and ES Deposit only. Caption widths are set in the component (464 under the sketch, 376 under the wireframes) because instances can't override them.
+
+### Availability line (homepage, 13 Dec 2026)
+Under the intro: an 8px dot in `--status-available` (#1f8a4c, the only green in the system) followed by a short line in Text/Secondary, 16/24. EN "Open to roles in Alicante or fully remote", ES "Disponible para puestos en Alicante o 100% en remoto". The dot is decorative (hidden from screen readers); the words carry the meaning.

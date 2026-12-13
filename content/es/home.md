@@ -4,7 +4,7 @@ Diseñadora UX/UI
 
 Durante siete años diseñé muebles a medida que tenían que encajar al milímetro en casas reales. Ahora diseño productos digitales que tienen que encajar con personas reales.
 
-Vivo en Alicante · Disponible para puestos presenciales o híbridos en la provincia de Alicante, y para puestos en remoto
+Disponible para puestos en Alicante o 100% en remoto
 
 ## Casos de estudio
 

@@ -319,3 +319,7 @@ figcaption { margin: 0; }
 
 /* Centred intro text: even line lengths, no single word left on the last line */
 .lead.center, .stat-label.center { text-wrap: balance; }
+
+/* Homepage availability: green dot + short line */
+.availability { display: inline-flex; align-items: baseline; gap: 8px; font-size: 16px; line-height: 24px; color: var(--text-secondary); text-align: center; text-wrap: balance; }
+.availability-dot { flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--status-available); transform: translateY(-1px); }
