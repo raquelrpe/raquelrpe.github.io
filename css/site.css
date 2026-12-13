@@ -318,4 +318,4 @@ figcaption { margin: 0; }
 .center-media .video { width: 100%; max-width: 900px; margin: 0 auto; }
 
 /* Centred intro text: even line lengths, no single word left on the last line */
-.lead.center { text-wrap: balance; }
+.lead.center, .stat-label.center { text-wrap: balance; }
