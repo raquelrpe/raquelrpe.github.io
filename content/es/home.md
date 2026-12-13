@@ -2,7 +2,7 @@
 
 Diseñadora UX/UI
 
-Diseño experiencias digitales basadas en la investigación para productos que la gente usa a diario, desde programas de fidelización y pagos hasta formularios de registro.
+Durante siete años diseñé muebles a medida que tenían que encajar al milímetro en casas reales. Ahora diseño registros, pagos y programas de fidelización que tienen que encajar con personas reales.
 
 Vivo en Alicante · Disponible para puestos presenciales o híbridos en la provincia de Alicante, y para puestos en remoto
 

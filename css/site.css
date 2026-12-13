@@ -316,3 +316,6 @@ figcaption { margin: 0; }
 .screen-wrap > img { display: block; width: 100%; height: auto; }
 .screen-video { position: absolute; object-fit: cover; background: #000; }
 .center-media .video { width: 100%; max-width: 900px; margin: 0 auto; }
+
+/* Centred intro text: even line lengths, no single word left on the last line */
+.lead.center { text-wrap: balance; }

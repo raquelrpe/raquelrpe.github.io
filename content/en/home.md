@@ -2,7 +2,7 @@
 
 UX/UI Designer
 
-I design research-led journeys for products people use every day, from loyalty schemes and payments to sign-up forms.
+For seven years I designed fitted furniture that had to fit real homes to the millimetre. Now I design sign-up, payment and loyalty journeys that have to fit real people.
 
 Based in Alicante, Spain · Open to on-site or hybrid roles in Alicante province, and fully remote roles
 
