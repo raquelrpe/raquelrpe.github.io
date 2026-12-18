@@ -62,9 +62,9 @@ Leer caso de estudio
 
 Los muebles me enseñaron que un plano solo vale cuando se ha fabricado y alguien lo usa a diario. Sigo juzgando mis pantallas igual: una idea no está terminada hasta que funciona con personas reales y restricciones reales.
 
-Di el salto al digital con un grado universitario compaginado con el trabajo (degree apprenticeship) y, desde entonces, he diseñado recorridos de fidelización, pago y registro en Tote, y una plataforma de salud mental desde cero como voluntaria.
+Di el salto al digital con un grado universitario compaginado con el trabajo (degree apprenticeship) y pasé cuatro años en Tote diseñando recorridos de registro, pago y fidelización para un producto de apuestas regulado, y cuidando nuestra librería de componentes compartida. Como voluntaria, diseñé desde cero una plataforma de salud mental para terapeutas y sus clientes.
 
-Disfruto más cuando trabajo con usuarios y desarrolladores desde el principio, antes de que las decisiones salgan caras. Lejos de la pantalla, suelo estar haciendo ganchillo o planificando un viaje con demasiado detalle.
+Disfruto más cuando trabajo con usuarios y desarrolladores desde el principio, antes de que las decisiones salgan caras, y uso herramientas de IA como Claude y Gemini para tener prototipos que enseñarles antes. Lejos de la pantalla, suelo estar haciendo ganchillo o planificando un viaje con demasiado detalle.
 
 #### Herramientas
 
@@ -88,9 +88,9 @@ Disfruto más cuando trabajo con usuarios y desarrolladores desde el principio, 
 
 Años en diseño UX
 
-7
+2
 
-Años en diseño de producto físico
+Idiomas de trabajo: español (nativo) e inglés
 
 ## Sobresaliente
 

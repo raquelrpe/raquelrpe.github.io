@@ -62,9 +62,9 @@ Read case study
 
 Furniture taught me that a drawing only counts once it’s been built and lived with. I still judge my screens that way: an idea isn’t finished until it holds up with real people and real constraints.
 
-I moved into digital through a degree apprenticeship, and since then I’ve designed loyalty, payment and sign-up journeys at Tote, and a mental health platform from scratch as a volunteer.
+I moved into digital through a degree apprenticeship and spent four years at Tote, designing sign-up, payment and loyalty journeys for a regulated betting product and looking after our shared component library. As a volunteer, I designed a mental health platform for therapists and their clients from scratch.
 
-I’m happiest working with users and developers early, before decisions get expensive. Away from the screen, I’m usually crocheting or planning a trip in far too much detail.
+I’m happiest working with users and developers early, before decisions get expensive, and I use AI tools like Claude and Gemini to get prototypes in front of them sooner. Away from the screen, I’m usually crocheting or planning a trip in far too much detail.
 
 #### Tools
 
@@ -88,9 +88,9 @@ I’m happiest working with users and developers early, before decisions get exp
 
 Years in UX design
 
-7
+2
 
-Years in physical product design
+Working languages: Spanish (native) and English
 
 1st
 
