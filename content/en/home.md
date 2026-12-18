@@ -8,7 +8,7 @@ Open to roles in Alicante or fully remote
 
 ## Case studies
 
-A selection of my work at Tote and at university, with the research behind each decision and what happened after.
+Three projects shipped at Tote and one concept from my degree. Each shows the research behind the decisions and what happened next.
 
 ### Letting players deposit without leaving the game
 

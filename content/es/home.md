@@ -8,7 +8,7 @@ Disponible para puestos en Alicante o 100% en remoto
 
 ## Casos de estudio
 
-Una selección de mi trabajo en Tote y en la universidad, con la investigación que hay detrás de cada decisión y lo que pasó después.
+Tres proyectos lanzados en Tote y un concepto de mi grado. Cada uno muestra la investigación que hay detrás de las decisiones y qué pasó después.
 
 ### Depositar sin salir del juego
 
