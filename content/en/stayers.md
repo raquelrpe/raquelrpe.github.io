@@ -4,7 +4,7 @@ Helping racing customers see whether their bets count towards Tote’s weekly lo
 
 _Role_
 
-Junior UX Designer
+UX/UI Designer
 
 _Team_
 

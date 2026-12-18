@@ -4,7 +4,7 @@ Los jugadores de casino ya pueden depositar sin salir del juego, y los que volv�
 
 _Rol_
 
-Diseñadora UX júnior
+Diseñadora UX/UI
 
 _Equipo_
 

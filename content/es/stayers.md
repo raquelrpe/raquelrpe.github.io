@@ -4,7 +4,7 @@ Ayudar a los clientes de hípica a ver si sus apuestas cuentan para el programa 
 
 _Rol_
 
-Diseñadora UX júnior
+Diseñadora UX/UI
 
 _Equipo_
 

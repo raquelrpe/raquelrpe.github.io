@@ -4,7 +4,7 @@ Taking sign-up conversion from 52% to 61%, past the 60% target.
 
 _Role_
 
-Junior UX Designer
+UX/UI Designer
 
 _Team_
 

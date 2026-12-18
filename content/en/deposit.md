@@ -4,7 +4,7 @@ Casino players can now deposit mid-game, so more of them get back to their game:
 
 _Role_
 
-Junior UX Designer
+UX/UI Designer
 
 _Team_
 

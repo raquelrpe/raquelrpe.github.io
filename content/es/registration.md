@@ -4,7 +4,7 @@ La conversión del registro pasó del 52% al 61%, por encima del objetivo del 60
 
 _Rol_
 
-Diseñadora UX júnior
+Diseñadora UX/UI
 
 _Equipo_
 
