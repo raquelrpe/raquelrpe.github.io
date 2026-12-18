@@ -14,11 +14,11 @@ Three projects shipped at Tote and one concept from my degree. Each shows the re
 
 _Tote_
 
-_Games & Casino_
+_Casino_
 
 _2024_
 
-More players got back to their game after depositing, up from 41% to 58%, and depositing took 61% less time.
+I designed an in-game menu so players could deposit without leaving the game. 58% got back to playing, up from 41%, and depositing went from 28 to 11 seconds.
 
 Read case study
 
@@ -30,7 +30,7 @@ _Racing_
 
 _2024_
 
-Putting loyalty progress in the betslip, so customers could see whether their bets counted. “Did my bet count?” contacts to Customer Care fell by 83% per opted-in customer.
+I put loyalty progress in the betslip, so customers could see their bets counting. “Did my bet count?” contacts to Customer Care fell by 83% per opted-in customer.
 
 Read case study
 
@@ -42,19 +42,19 @@ _Sign-up_
 
 _2022_
 
-Taking sign-up conversion from 52% to 61%, past the 60% target. Returning customers now find out they have an account in 3 seconds, not 40.
+I redesigned sign-up as a three-step form. Conversion rose from 52% to 61%, past the 60% target, and returning customers learn they already have an account in 3 seconds, not 40.
 
 Read case study
 
 ### Rethinking multi-city booking for Iberia
 
-_Concept project_
-
 _MMU_
+
+_Travel_
 
 _2025_
 
-Helping travellers compare multi-city fares without starting their search again. In testing, all 5 participants had to start over. A concept for my MMU degree, not affiliated with Iberia.
+I tested multi-city booking with eye tracking: all 5 participants had to start their search again. My concept lets travellers compare dates and prices without losing their itinerary. A degree project, not affiliated with Iberia.
 
 Read case study
 

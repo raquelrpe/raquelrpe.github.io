@@ -18,7 +18,7 @@ _Casino_
 
 _2024_
 
-Más jugadores volvieron al juego tras depositar, del 41% al 58%, y depositar llevó un 61% menos de tiempo.
+Diseñé un menú dentro del juego para que los jugadores pudieran depositar sin salir. El 58% volvió a jugar, frente al 41%, y depositar pasó de 28 a 11 segundos.
 
 Leer caso de estudio
 
@@ -30,7 +30,7 @@ _Hípica_
 
 _2024_
 
-Llevar el progreso del programa de fidelización al boleto, para que los clientes vieran si sus apuestas contaban. Las consultas a Atención al Cliente del tipo «¿Ha contado mi apuesta?» bajaron un 83% por cliente inscrito.
+Llevé el progreso del programa de fidelización al boleto, para que los clientes vieran que sus apuestas contaban. Las consultas a Atención al Cliente del tipo «¿Ha contado mi apuesta?» bajaron un 83% por cliente inscrito.
 
 Leer caso de estudio
 
@@ -42,19 +42,19 @@ _Registro_
 
 _2022_
 
-La conversión del registro pasó del 52% al 61%, por encima del objetivo del 60%. Quien ya tiene cuenta lo descubre ahora en 3 segundos, no en 40.
+Rediseñé el registro como un formulario de tres pasos. La conversión pasó del 52% al 61%, por encima del objetivo del 60%, y quien ya tiene cuenta lo descubre en 3 segundos, no en 40.
 
 Leer caso de estudio
 
 ### Repensar el multidestino de Iberia
 
-_Proyecto conceptual_
-
 _MMU_
+
+_Viajes_
 
 _2025_
 
-Ayudar a los viajeros a comparar tarifas multidestino sin empezar la búsqueda de nuevo. En las pruebas, los 5 participantes tuvieron que volver a empezar. Un concepto para mi grado en la MMU, sin vinculación con Iberia.
+Testeé la reserva multidestino con eye tracking: los 5 participantes tuvieron que empezar la búsqueda de nuevo. Mi concepto permite comparar fechas y precios sin perder el itinerario. Un proyecto de mi grado, sin vinculación con Iberia.
 
 Leer caso de estudio
 
