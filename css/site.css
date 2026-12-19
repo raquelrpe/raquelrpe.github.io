@@ -538,3 +538,25 @@ figcaption { margin: 0; }
   .js .main-nav { transition: none !important; transform: none !important; }
   .copy-btn .tick { animation: none; }
 }
+
+/* ---------- Sticky "On this page" bar on phones and tablets (19 Dec 2026) ---------- */
+.sec-bar { display: none; }
+@media (max-width: 1099px) {
+  .js .toc { display: none; }
+  .js .sec-bar { display: block; position: sticky; top: var(--header-h); z-index: 40; align-self: start; margin: 0 calc(-1 * var(--page-margin)); padding: 0 var(--page-margin); background: #fff; border-bottom: 1px solid var(--stroke-default); }
+  .js .cs-side { padding-top: 24px; }
+  .sec-btn { all: unset; box-sizing: border-box; display: flex; width: 100%; min-height: 48px; align-items: center; justify-content: space-between; gap: 12px; cursor: pointer; font: 400 15px/20px var(--font); color: var(--text-secondary); }
+  .sec-btn:focus-visible { outline: 2px solid var(--text-primary); outline-offset: -2px; }
+  .sec-text { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .sec-current { color: var(--text-primary); font-weight: 500; }
+  .sec-bar.open .m-chev { transform: rotate(180deg); }
+  .sec-list { position: absolute; left: calc(var(--page-margin) - 8px); right: calc(var(--page-margin) - 8px); top: calc(100% + 4px); max-height: 60vh; overflow: auto; background: #fff; border-radius: var(--radius-card); box-shadow: 0 0 0 1px var(--stroke-default), 0 12px 32px rgba(0, 0, 0, .10); padding: 8px;
+    opacity: 0; visibility: hidden; transform: translateY(-6px); transition: opacity 180ms ease-out, transform 180ms ease-out, visibility 0s linear 180ms; }
+  .sec-bar.open .sec-list { opacity: 1; visibility: visible; transform: none; transition: opacity 180ms ease-out, transform 180ms ease-out, visibility 0s; }
+  .sec-list ul { list-style: none; margin: 0; padding: 0; }
+  .sec-list a { display: block; padding: 10px 12px; border-radius: 10px; font-size: 15px; line-height: 20px; color: var(--text-secondary); text-decoration: none; }
+  .sec-list a:hover { background: var(--background-card); color: var(--text-primary); }
+  .sec-list a[aria-current] { background: var(--background-card); color: var(--text-primary); font-weight: 500; }
+  html.js { scroll-padding-top: calc(var(--header-h) + 48px + 16px); }
+}
+@media (max-width: 1099px) and (prefers-reduced-motion: reduce) { .sec-list { transition: none !important; transform: none !important; } }

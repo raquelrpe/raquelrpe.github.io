@@ -37,6 +37,37 @@
     });
   }
 
+  // Phones and tablets: a slim sticky "On this page · <current section>" bar that opens the section list (19 Dec 2026)
+  var secBar = null, secLabel = null, secLinks = [];
+  var layout = document.querySelector('.cs-layout'), tocEl = document.querySelector('.toc');
+  if (layout && tocEl) {
+    var title = (tocEl.querySelector('summary') || {}).textContent || 'On this page';
+    secBar = document.createElement('div');
+    secBar.className = 'sec-bar';
+    secBar.innerHTML = '<button class="sec-btn" type="button" aria-expanded="false" aria-controls="sec-list"><span class="sec-text">' + title +
+      ' · <span class="sec-current"></span></span><svg class="m-chev" aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="m3 4.5 3 3 3-3"/></svg></button>' +
+      '<nav class="sec-list" id="sec-list" aria-label="' + title + '"><ul></ul></nav>';
+    var ul = secBar.querySelector('ul');
+    tocEl.querySelectorAll('a[href^="#"]').forEach(function (a) { var li = document.createElement('li'); var c = a.cloneNode(true); c.removeAttribute('aria-current'); li.appendChild(c); ul.appendChild(li); });
+    layout.insertBefore(secBar, layout.firstChild);
+    secLabel = secBar.querySelector('.sec-current');
+    secLinks = Array.prototype.slice.call(ul.querySelectorAll('a'));
+    var secBtn = secBar.querySelector('.sec-btn');
+    var secOpen = function (open, focusBtn) {
+      secBar.classList.toggle('open', open); secBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if (open) { var cur = ul.querySelector('[aria-current]'); if (cur) cur.scrollIntoView({ block: 'nearest' }); }
+      if (!open && focusBtn) secBtn.focus();
+    };
+    secBtn.addEventListener('click', function (e) {
+      var open = !secBar.classList.contains('open'); secOpen(open);
+      if (open && e.detail === 0) { var f = ul.querySelector('[aria-current]') || secLinks[0]; if (f) f.focus(); }
+    });
+    ul.addEventListener('click', function (e) { if (e.target.closest('a')) secOpen(false); });
+    document.addEventListener('click', function (e) { if (secBar.classList.contains('open') && !secBar.contains(e.target)) secOpen(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && secBar.classList.contains('open')) secOpen(false, true); });
+    secBar.addEventListener('focusout', function (e) { if (secBar.classList.contains('open') && e.relatedTarget && !secBar.contains(e.relatedTarget)) secOpen(false); });
+  }
+
   // "On this page": mark the section the reader is in (primary colour, medium weight)
   var tocLinks = Array.prototype.slice.call(document.querySelectorAll('.toc a[href^="#"]'));
   var targets = tocLinks.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
@@ -51,6 +82,10 @@
       tocLinks.forEach(function (a, i) {
         if (i === current) { a.setAttribute('aria-current', 'location'); } else { a.removeAttribute('aria-current'); }
       });
+      secLinks.forEach(function (a, i) {
+        if (i === current) { a.setAttribute('aria-current', 'location'); } else { a.removeAttribute('aria-current'); }
+      });
+      if (secLabel && tocLinks[current]) secLabel.textContent = tocLinks[current].textContent;
     };
     window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(spy); } }, { passive: true });
     window.addEventListener('resize', spy);

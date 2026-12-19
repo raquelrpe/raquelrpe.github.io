@@ -156,3 +156,6 @@ All motion respects `prefers-reduced-motion` (off or reduced to an instant chang
 2. Case study card hover (mouse only): picture scales to 1.03 inside its frame (300ms), "Read case study" button goes to its hover colour.
 3. Phone and tablet menu: fades and drops 6px into place (180ms), same on close.
 4. Footer Copy button: turns `--status-available` green with a tick that pops in (260ms), back to "Copy" after 2 seconds.
+
+### "On this page" on phones and tablets (19 Dec 2026)
+Below 1100px (with JavaScript) the case study section list becomes a slim sticky bar under the top bar: "On this page · <current section>" with a chevron (48px tall, white, bottom border). Tapping it opens the list as a card (radius 16, max 60vh, current section highlighted); it closes on outside tap, Escape or picking a section. Anchors land below both bars. Without JavaScript the original collapsible list shows instead. Desktop keeps the side menu.
