@@ -401,3 +401,23 @@ figcaption { margin: 0; }
 @media (max-width: 374px) {
   .cv-meta-short { display: none; }
 }
+/* CV option A and LinkedIn as a real button (19 Dec 2026) */
+.cv-btn { align-items: center; gap: 0; }
+.li-btn { box-sizing: border-box; background: #fff; box-shadow: inset 0 0 0 1px var(--stroke-default); }
+.li-btn:hover { background: #fff; box-shadow: inset 0 0 0 1px var(--text-tertiary); }
+.m-grp { gap: 8px; }
+@media (max-width: 1099px) { .js .m-grp { gap: 6px; } .js .cv-btn { padding: 10px 14px; } }
+@media (max-width: 374px) { .cv-type { display: none; } .js .m-grp { gap: 4px; } }
+.cv-type { margin-left: .3em; }
+@media (max-width: 374px) { .cv-type { display: inline; } }
+@media (max-width: 359px) { .cv-type { display: none; } }
+@media (max-width: 1099px) { .js .cv-btn { gap: 0; padding: 10px 12px; } }
+@media (max-width: 419px) {
+  .js .nav-bar { gap: 4px; }
+  .js .m-btn { padding: 0 8px; min-width: 40px; }
+  .js .lang-switch .lang-opt { padding: 10px 4px; }
+  .js .m-grp { gap: 4px; }
+  .js .li-btn { width: 40px; }
+  .js .cv-btn { padding: 10px 10px; }
+}
+@media (max-width: 369px) { .cv-type { display: none; } }
