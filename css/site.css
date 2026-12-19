@@ -323,3 +323,38 @@ figcaption { margin: 0; }
 /* Homepage availability: green dot + short line */
 .availability { display: inline-flex; align-items: baseline; gap: 8px; font-size: 16px; line-height: 24px; color: var(--text-secondary); text-align: center; text-wrap: balance; }
 .availability-dot { flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--status-available); transform: translateY(-1px); }
+
+/* ---------- Phone top bar (19 Dec 2026) ----------
+   Desktop and tablet: unchanged. Phones with JavaScript: one 64px row.
+   Left: home icon + Menu (opens the page links as a card). Right: EN | ES, then LinkedIn and CV in one white block.
+   Grey bar and square white blocks, as on desktop. Without JavaScript phones keep the full bar. */
+.m-left { display: none; }
+.m-grp { display: contents; }
+.m-grp > .m-div { display: none; }
+.m-btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; height: 44px; min-width: 44px; padding: 0 12px; background: none; border: 0; color: var(--text-primary); font: 500 16px/24px var(--font); text-decoration: none; cursor: pointer; }
+.m-btn:hover { background: var(--stroke-default); }
+.m-chev { transition: transform 150ms ease-out; }
+.m-div { flex: none; width: 1px; height: 20px; background: var(--stroke-default); }
+@media (max-width: 599px) {
+  .js .nav-bar { position: relative; flex-wrap: nowrap; gap: 8px; padding-top: 10px; padding-bottom: 10px; }
+  .js .m-left { display: flex; align-items: center; background: #fff; }
+  .js .main-nav { display: none; position: absolute; z-index: 70; left: var(--page-margin); top: calc(100% - 4px); width: min(260px, calc(100% - 2 * var(--page-margin))); background: #fff; border-radius: var(--radius-card); box-shadow: 0 0 0 1px var(--stroke-default), 0 12px 32px rgba(0, 0, 0, .10); padding: 8px; }
+  .js .site-header.menu-open .main-nav { display: block; }
+  .js .site-header.menu-open .m-chev { transform: rotate(180deg); }
+  .js .main-nav .nav-links { flex-direction: column; flex-wrap: nowrap; gap: 0; }
+  .js .main-nav .nav-links li:first-child { display: none; }
+  .js .main-nav .nav-links a { display: block; padding: 12px; border-radius: 10px; font-size: 16px; line-height: 24px; color: var(--text-secondary); text-decoration: none; }
+  .js .main-nav .nav-links a:hover { background: var(--background-card); color: var(--text-primary); }
+  .js .main-nav .nav-links a.is-current { background: var(--background-card); color: var(--text-primary); font-weight: 500; }
+  .js .nav-actions { gap: 4px; margin-left: auto; }
+  .js .lang-switch .lang-opt { padding: 10px 6px; font-size: 15px; }
+  .js .m-grp { display: flex; align-items: center; background: #fff; }
+  .js .m-grp > .m-div { display: block; }
+  .js .m-grp .icon-btn { height: 44px; min-width: 44px; padding: 0 12px; background: none; }
+  .js .m-grp .icon-btn:hover { background: var(--stroke-default); }
+}
+@media (max-width: 374px) {
+  .js .nav-bar { gap: 4px; }
+  .js .m-btn, .js .m-grp .icon-btn { padding: 0 9px; min-width: 40px; }
+  .js .lang-switch .lang-opt { padding: 10px 4px; }
+}

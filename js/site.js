@@ -59,6 +59,38 @@
     spy();
   }
 
+
+  // Phone top bar: Menu button opens the page links as a card
+  var hdr = document.querySelector('.site-header');
+  var menuBtn = document.querySelector('.m-menu');
+  if (hdr && menuBtn) {
+    var navEl = document.getElementById('main-nav');
+    var setOpen = function (open, focusBtn) {
+      hdr.classList.toggle('menu-open', open);
+      menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if (!open && focusBtn) menuBtn.focus();
+    };
+    menuBtn.addEventListener('click', function (e) {
+      var open = !hdr.classList.contains('menu-open');
+      setOpen(open);
+      // keyboard users (Enter/Space: detail 0) go straight to the first link; taps leave focus alone
+      if (open && e.detail === 0) { var first = navEl.querySelector('li:not(:first-child) a'); if (first) first.focus(); }
+    });
+    navEl.addEventListener('click', function (e) { if (e.target.closest('a')) setOpen(false); });
+    document.addEventListener('click', function (e) { if (hdr.classList.contains('menu-open') && !hdr.contains(e.target)) setOpen(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && hdr.classList.contains('menu-open')) setOpen(false, true); });
+    hdr.addEventListener('focusout', function (e) { if (hdr.classList.contains('menu-open') && e.relatedTarget && !hdr.contains(e.relatedTarget)) setOpen(false); });
+    window.addEventListener('resize', function () { if (window.innerWidth >= 600) setOpen(false); });
+    // mark the section you're in (homepage) inside the menu
+    var navLinks = Array.prototype.slice.call(navEl.querySelectorAll('a[href*="#"]'));
+    var markNav = function () {
+      var y = (hdr.offsetHeight || 0) + window.innerHeight * 0.3, cur = null;
+      navLinks.forEach(function (a) { var id = a.getAttribute('href').split('#')[1]; var t = document.getElementById(id); if (t && t.getBoundingClientRect().top <= y) cur = a; });
+      navLinks.forEach(function (a) { a.classList.toggle('is-current', a === cur); });
+    };
+    menuBtn.addEventListener('click', markNav);
+  }
+
   var toc = document.querySelector('.toc');
   if (toc && window.matchMedia('(max-width: 1100px)').matches) {
     toc.removeAttribute('open');
