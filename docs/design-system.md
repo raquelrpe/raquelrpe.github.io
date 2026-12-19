@@ -144,3 +144,8 @@ Local component used on EN and ES Deposit only. Caption widths are set in the co
 
 ### Availability line (homepage, 13 Dec 2026)
 Under the intro: an 8px dot in `--status-available` (#1f8a4c, the only green in the system) followed by a short line in Text/Secondary, 16/24. EN "Open to roles in Alicante or fully remote", ES "Disponible para puestos en Alicante o 100% en remoto". The dot is decorative (hidden from screen readers); the words carry the meaning.
+
+### Top bar (19 Dec 2026)
+- Desktop (≥1100px): name "Raquel Riquelme Pérez" on the left as the home link (18/24 semibold); on the right Projects, About me, Contact, then EN | ES, LinkedIn as a plain 20px icon (44px target, hover tooltip), and CV as the primary dark button (radius 12) with "PDF, size" in 13px at 72% opacity.
+- Phones and tablets (<1100px, with JavaScript): one 68px row. Home icon and Menu (dropdown card, radius 16) on the left; EN | ES, LinkedIn icon and the CV button ("CV PDF"; just "CV" below 375px) on the right. Without JavaScript the full bar wraps instead.
+- The CV opens in a new tab (no forced download). Keep the PDFs small: rounded path coordinates and recompressed (EN 572 KB, ES 643 KB). Update the size labels in `compile.py` (`cv_size`) if the files change.

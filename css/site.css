@@ -363,9 +363,41 @@ figcaption { margin: 0; }
 .brand { flex: none; font-size: 18px; line-height: 24px; font-weight: 600; color: var(--text-primary); text-decoration: none; padding: 12px 0; }
 .brand:hover { text-decoration: underline; text-underline-offset: 4px; }
 .nav-bar { justify-content: flex-start; }
-.main-nav { margin-right: auto; margin-left: 16px; }
+.main-nav { margin-left: auto; margin-right: 8px; }
 .main-nav .nav-links li:first-child { display: none; }
 @media (max-width: 1099px) {
   .js .brand { display: none; }
   .js .main-nav { margin: 0; }
+}
+
+/* LinkedIn and CV (option C, 19 Dec 2026): LinkedIn as a plain icon, CV as the dark button with the file type and size */
+.li-btn { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; color: var(--text-primary); border-radius: var(--radius-button); }
+.li-btn svg { width: 20px; height: 20px; }
+.li-btn:hover { background: var(--stroke-default); }
+.cv-btn { display: inline-flex; align-items: baseline; gap: 8px; height: 44px; padding: 10px 16px; box-sizing: border-box; border-radius: var(--radius-button); background: var(--button-primary-default); color: var(--text-inverse); font-size: 16px; line-height: 24px; font-weight: 500; text-decoration: none; white-space: nowrap; transition: background-color 150ms ease-out; }
+.cv-btn:hover { background: var(--button-primary-hover); }
+.cv-btn:active { background: var(--button-primary-pressed); }
+.cv-meta { font-size: 13px; line-height: 16px; font-weight: 400; opacity: .72; }
+.cv-meta-short { display: none; }
+.m-grp { display: flex; align-items: center; gap: 4px; }
+.m-grp > .m-div { display: none !important; }
+@media (max-width: 1099px) {
+  .js .m-grp { background: none; gap: 2px; }
+  .cv-meta-long { display: none; }
+  .cv-meta-short { display: inline; }
+  .js .cv-btn { padding: 10px 12px; gap: 6px; }
+}
+@media (max-width: 374px) {
+  .js .cv-btn { padding: 10px 9px; gap: 4px; }
+  .js .li-btn { width: 40px; }
+}
+/* Left side matches the right: no white block, rounded hover like the LinkedIn icon */
+@media (max-width: 1099px) {
+  .js .m-left { background: none; gap: 2px; }
+  .js .m-left > .m-div { display: none; }
+  .js .m-btn { border-radius: var(--radius-button); }
+  .js .site-header.menu-open .m-menu { background: var(--stroke-default); }
+}
+@media (max-width: 374px) {
+  .cv-meta-short { display: none; }
 }
