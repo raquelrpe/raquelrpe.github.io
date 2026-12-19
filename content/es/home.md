@@ -104,22 +104,22 @@ _01_
 
 #### Entender
 
-Empiezo con datos, no con suposiciones: analítica, datos de clientes, grabaciones de sesión y conversaciones con usuarios, para que el equipo esté de acuerdo en qué falla de verdad.
+Empiezo con datos, no con suposiciones. En Deposit on Games, los datos mostraron que solo el 41% de los jugadores volvía al juego tras depositar, y esa cifra marcó todo el proyecto.
 
 _02_
 
 #### Explorar
 
-Miro cómo lo resuelven otros y, después, hago bocetos y wireframes de varias direcciones, comprobando con desarrollo qué es viable antes de pasar a alta fidelidad.
+Miro cómo lo resuelven otros y después exploro varias direcciones. Para el registro de Tote, probé seis formas de mostrar el progreso antes de decidir qué testear.
 
 _03_
 
 #### Testear
 
-Pruebo prototipos con usuarios reales desde el principio y cambio el diseño según lo que hacen, no según lo que esperamos que hagan.
+Pruebo los diseños con usuarios reales antes de desarrollarlos. Al testear Stayers Club con siete clientes, vi que interpretaban mal los chevrons del anillo de progreso, así que convertí el número de la recompensa en el elemento principal.
 
 _04_
 
 #### Lanzar y aprender
 
-Acompaño a desarrollo durante la entrega, mido qué cambió tras el lanzamiento y lo llevo a la siguiente iteración.
+Trabajo de cerca con desarrollo y mido qué cambia. Tras lanzar el nuevo registro, Mixpanel mostró que quien ya tenía cuenta lo descubría en 3 segundos en lugar de 40.

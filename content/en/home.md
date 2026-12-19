@@ -104,22 +104,22 @@ _01_
 
 #### Understand
 
-I start with evidence, not assumptions: analytics, customer data, session replays and talking to users, so the team agrees on what’s actually wrong.
+I start with evidence, not assumptions. On Deposit on Games, the data showed only 41% of players got back to their game after depositing, and that number shaped the whole project.
 
 _02_
 
 #### Explore
 
-I look at how others solve it, then sketch and wireframe a few directions, checking with developers what’s feasible before anything goes high fidelity.
+I look at how others solve it, then sketch several directions. For Tote’s sign-up form, I explored six ways to show progress before choosing what to test.
 
 _03_
 
 #### Test
 
-I put prototypes in front of real users early and change the design based on what they do, not what we expect them to do.
+I put designs in front of real users before development. Testing Stayers Club with seven customers showed they misread the chevrons on the progress ring, so I made the reward number the main element.
 
 _04_
 
 #### Ship and learn
 
-I stay close to developers through handover, then measure what changed after launch and feed it into the next round.
+I stay close to developers and measure what changes. After the new sign-up form launched, Mixpanel showed returning customers found their account in 3 seconds instead of 40.
