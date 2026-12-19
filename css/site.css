@@ -203,7 +203,7 @@ figcaption { margin: 0; }
 .contact-list { list-style: none; padding: 80px 0; margin: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; border-top: 1px solid rgba(255, 255, 255, 0.2); }
 .contact-list li { display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; }
 .contact-list .footer-icon { width: 88px; height: 88px; margin-bottom: 4px; }
-.contact-list a { text-decoration: none; overflow-wrap: anywhere; }
+.contact-list a { text-decoration: none; overflow-wrap: normal; }
 .contact-list a:hover { text-decoration: underline; }
 .footer-bar { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 48px 0; box-shadow: inset 0 1px 0 #2b384c; }
 .footer-logo { display: flex; flex-direction: column; gap: 4px; }
@@ -321,8 +321,8 @@ figcaption { margin: 0; }
 .lead.center, .stat-label.center { text-wrap: balance; }
 
 /* Homepage availability: green dot + short line */
-.availability { display: inline-flex; align-items: baseline; gap: 8px; font-size: 16px; line-height: 24px; color: var(--text-secondary); text-align: center; text-wrap: balance; }
-.availability-dot { flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--status-available); transform: translateY(-1px); }
+.availability { display: block; font-size: 16px; line-height: 24px; color: var(--text-secondary); text-align: center; text-wrap: balance; }
+.availability-dot { display: inline-block; width: 8px; height: 8px; margin-right: 8px; border-radius: 50%; background: var(--status-available); vertical-align: middle; transform: translateY(-1px); }
 
 /* ---------- Phone and tablet top bar (19 Dec 2026) ----------
    Desktop: unchanged. Phones and tablets (below 1100px) with JavaScript: one 68px row.
@@ -430,4 +430,18 @@ figcaption { margin: 0; }
 .card-media-link:hover img { opacity: .92; }
 @media (max-width: 599px) {
   .case-card > .media { order: -1; }
+}
+
+/* Phones: tables with three or more columns scroll sideways instead of squashing (19 Dec 2026) */
+@media (max-width: 599px) {
+  .tbl th, .tbl td { padding-right: 16px !important; }
+  .tbl th:last-child, .tbl td:last-child { padding-right: 0 !important; }
+  .table-wrap:has(th:nth-child(3)) .tbl { min-width: 560px; table-layout: auto; }
+  .table-wrap:has(th:nth-child(5)) .tbl { min-width: 760px; }
+  .table-wrap:has(th:nth-child(3)) { margin-right: calc(-1 * var(--page-margin)); width: calc(100% + var(--page-margin)); padding-bottom: 8px; }
+}
+/* Phones: hero phone mockups zoomed in (the empty sides are cropped) so the screen is big enough to see (19 Dec 2026) */
+@media (max-width: 599px) {
+  .cs-hero .mockup { overflow: hidden; }
+  .cs-hero .mockup > img, .cs-hero .mockup > .screen-wrap { width: 190% !important; max-width: none !important; margin-left: -45%; }
 }
