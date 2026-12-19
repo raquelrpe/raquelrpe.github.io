@@ -91,6 +91,20 @@
     menuBtn.addEventListener('click', markNav);
   }
 
+
+  // Footer: copy the email address
+  document.querySelectorAll('.copy-btn').forEach(function (btn) {
+    var label = btn.textContent, status = btn.parentNode.querySelector('[data-copy-status]'), t;
+    btn.addEventListener('click', function () {
+      var done = function () {
+        btn.textContent = btn.getAttribute('data-done') + ' ✓';
+        if (status) status.textContent = btn.getAttribute('data-done');
+        clearTimeout(t); t = setTimeout(function () { btn.textContent = label; if (status) status.textContent = ''; }, 2000);
+      };
+      if (navigator.clipboard) { navigator.clipboard.writeText(btn.getAttribute('data-copy')).then(done); }
+    });
+  });
+
   var toc = document.querySelector('.toc');
   if (toc && window.matchMedia('(max-width: 1100px)').matches) {
     toc.removeAttribute('open');

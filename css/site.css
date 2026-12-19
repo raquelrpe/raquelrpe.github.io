@@ -488,3 +488,25 @@ figcaption { margin: 0; }
 .step .eyebrow.right { margin-bottom: 8px; }
 /* Paler step numbers (Raquel, 19 Dec 2026). Decorative, hidden from screen readers; below AA contrast by choice. */
 .step .eyebrow.right.step-num { color: #b8b8b8; }
+
+/* ---------- Footer contact (19 Dec 2026): "Let's talk", email with Copy, then phone, LinkedIn, CV, location ---------- */
+.contact-cta { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 32px 64px; padding: 96px 0 80px; border-top: 1px solid rgba(255, 255, 255, 0.2); }
+.contact-sub { margin: 16px 0 0; font-size: 18px; line-height: 28px; color: #b3b3b3; max-width: 420px; }
+.contact-email { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; padding-bottom: 32px; border-bottom: 1px solid rgba(255, 255, 255, 0.15); }
+.contact-mail { font-size: 32px; line-height: 40px; font-weight: 500; color: var(--text-inverse); text-decoration: none; overflow-wrap: normal; }
+.contact-mail:hover { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
+.copy-btn { height: 40px; padding: 0 16px; border-radius: var(--radius-button); border: 0; background: rgba(255, 255, 255, 0.12); color: var(--text-inverse); font: 500 15px/24px var(--font); cursor: pointer; transition: background-color 150ms ease-out; }
+.copy-btn:hover { background: rgba(255, 255, 255, 0.2); }
+.contact-links { list-style: none; margin: 0; padding: 24px 0 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 32px; }
+.contact-links li { display: flex; flex-direction: column; gap: 4px; }
+.contact-links span:first-child { font-size: 14px; line-height: 20px; color: #a3a3a3; }
+.contact-links a, .contact-links p { margin: 0; font-size: 18px; line-height: 28px; color: var(--text-inverse); text-decoration: none; display: inline-flex; align-items: center; gap: 8px; align-self: flex-start; }
+.contact-links a:hover { text-decoration: underline; text-underline-offset: 4px; }
+@media (max-width: 899px) {
+  .contact-cta { grid-template-columns: 1fr; padding: 64px 0 48px; }
+  .contact-mail { font-size: 24px; line-height: 32px; }
+}
+@media (max-width: 599px) {
+  .contact-mail { font-size: 20px; line-height: 28px; }
+  .contact-links { grid-template-columns: 1fr; }
+}
