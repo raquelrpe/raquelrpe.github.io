@@ -481,3 +481,8 @@ figcaption { margin: 0; }
   .stat-cards { flex-direction: column !important; }
   .stat-cards > * { flex: 0 0 auto !important; width: 100% !important; }
 }
+
+/* How I work: bigger, lighter step numbers (19 Dec 2026). #8c8c8c is the lightest grey that still passes WCAG AA for large text on the card (3.2:1). */
+.step .eyebrow.right { font-size: 40px; line-height: 48px; font-weight: 500; color: #8c8c8c; letter-spacing: -0.01em; }
+@media (max-width: 599px) { .step .eyebrow.right { font-size: 32px; line-height: 40px; } }
+.step .eyebrow.right { margin-bottom: 8px; }
