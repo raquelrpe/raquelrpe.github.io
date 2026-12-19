@@ -276,7 +276,7 @@ figcaption { margin: 0; }
 }
 .row > .proj-link { flex: 1 1 0; }
 @media (max-width: 599px) {
-  #case-studies .row > .media:first-child { order: 2; }
+  #case-studies .row > .media { order: -1; } /* picture first on every stacked card */
 }
 .ghost-sep { margin: 0 12px; color: var(--text-tertiary); }
 /* journey map keeps its matrix and scrolls sideways below 1100px */
@@ -424,3 +424,10 @@ figcaption { margin: 0; }
 /* LinkedIn and CV as a matching pair (Raquel chose option 1, 19 Dec 2026): both white with a light border */
 .cv-btn { background: #fff; color: var(--text-primary); box-shadow: inset 0 0 0 1px var(--stroke-default); }
 .cv-btn:hover, .cv-btn:active { background: #fff; box-shadow: inset 0 0 0 1px var(--text-tertiary); }
+
+/* Homepage case study cards (19 Dec 2026): picture first whenever the card stacks; the picture is also a link */
+.card-media-link { display: block; border-radius: inherit; }
+.card-media-link:hover img { opacity: .92; }
+@media (max-width: 599px) {
+  .case-card > .media { order: -1; }
+}
