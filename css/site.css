@@ -421,3 +421,6 @@ figcaption { margin: 0; }
   .js .cv-btn { padding: 10px 10px; }
 }
 @media (max-width: 369px) { .cv-type { display: none; } }
+/* LinkedIn and CV as a matching pair (Raquel chose option 1, 19 Dec 2026): both white with a light border */
+.cv-btn { background: #fff; color: var(--text-primary); box-shadow: inset 0 0 0 1px var(--stroke-default); }
+.cv-btn:hover, .cv-btn:active { background: #fff; box-shadow: inset 0 0 0 1px var(--text-tertiary); }
