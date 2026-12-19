@@ -358,3 +358,14 @@ figcaption { margin: 0; }
   .js .m-btn, .js .m-grp .icon-btn { padding: 0 9px; min-width: 40px; }
   .js .lang-switch .lang-opt { padding: 10px 4px; }
 }
+
+/* Name as the home link (19 Dec 2026): replaces "Home" in the bar on desktop and tablet; phones keep the home icon */
+.brand { flex: none; font-size: 18px; line-height: 24px; font-weight: 600; color: var(--text-primary); text-decoration: none; padding: 12px 0; }
+.brand:hover { text-decoration: underline; text-underline-offset: 4px; }
+.nav-bar { justify-content: flex-start; }
+.main-nav { margin-right: auto; margin-left: 16px; }
+.main-nav .nav-links li:first-child { display: none; }
+@media (max-width: 599px) {
+  .js .brand { display: none; }
+  .js .main-nav { margin: 0; }
+}
