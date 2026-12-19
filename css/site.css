@@ -324,8 +324,8 @@ figcaption { margin: 0; }
 .availability { display: inline-flex; align-items: baseline; gap: 8px; font-size: 16px; line-height: 24px; color: var(--text-secondary); text-align: center; text-wrap: balance; }
 .availability-dot { flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--status-available); transform: translateY(-1px); }
 
-/* ---------- Phone top bar (19 Dec 2026) ----------
-   Desktop and tablet: unchanged. Phones with JavaScript: one 64px row.
+/* ---------- Phone and tablet top bar (19 Dec 2026) ----------
+   Desktop: unchanged. Phones and tablets (below 1100px) with JavaScript: one 68px row.
    Left: home icon + Menu (opens the page links as a card). Right: EN | ES, then LinkedIn and CV in one white block.
    Grey bar and square white blocks, as on desktop. Without JavaScript phones keep the full bar. */
 .m-left { display: none; }
@@ -335,7 +335,7 @@ figcaption { margin: 0; }
 .m-btn:hover { background: var(--stroke-default); }
 .m-chev { transition: transform 150ms ease-out; }
 .m-div { flex: none; width: 1px; height: 20px; background: var(--stroke-default); }
-@media (max-width: 599px) {
+@media (max-width: 1099px) {
   .js .nav-bar { position: relative; flex-wrap: nowrap; gap: 8px; padding-top: 10px; padding-bottom: 10px; }
   .js .m-left { display: flex; align-items: center; background: #fff; }
   .js .main-nav { display: none; position: absolute; z-index: 70; left: var(--page-margin); top: calc(100% - 4px); width: min(260px, calc(100% - 2 * var(--page-margin))); background: #fff; border-radius: var(--radius-card); box-shadow: 0 0 0 1px var(--stroke-default), 0 12px 32px rgba(0, 0, 0, .10); padding: 8px; }
@@ -365,7 +365,7 @@ figcaption { margin: 0; }
 .nav-bar { justify-content: flex-start; }
 .main-nav { margin-right: auto; margin-left: 16px; }
 .main-nav .nav-links li:first-child { display: none; }
-@media (max-width: 599px) {
+@media (max-width: 1099px) {
   .js .brand { display: none; }
   .js .main-nav { margin: 0; }
 }

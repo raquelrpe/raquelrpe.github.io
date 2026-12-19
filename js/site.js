@@ -80,7 +80,7 @@
     document.addEventListener('click', function (e) { if (hdr.classList.contains('menu-open') && !hdr.contains(e.target)) setOpen(false); });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && hdr.classList.contains('menu-open')) setOpen(false, true); });
     hdr.addEventListener('focusout', function (e) { if (hdr.classList.contains('menu-open') && e.relatedTarget && !hdr.contains(e.relatedTarget)) setOpen(false); });
-    window.addEventListener('resize', function () { if (window.innerWidth >= 600) setOpen(false); });
+    window.addEventListener('resize', function () { if (window.innerWidth >= 1100) setOpen(false); });
     // mark the section you're in (homepage) inside the menu
     var navLinks = Array.prototype.slice.call(navEl.querySelectorAll('a[href*="#"]'));
     var markNav = function () {
