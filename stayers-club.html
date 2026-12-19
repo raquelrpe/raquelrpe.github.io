@@ -55,17 +55,17 @@
 </div></header>
 <section id="overview" class="stack a-start" style="--gap:var(--space-64)">
 <div class="row a-start fill cols-split" style="--gap:var(--grid-gutter)">
-<h2 class="h2 fixed" style="--w:344px">Challenge</h2>
+<h2 class="h2 fixed" style="--w:344px;--span:4">Challenge</h2>
 <p class="body fill">Stayers Club was Tote’s weekly loyalty scheme for horse racing: customers opted in, placed six qualifying bets in a week and earned free bet credit the following week. But once they’d opted in, nothing in the journey showed their progress. They couldn’t tell if their bets were counting, so some bet extra or contacted Customer Care to check.</p>
 </div>
 <hr>
 <div class="row a-start fill cols-split" style="--gap:var(--grid-gutter)">
-<h2 class="h2 fixed" style="--w:344px">Solution</h2>
+<h2 class="h2 fixed" style="--w:344px;--span:4">Solution</h2>
 <p class="body fill">I put progress where customers bet. A tracker at the top of the betslip shows how many qualifying bets they’ve placed and how many days they have left that week, and a Stayers Club tick next to Place Bet shows whether the bet will count. The bet receipt tells them the moment they qualify. I also cut the promotion page to about a third of its length on mobile web.</p>
 </div>
 <hr>
 <div id="impact" class="row a-start fill cols-split" style="--gap:var(--grid-gutter)">
-<h2 class="h2 fixed" style="--w:344px">Impact</h2>
+<h2 class="h2 fixed" style="--w:344px;--span:4">Impact</h2>
 <div class="grid a-start bg-page fill" style="border-radius:var(--radius-container);--cols:2;--row-gap:48px">
 <div class="stack a-start fill" style="--gap:var(--space-8)">
 <p class="big-stat">83%</p>
@@ -84,8 +84,8 @@
 <h2 class="h2 fill">Starting point</h2>
 <div class="stack a-start fill" style="--gap:var(--space-48)">
 <div class="row j-between a-start fill cols-split">
-<p class="lead fixed" style="--w:626px">For the business, Stayers Club worked: Tote’s internal data showed that customers who joined and qualified brought in the most revenue per active customer. But once they’d joined, customers couldn’t easily tell where they stood.</p>
-<div class="row a-start fixed keep" style="--gap:var(--grid-gutter);--w:344px">
+<p class="lead fixed" style="--w:626px;--span:7">For the business, Stayers Club worked: Tote’s internal data showed that customers who joined and qualified brought in the most revenue per active customer. But once they’d joined, customers couldn’t easily tell where they stood.</p>
+<div class="row a-start fixed keep" style="--gap:var(--grid-gutter);--w:344px;--span:4">
 <div class="stack a-start fixed" style="--gap:var(--space-8);--w:344px">
 <p class="big-stat c-tertiary">8%</p>
 <p class="stat-label" style="width:344px;max-width:100%">Of opted-in customers contacted Customer Care to check their bets</p>
@@ -195,7 +195,7 @@
 <h2 class="h2">Testing with customers</h2>
 <p class="lead" style="width:532px;max-width:100%">Before development, I ran an unmoderated usability test with seven customers who already used other loyalty schemes. Across four think-aloud tasks, they opted in, placed qualifying bets and explained what they expected to earn.</p>
 </div>
-<figure class="stack a-start fixed" style="--gap:var(--space-12);--w:532px"><div class="media fill"><img src="assets/img/stayers/image-betslip-tracker-as-tested-three-states-wit.webp" width="532" height="391" alt="Betslip tracker as tested: three states with chevrons on the rings" loading="lazy" decoding="async"></div>
+<figure class="stack a-start fixed" style="--gap:var(--space-12);--w:532px;--span:6"><div class="media fill"><img src="assets/img/stayers/image-betslip-tracker-as-tested-three-states-wit.webp" width="532" height="391" alt="Betslip tracker as tested: three states with chevrons on the rings" loading="lazy" decoding="async"></div>
 <figcaption class="caption fill">The tracker as tested, with chevrons on the ring. Testers misread them, so the reward number became the main element.</figcaption></figure>
 </div>
 <div class="table-wrap" tabindex="0"><table class="tbl"><colgroup><col style="width:51.46%"><col style="width:48.54%"></colgroup><thead><tr><th scope="col" style="padding:0px 32px 12px 0">Where they got stuck</th><th scope="col" style="padding:0px 0px 12px 0">What I changed</th></tr></thead><tbody><tr><td style="padding:16px 32px 16px 0">The receipt banner was noticed late</td><td style="padding:16px 0px 16px 0">Added a clear message when a customer qualifies: “🎉 You have qualified to receive £x Stayers Credit!”</td></tr><tr><td style="padding:16px 32px 16px 0">The chevrons on the ring were misread</td><td style="padding:16px 0px 16px 0">Made the reward number the main element and shrank the chevrons</td></tr><tr><td style="padding:16px 32px 16px 0">Several expected £2 and £5 credit, not just the highest reward</td><td style="padding:16px 0px 16px 0">The same message names the exact amount, so it should be clear which reward they’ll get</td></tr><tr><td style="padding:16px 32px 16px 0">What Stayers Credit is, and where to use it, wasn’t clear</td><td style="padding:16px 0px 16px 0">Not changed. It was deprioritised, and FullStory later showed the same confusion</td></tr></tbody></table></div>
@@ -210,7 +210,7 @@
 <p class="body fill" style="max-width:648px">Progress now sits where customers place their bets. A tracker at the top of the betslip shows how many qualifying bets they’ve placed and how many days are left, and a Stayers Club tick next to Place Bet shows whether the bet will count. The same tick appears on the bet receipt and in Open bets.</p>
 <p class="body fill" style="max-width:648px">I wanted customers to feel confident about their bets, not pressured into placing extra ones.</p>
 </div>
-<div class="stack a-center bg-card fixed" style="--gap:18px;padding:var(--space-24);border-radius:18px;--w:532px">
+<div class="stack a-center bg-card fixed" style="--gap:18px;padding:var(--space-24);border-radius:18px;--w:532px;--span:6">
 <div class="media fill mockup"><img src="assets/img/stayers/what-shipped-sc-iphone-14.webp" width="532" height="557" alt="The shipped betslip with the tracker always visible" loading="lazy" decoding="async"></div>
 <p class="ghost-wrap"><a href="https://www.figma.com/proto/K3YTXpetnrMORddYgkMBvy/Porftolio?node-id=852-186331&amp;t=giuGZwa7n6XlfiRn-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=469%3A183&amp;starting-point-node-id=852%3A186331&amp;show-proto-sidebar=1" target="_blank" rel="noopener" class="ghost"><span class="ghost-label">View Prototype</span><span class="sr-only"> (opens in a new tab)</span><svg class="ghost-arrow" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M1.33 8c0-.3.23-.55.52-.59l.08-.01h12.13c.33 0 .6.27.6.6 0 .3-.22.55-.52.59l-.08.01H1.94a.6.6 0 0 1-.6-.6Z"/><path fill="currentColor" d="M8.74 3.68a.58.58 0 0 1 0-.84.62.62 0 0 1 .79-.06l.07.06 4.89 4.74c.22.21.24.54.06.77l-.06.07-4.89 4.74a.62.62 0 0 1-.86 0 .58.58 0 0 1-.06-.77l.06-.07L13.2 8 8.74 3.68Z"/></svg></a></p>
 </div>
@@ -220,7 +220,7 @@
 <p class="card-title fill">One place for the detail</p>
 <p class="body fill" style="max-width:648px">The promotion page now opens with the three rewards and the steps to earn them, with the terms folded into accordions at the bottom. On mobile web it’s about a third of its original length, so customers get the essentials without scrolling through legal text.</p>
 </div>
-<div class="stack a-center bg-card fixed" style="--gap:18px;padding:var(--space-24);border-radius:18px;--w:532px">
+<div class="stack a-center bg-card fixed" style="--gap:18px;padding:var(--space-24);border-radius:18px;--w:532px;--span:6">
 <div class="media fill mockup"><img src="assets/img/stayers/what-shipped-sc-iphone-14-2.webp" width="532" height="557" alt="The shipped betslip with the tracker always visible" loading="lazy" decoding="async"></div>
 <p class="ghost-wrap"><a href="https://www.figma.com/proto/K3YTXpetnrMORddYgkMBvy/Porftolio?node-id=852-185081&amp;t=GOlcrIGgLxxL8kkM-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=469%3A183&amp;starting-point-node-id=852%3A185081&amp;show-proto-sidebar=1" target="_blank" rel="noopener" class="ghost"><span class="ghost-label">View Prototype</span><span class="sr-only"> (opens in a new tab)</span><svg class="ghost-arrow" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M1.33 8c0-.3.23-.55.52-.59l.08-.01h12.13c.33 0 .6.27.6.6 0 .3-.22.55-.52.59l-.08.01H1.94a.6.6 0 0 1-.6-.6Z"/><path fill="currentColor" d="M8.74 3.68a.58.58 0 0 1 0-.84.62.62 0 0 1 .79-.06l.07.06 4.89 4.74c.22.21.24.54.06.77l-.06.07-4.89 4.74a.62.62 0 0 1-.86 0 .58.58 0 0 1-.06-.77l.06-.07L13.2 8 8.74 3.68Z"/></svg></a></p>
 </div>
@@ -230,7 +230,7 @@
 <p class="card-title fill">Always the right reward</p>
 <p class="body fill" style="max-width:648px">Each reward has its own ring that fills with every qualifying bet. When a customer reaches a higher reward, it replaces the lower one, so the tracker always shows what they’ll actually get. After testing, I added a message on the bet receipt that confirms it straight away.</p>
 </div>
-<div class="stack a-center bg-card fixed" style="--gap:18px;padding:var(--space-24);border-radius:18px;--w:532px">
+<div class="stack a-center bg-card fixed" style="--gap:18px;padding:var(--space-24);border-radius:18px;--w:532px;--span:6">
 <div class="media fill mockup"><img src="assets/img/stayers/what-shipped-sc-iphone-14-3.webp" width="532" height="557" alt="The shipped betslip with the tracker always visible" loading="lazy" decoding="async"></div>
 <p class="ghost-wrap"><a href="https://www.figma.com/proto/K3YTXpetnrMORddYgkMBvy/Porftolio?node-id=852-186394&amp;t=9UX2q3qzhP5Z62yU-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=469%3A183&amp;starting-point-node-id=852%3A186394&amp;show-proto-sidebar=1" target="_blank" rel="noopener" class="ghost"><span class="ghost-label">View Prototype</span><span class="sr-only"> (opens in a new tab)</span><svg class="ghost-arrow" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M1.33 8c0-.3.23-.55.52-.59l.08-.01h12.13c.33 0 .6.27.6.6 0 .3-.22.55-.52.59l-.08.01H1.94a.6.6 0 0 1-.6-.6Z"/><path fill="currentColor" d="M8.74 3.68a.58.58 0 0 1 0-.84.62.62 0 0 1 .79-.06l.07.06 4.89 4.74c.22.21.24.54.06.77l-.06.07-4.89 4.74a.62.62 0 0 1-.86 0 .58.58 0 0 1-.06-.77l.06-.07L13.2 8 8.74 3.68Z"/></svg></a></p>
 </div>
@@ -240,10 +240,10 @@
 <section id="results" class="stack a-start" style="--gap:var(--space-24)">
 <h2 class="h2 fill">Results</h2>
 <div class="row j-between a-start fill cols-split">
-<div class="stack a-start fixed" style="--gap:var(--space-16);--w:626px">
+<div class="stack a-start fixed" style="--gap:var(--space-16);--w:626px;--span:7">
 <p class="lead fill">The redesign went live on desktop and mobile web in July 2024. Customers could now see for themselves whether their bets counted, and far fewer needed to contact Customer Care. That’s how I measured success, as the opt-in goal belonged to the part that didn’t ship.</p>
 </div>
-<div class="stack a-start fixed" style="--gap:var(--space-8);--w:344px">
+<div class="stack a-start fixed" style="--gap:var(--space-8);--w:344px;--span:4">
 <p class="big-stat">83%</p>
 <p class="stat-label" style="width:344px;max-width:100%">Fewer “did my bet count?” contacts, per opted-in customer</p>
 <p class="caption" style="width:344px;max-width:100%">Aug–Oct 2024 vs Jan–Mar 2024</p>
@@ -263,12 +263,12 @@
 <section class="stack a-start" style="--gap:var(--space-64)">
 <hr>
 <div id="what-i-learned" class="row a-start fill cols-split" style="--gap:var(--grid-gutter)">
-<h2 class="h2 fixed" style="--w:344px">What I learned</h2>
+<h2 class="h2 fixed" style="--w:344px;--span:4">What I learned</h2>
 <div class="prose" style="gap:28px"><p class="body fill">Evidence settles debates that opinions can’t. Tote’s data, testing and session replays turned what the team “just knew” into proof, and made the case for progress that’s always visible.</p><p class="body fill">It also showed me that business goals and customer needs don’t have to compete: what was clearer for customers was better for the business too.</p></div>
 </div>
 <hr>
 <div class="row a-start fill cols-split" style="--gap:var(--grid-gutter)">
-<h2 class="h2 fixed" style="--w:344px">What I’d do differently</h2>
+<h2 class="h2 fixed" style="--w:344px;--span:4">What I’d do differently</h2>
 <p class="body fill">I spent too long designing from internal assumptions before looking at the evidence, and some early concepts, like listing every qualifying bet or nudging customers on low stakes, needed back-end work that wasn’t feasible for an MVP. Next time I’d validate the problem with real customer evidence first, check feasibility with engineers before high-fidelity design, and push for issues found in testing, like the confusion about Stayers Credit, to be fixed before launch.</p>
 </div>
 <hr>

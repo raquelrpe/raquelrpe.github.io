@@ -159,3 +159,13 @@ All motion respects `prefers-reduced-motion` (off or reduced to an instant chang
 
 ### "On this page" on phones and tablets (19 Dec 2026)
 Below 1100px (with JavaScript) the case study section list becomes a slim sticky bar under the top bar: "On this page · <current section>" with a chevron (48px tall, white, bottom border). Tapping it opens the list as a card (radius 16, max 60vh, current section highlighted); it closes on outside tap, Escape or picking a section. Anchors land below both bars. Without JavaScript the original collapsible list shows instead. Desktop keeps the side menu.
+
+## Grid alignment (19 Dec 2026)
+
+Every layout block starts and ends on a column line, at every width.
+
+- **Content area (desktop):** 12 columns in 1096px. Label and text rows are 4 + 8 columns, two-up rows 6 + 6, the player survey 8 + 4. Blocks carry `--span` (how many of the 12 columns they cover), so between 1100 and 1425px, where the case study column narrows, they keep the same columns instead of a fixed pixel width.
+- **Page (desktop):** 15 columns across 1378px, the same grid as the case study layout. Footer: heading in columns 1–6, email and links in columns 8–15.
+- **Tablet (600–1099px):** 8 columns. Side-by-side pairs are 4 + 4 with the 24px gutter; images stacked under text span 4 columns. Footer from 900px: 3 + 5.
+- **Phone (under 600px):** 4 columns. Content images span all 4.
+- Internal spacing inside cards (padding, rows within a card) follows the spacing scale, not the column grid.

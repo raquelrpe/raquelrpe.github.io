@@ -560,3 +560,40 @@ figcaption { margin: 0; }
   html.js { scroll-padding-top: calc(var(--header-h) + 48px + 16px); }
 }
 @media (max-width: 1099px) and (prefers-reduced-motion: reduce) { .sec-list { transition: none !important; transform: none !important; } }
+
+/* ---- Grid alignment (19 Dec 2026) ----
+   Every block starts and ends on a column line: 12 columns in the 1096px content area,
+   15 columns across the 1378px page (case study layout and footer), 8 on tablets, 4 on phones. */
+/* Label + text rows: the text takes the remaining 8 columns, so the 4-column label never shrinks */
+.row > .prose { flex: 1 1 0; min-width: 0; }
+/* Footer: 6 columns for the heading, one empty column, 8 columns for the email and links
+   (same 15-column grid as the case study layout, scaling the same way between 1100 and 1426px) */
+@media (min-width: 1100px) {
+  .contact-cta { grid-template-columns: repeat(15, minmax(0, 1fr)); column-gap: calc(32 / 1378 * 100%); }
+  .contact-cta > .contact-intro { grid-column: 1 / 7; }
+  .contact-cta > .contact-main { grid-column: 8 / 16; }
+}
+/* Tablet: side-by-side pairs are exactly 4 + 4 columns with the grid gutter */
+@media (min-width: 600px) and (max-width: 1099px) {
+  .row.cols-2:not(.keep) { gap: var(--grid-gutter); }
+  .row.cols-2:not(.keep) > .fixed, .row.cols-2:not(.keep) > .fill { flex: 0 0 calc((100% - var(--grid-gutter)) / 2); max-width: none; min-width: 0; }
+}
+/* Phone: images that were 4+ desktop columns wide span all 4 phone columns */
+@media (max-width: 599px) {
+  .row > .media.fixed[style*="--w:344px"], .row > .media.fixed[style*="--w:464px"], .row > .media.fixed[style*="--w:532px"],
+  .row > .media.fixed[style*="--w:912px"], .row > .media.fixed[style*="--w:1096px"] { max-width: none !important; width: 100%; }
+}
+/* Blocks that span N of the 12 content columns keep that span when the case study column is narrower than 1096px */
+@media (min-width: 1100px) {
+  .row > .fixed[style*="--span"] { flex: 0 0 calc(var(--span) * (100% + var(--grid-gutter)) / 12 - var(--grid-gutter)); max-width: none; }
+}
+/* Footer on wider tablets: 3 + 5 of the 8 columns */
+@media (min-width: 900px) and (max-width: 1099px) {
+  .contact-cta { grid-template-columns: repeat(8, minmax(0, 1fr)); column-gap: var(--grid-gutter); }
+  .contact-cta > .contact-intro { grid-column: 1 / 4; }
+  .contact-cta > .contact-main { grid-column: 4 / 9; }
+}
+/* Tablet: an image that sits beside text on desktop, stacked under it here, spans 4 of the 8 columns */
+@media (min-width: 600px) and (max-width: 1099px) {
+  .row.cols-split > .media.fixed[style*="--span:4"] { width: calc((100% - var(--grid-gutter)) / 2); max-width: none; }
+}

@@ -55,17 +55,17 @@
 </div></header>
 <section id="resumen" class="stack a-start" style="--gap:var(--space-64)">
 <div class="row a-start fill cols-split" style="--gap:var(--grid-gutter)">
-<h2 class="h2 fixed" style="--w:344px">El reto</h2>
+<h2 class="h2 fixed" style="--w:344px;--span:4">El reto</h2>
 <p class="body fill">Stayers Club era el programa de fidelización semanal de Tote para las carreras de caballos: los clientes se inscribían, hacían seis apuestas válidas en una semana y recibían crédito en apuestas gratis la semana siguiente. Pero, una vez inscritos, nada en el recorrido mostraba su progreso. No sabían si sus apuestas contaban, así que algunos apostaban de más o contactaban con Atención al Cliente para comprobarlo.</p>
 </div>
 <hr>
 <div class="row a-start fill cols-split" style="--gap:var(--grid-gutter)">
-<h2 class="h2 fixed" style="--w:344px">La solución</h2>
+<h2 class="h2 fixed" style="--w:344px;--span:4">La solución</h2>
 <p class="body fill">Llevé el progreso al lugar donde los clientes apuestan. Un indicador en la parte superior del boleto muestra cuántas apuestas válidas llevan y cuántos días les quedan esa semana, y un check de Stayers Club junto a «Place Bet» indica si la apuesta contará. El recibo de la apuesta les avisa en cuanto cumplen los requisitos. También reduje la página de la promoción a un tercio de su longitud en web móvil.</p>
 </div>
 <hr>
 <div id="impacto" class="row a-start fill cols-split" style="--gap:var(--grid-gutter)">
-<h2 class="h2 fixed" style="--w:344px">Impacto</h2>
+<h2 class="h2 fixed" style="--w:344px;--span:4">Impacto</h2>
 <div class="grid a-start bg-page fill" style="border-radius:var(--radius-container);--cols:2;--row-gap:48px">
 <div class="stack a-start fill" style="--gap:var(--space-8)">
 <p class="big-stat">83%</p>
@@ -84,8 +84,8 @@
 <h2 class="h2 fill">Punto de partida</h2>
 <div class="stack a-start fill" style="--gap:var(--space-48)">
 <div class="row j-between a-start fill cols-split">
-<p class="lead fixed" style="--w:626px">Para el negocio, Stayers Club funcionaba: los datos internos de Tote mostraban que los clientes que se inscribían y cumplían los requisitos eran los que más ingresos generaban por cliente activo. Pero, una vez inscritos, no les resultaba fácil saber cómo iban.</p>
-<div class="row a-start fixed keep" style="--gap:var(--grid-gutter);--w:344px">
+<p class="lead fixed" style="--w:626px;--span:7">Para el negocio, Stayers Club funcionaba: los datos internos de Tote mostraban que los clientes que se inscribían y cumplían los requisitos eran los que más ingresos generaban por cliente activo. Pero, una vez inscritos, no les resultaba fácil saber cómo iban.</p>
+<div class="row a-start fixed keep" style="--gap:var(--grid-gutter);--w:344px;--span:4">
 <div class="stack a-start fixed" style="--gap:var(--space-8);--w:344px">
 <p class="big-stat c-tertiary">8%</p>
 <p class="stat-label" style="width:344px;max-width:100%">De los clientes inscritos contactaron con Atención al Cliente para comprobar sus apuestas</p>
@@ -195,7 +195,7 @@
 <h2 class="h2">Test con clientes</h2>
 <p class="lead" style="width:532px;max-width:100%">Antes del desarrollo, hice un test de usabilidad no moderado con siete clientes que ya usaban otros programas de fidelización. En cuatro tareas con pensamiento en voz alta, se inscribieron, hicieron apuestas válidas y explicaron qué esperaban ganar.</p>
 </div>
-<figure class="stack a-start fixed" style="--gap:var(--space-12);--w:532px"><div class="media fill"><img src="../assets/img/stayers/image-betslip-tracker-as-tested-three-states-wit.webp" width="532" height="391" alt="El indicador del boleto tal como se testeó: tres estados con chevrons en los anillos" loading="lazy" decoding="async"></div>
+<figure class="stack a-start fixed" style="--gap:var(--space-12);--w:532px;--span:6"><div class="media fill"><img src="../assets/img/stayers/image-betslip-tracker-as-tested-three-states-wit.webp" width="532" height="391" alt="El indicador del boleto tal como se testeó: tres estados con chevrons en los anillos" loading="lazy" decoding="async"></div>
 <figcaption class="caption fill">El indicador tal y como se testeó, con chevrons en el anillo. Los participantes los malinterpretaron, así que el importe de la recompensa pasó a ser el elemento principal.</figcaption></figure>
 </div>
 <div class="table-wrap" tabindex="0"><table class="tbl"><colgroup><col style="width:51.46%"><col style="width:48.54%"></colgroup><thead><tr><th scope="col" style="padding:0px 32px 12px 0">Dónde se atascaron</th><th scope="col" style="padding:0px 0px 12px 0">Qué cambié</th></tr></thead><tbody><tr><td style="padding:16px 32px 16px 0">El banner del recibo se veía tarde</td><td style="padding:16px 0px 16px 0">Añadí un mensaje claro cuando el cliente cumple los requisitos: «🎉 You have qualified to receive £x Stayers Credit!»</td></tr><tr><td style="padding:16px 32px 16px 0">Los chevrons del anillo se malinterpretaban</td><td style="padding:16px 0px 16px 0">Hice del importe de la recompensa el elemento principal y reduje los chevrons</td></tr><tr><td style="padding:16px 32px 16px 0">Varios esperaban el crédito de 2 £ y el de 5 £, no solo la recompensa más alta</td><td style="padding:16px 0px 16px 0">El mismo mensaje indica el importe exacto, así que debería quedar claro qué recompensa recibirán</td></tr><tr><td style="padding:16px 32px 16px 0">No quedaba claro qué es Stayers Credit ni dónde usarlo</td><td style="padding:16px 0px 16px 0">No se cambió. Se dejó en segundo plano, y FullStory mostró después la misma confusión</td></tr></tbody></table></div>
@@ -210,7 +210,7 @@
 <p class="body fill" style="max-width:648px">El progreso está ahora donde los clientes apuestan. Un indicador en la parte superior del boleto muestra cuántas apuestas válidas llevan y cuántos días quedan, y un check de Stayers Club junto a «Place Bet» indica si la apuesta contará. El mismo check aparece en el recibo de la apuesta y en «Open bets».</p>
 <p class="body fill" style="max-width:648px">Quería que los clientes se sintieran seguros con sus apuestas, no presionados para apostar de más.</p>
 </div>
-<div class="stack a-center bg-card fixed" style="--gap:18px;padding:var(--space-24);border-radius:18px;--w:532px">
+<div class="stack a-center bg-card fixed" style="--gap:18px;padding:var(--space-24);border-radius:18px;--w:532px;--span:6">
 <div class="media fill mockup"><img src="../assets/img/stayers/what-shipped-sc-iphone-14.webp" width="532" height="557" alt="El boleto lanzado con el indicador siempre visible" loading="lazy" decoding="async"></div>
 <p class="ghost-wrap"><a href="https://www.figma.com/proto/K3YTXpetnrMORddYgkMBvy/Porftolio?node-id=852-186331&amp;t=giuGZwa7n6XlfiRn-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=469%3A183&amp;starting-point-node-id=852%3A186331&amp;show-proto-sidebar=1" target="_blank" rel="noopener" class="ghost"><span class="ghost-label">Ver el prototipo</span><span class="sr-only"> (se abre en una pestaña nueva)</span><svg class="ghost-arrow" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M1.33 8c0-.3.23-.55.52-.59l.08-.01h12.13c.33 0 .6.27.6.6 0 .3-.22.55-.52.59l-.08.01H1.94a.6.6 0 0 1-.6-.6Z"/><path fill="currentColor" d="M8.74 3.68a.58.58 0 0 1 0-.84.62.62 0 0 1 .79-.06l.07.06 4.89 4.74c.22.21.24.54.06.77l-.06.07-4.89 4.74a.62.62 0 0 1-.86 0 .58.58 0 0 1-.06-.77l.06-.07L13.2 8 8.74 3.68Z"/></svg></a></p>
 </div>
@@ -220,7 +220,7 @@
 <p class="card-title fill">Toda la información, en un solo sitio</p>
 <p class="body fill" style="max-width:648px">La página de la promoción empieza ahora con las tres recompensas y los pasos para conseguirlas, y las condiciones van plegadas en acordeones al final. En web móvil mide más o menos un tercio de lo que medía, así que los clientes ven lo esencial sin tener que bajar por todo el texto legal.</p>
 </div>
-<div class="stack a-center bg-card fixed" style="--gap:18px;padding:var(--space-24);border-radius:18px;--w:532px">
+<div class="stack a-center bg-card fixed" style="--gap:18px;padding:var(--space-24);border-radius:18px;--w:532px;--span:6">
 <div class="media fill mockup"><img src="../assets/img/stayers/what-shipped-sc-iphone-14-2.webp" width="532" height="557" alt="El boleto lanzado con el indicador siempre visible" loading="lazy" decoding="async"></div>
 <p class="ghost-wrap"><a href="https://www.figma.com/proto/K3YTXpetnrMORddYgkMBvy/Porftolio?node-id=852-185081&amp;t=GOlcrIGgLxxL8kkM-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=469%3A183&amp;starting-point-node-id=852%3A185081&amp;show-proto-sidebar=1" target="_blank" rel="noopener" class="ghost"><span class="ghost-label">Ver el prototipo</span><span class="sr-only"> (se abre en una pestaña nueva)</span><svg class="ghost-arrow" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M1.33 8c0-.3.23-.55.52-.59l.08-.01h12.13c.33 0 .6.27.6.6 0 .3-.22.55-.52.59l-.08.01H1.94a.6.6 0 0 1-.6-.6Z"/><path fill="currentColor" d="M8.74 3.68a.58.58 0 0 1 0-.84.62.62 0 0 1 .79-.06l.07.06 4.89 4.74c.22.21.24.54.06.77l-.06.07-4.89 4.74a.62.62 0 0 1-.86 0 .58.58 0 0 1-.06-.77l.06-.07L13.2 8 8.74 3.68Z"/></svg></a></p>
 </div>
@@ -230,7 +230,7 @@
 <p class="card-title fill">Siempre la recompensa correcta</p>
 <p class="body fill" style="max-width:648px">Cada recompensa tiene su propio anillo, que se llena con cada apuesta válida. Cuando un cliente alcanza una recompensa más alta, sustituye a la anterior, así que el indicador siempre muestra lo que va a recibir de verdad. Después del test, añadí un mensaje en el recibo de la apuesta que lo confirma al momento.</p>
 </div>
-<div class="stack a-center bg-card fixed" style="--gap:18px;padding:var(--space-24);border-radius:18px;--w:532px">
+<div class="stack a-center bg-card fixed" style="--gap:18px;padding:var(--space-24);border-radius:18px;--w:532px;--span:6">
 <div class="media fill mockup"><img src="../assets/img/stayers/what-shipped-sc-iphone-14-3.webp" width="532" height="557" alt="El boleto lanzado con el indicador siempre visible" loading="lazy" decoding="async"></div>
 <p class="ghost-wrap"><a href="https://www.figma.com/proto/K3YTXpetnrMORddYgkMBvy/Porftolio?node-id=852-186394&amp;t=9UX2q3qzhP5Z62yU-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=469%3A183&amp;starting-point-node-id=852%3A186394&amp;show-proto-sidebar=1" target="_blank" rel="noopener" class="ghost"><span class="ghost-label">Ver el prototipo</span><span class="sr-only"> (se abre en una pestaña nueva)</span><svg class="ghost-arrow" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M1.33 8c0-.3.23-.55.52-.59l.08-.01h12.13c.33 0 .6.27.6.6 0 .3-.22.55-.52.59l-.08.01H1.94a.6.6 0 0 1-.6-.6Z"/><path fill="currentColor" d="M8.74 3.68a.58.58 0 0 1 0-.84.62.62 0 0 1 .79-.06l.07.06 4.89 4.74c.22.21.24.54.06.77l-.06.07-4.89 4.74a.62.62 0 0 1-.86 0 .58.58 0 0 1-.06-.77l.06-.07L13.2 8 8.74 3.68Z"/></svg></a></p>
 </div>
@@ -240,10 +240,10 @@
 <section id="resultados" class="stack a-start" style="--gap:var(--space-24)">
 <h2 class="h2 fill">Resultados</h2>
 <div class="row j-between a-start fill cols-split">
-<div class="stack a-start fixed" style="--gap:var(--space-16);--w:626px">
+<div class="stack a-start fixed" style="--gap:var(--space-16);--w:626px;--span:7">
 <p class="lead fill">El rediseño se lanzó en escritorio y web móvil en julio de 2024. Los clientes ya podían ver por sí mismos si sus apuestas contaban, y muchos menos necesitaron contactar con Atención al Cliente. Así medí el éxito, ya que el objetivo de inscripciones correspondía a la parte que no se lanzó.</p>
 </div>
-<div class="stack a-start fixed" style="--gap:var(--space-8);--w:344px">
+<div class="stack a-start fixed" style="--gap:var(--space-8);--w:344px;--span:4">
 <p class="big-stat">83%</p>
 <p class="stat-label" style="width:344px;max-width:100%">Menos consultas del tipo «¿Ha contado mi apuesta?» por cliente inscrito</p>
 <p class="caption" style="width:344px;max-width:100%">Ago.–oct. 2024 frente a ene.–mar. 2024</p>
@@ -263,12 +263,12 @@
 <section class="stack a-start" style="--gap:var(--space-64)">
 <hr>
 <div id="que-aprendi" class="row a-start fill cols-split" style="--gap:var(--grid-gutter)">
-<h2 class="h2 fixed" style="--w:344px">Qué aprendí</h2>
+<h2 class="h2 fixed" style="--w:344px;--span:4">Qué aprendí</h2>
 <div class="prose" style="gap:28px"><p class="body fill">Los datos zanjan debates que las opiniones no pueden. Los datos de Tote, los tests y las grabaciones de sesión convirtieron lo que el equipo «ya sabía» en pruebas, y respaldaron un progreso siempre visible.</p><p class="body fill">También me demostró que los objetivos de negocio y las necesidades de los clientes no tienen por qué competir: lo que era más claro para los clientes también era mejor para el negocio.</p></div>
 </div>
 <hr>
 <div class="row a-start fill cols-split" style="--gap:var(--grid-gutter)">
-<h2 class="h2 fixed" style="--w:344px">Qué haría diferente</h2>
+<h2 class="h2 fixed" style="--w:344px;--span:4">Qué haría diferente</h2>
 <p class="body fill">Pasé demasiado tiempo diseñando a partir de suposiciones internas antes de mirar los datos, y algunos conceptos iniciales, como listar cada apuesta válida o avisar a los clientes cuando apostaban importes bajos, necesitaban un trabajo de back-end que no era viable para un MVP. La próxima vez validaría primero el problema con datos reales de clientes, comprobaría la viabilidad con ingeniería antes del diseño en alta fidelidad y insistiría en que los problemas detectados en los tests, como la confusión sobre Stayers Credit, se resolvieran antes del lanzamiento.</p>
 </div>
 <hr>
