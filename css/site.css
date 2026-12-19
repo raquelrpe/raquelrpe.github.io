@@ -486,3 +486,5 @@ figcaption { margin: 0; }
 .step .eyebrow.right { font-size: 40px; line-height: 48px; font-weight: 500; color: #8c8c8c; letter-spacing: -0.01em; }
 @media (max-width: 599px) { .step .eyebrow.right { font-size: 32px; line-height: 40px; } }
 .step .eyebrow.right { margin-bottom: 8px; }
+/* Paler step numbers (Raquel, 19 Dec 2026). Decorative, hidden from screen readers; below AA contrast by choice. */
+.step .eyebrow.right.step-num { color: #b8b8b8; }
