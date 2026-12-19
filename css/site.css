@@ -510,3 +510,31 @@ figcaption { margin: 0; }
   .contact-mail { font-size: 20px; line-height: 28px; }
   .contact-links { grid-template-columns: 1fr; }
 }
+
+/* ---------- Motion (19 Dec 2026): all four are switched off or reduced for prefers-reduced-motion ---------- */
+/* 1. Fade-up as things scroll into view (classes added by site.js only when motion is allowed) */
+.reveal { opacity: 0; transform: translateY(16px); transition: opacity 400ms ease-out, transform 400ms ease-out; transition-delay: var(--d, 0ms); }
+.reveal.in { opacity: 1; transform: none; }
+/* 2. Case study card hover (mouse only) */
+@media (hover: hover) {
+  .case-card .media { overflow: hidden; border-radius: var(--radius-container); }
+  .case-card .media img { transition: transform 300ms ease-out; }
+  .case-card:hover .media img { transform: scale(1.03); }
+  .case-card:hover .btn { background: var(--button-primary-hover); }
+}
+/* 3. Phone and tablet menu fades and drops into place */
+@media (max-width: 1099px) {
+  .js .main-nav { display: block; opacity: 0; visibility: hidden; transform: translateY(-6px) scale(.98); transform-origin: top left; transition: opacity 180ms ease-out, transform 180ms ease-out, visibility 0s linear 180ms; }
+  .js .site-header.menu-open .main-nav { opacity: 1; visibility: visible; transform: none; transition: opacity 180ms ease-out, transform 180ms ease-out, visibility 0s; }
+}
+/* 4. Copy button: green with a tick */
+.copy-btn { display: inline-flex; align-items: center; gap: 6px; transition: background-color 150ms ease-out; }
+.copy-btn.is-done, .copy-btn.is-done:hover { background: var(--status-available); }
+.copy-btn .tick { display: inline-block; animation: tick-pop 260ms ease-out; }
+@keyframes tick-pop { 0% { transform: scale(.4); opacity: 0; } 70% { transform: scale(1.15); opacity: 1; } 100% { transform: scale(1); } }
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
+  .case-card .media img { transition: none !important; transform: none !important; }
+  .js .main-nav { transition: none !important; transform: none !important; }
+  .copy-btn .tick { animation: none; }
+}

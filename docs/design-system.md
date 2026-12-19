@@ -149,3 +149,10 @@ Under the intro: an 8px dot in `--status-available` (#1f8a4c, the only green in 
 - Desktop (≥1100px): name "Raquel Riquelme Pérez" on the left as the home link (18/24 semibold); on the right Projects, About me, Contact, then EN | ES, LinkedIn as a white 44px button (radius 12, 1px border) and CV as a matching white button reading "CV (PDF)" (same height, radius and border); the file size is in the hover note and screen-reader text.
 - Phones and tablets (<1100px, with JavaScript): one 68px row. Home icon and Menu (dropdown card, radius 16) on the left; EN | ES, LinkedIn button and "CV (PDF)" (just "CV" below 370px) on the right. Without JavaScript the full bar wraps instead.
 - The CV opens in a new tab (no forced download). Keep the PDFs small: rounded path coordinates and recompressed (EN 572 KB, ES 643 KB). Update the size labels in `compile.py` (`cv_size`) if the files change.
+
+### Motion (19 Dec 2026)
+All motion respects `prefers-reduced-motion` (off or reduced to an instant change).
+1. Fade-up on scroll: cards, How I work steps, number cards, tool tags, case study images and the footer contact block rise 16px and fade in once (400ms ease-out; steps and number cards 80ms apart).
+2. Case study card hover (mouse only): picture scales to 1.03 inside its frame (300ms), "Read case study" button goes to its hover colour.
+3. Phone and tablet menu: fades and drops 6px into place (180ms), same on close.
+4. Footer Copy button: turns `--status-available` green with a tick that pops in (260ms), back to "Copy" after 2 seconds.

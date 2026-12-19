@@ -97,13 +97,26 @@
     var label = btn.textContent, status = btn.parentNode.querySelector('[data-copy-status]'), t;
     btn.addEventListener('click', function () {
       var done = function () {
-        btn.textContent = btn.getAttribute('data-done') + ' ✓';
+        btn.classList.add('is-done');
+        btn.innerHTML = '<span class="tick" aria-hidden="true">✓</span>' + btn.getAttribute('data-done');
         if (status) status.textContent = btn.getAttribute('data-done');
-        clearTimeout(t); t = setTimeout(function () { btn.textContent = label; if (status) status.textContent = ''; }, 2000);
+        clearTimeout(t); t = setTimeout(function () { btn.classList.remove('is-done'); btn.textContent = label; if (status) status.textContent = ''; }, 2000);
       };
       if (navigator.clipboard) { navigator.clipboard.writeText(btn.getAttribute('data-copy')).then(done); }
     });
   });
+
+
+  // Fade-up as sections scroll into view (once). Skipped when the visitor asks for reduced motion.
+  if (!reduce && 'IntersectionObserver' in window) {
+    var revealEls = Array.prototype.slice.call(document.querySelectorAll('.case-card, .step, .stat-cards > *, .tool-tags, .cs-main section .media, .contact-cta'));
+    revealEls.forEach(function (el) { el.classList.add('reveal'); });
+    document.querySelectorAll('.cols-4 .step, .stat-cards > *').forEach(function (el, i) { el.style.setProperty('--d', (i % 4) * 80 + 'ms'); });
+    var revealIO = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); revealIO.unobserve(en.target); } });
+    }, { rootMargin: '0px 0px -8% 0px' });
+    revealEls.forEach(function (el) { revealIO.observe(el); });
+  }
 
   var toc = document.querySelector('.toc');
   if (toc && window.matchMedia('(max-width: 1100px)').matches) {
