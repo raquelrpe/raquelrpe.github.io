@@ -626,3 +626,25 @@ figcaption { margin: 0; }
 /* Caption sits straight under the original game instead of at the bottom of a stretched column */
 #starting-point > figure, #punto-de-partida > figure { align-self: flex-start; }
 #starting-point > figure > .media, #punto-de-partida > figure > .media { flex: 0 0 auto; }
+
+/* ---- Deposit on Games persona (20 Dec 2026): one card, three columns divided by thin lines.
+   Desktop 3 columns; tablet summary across the top, then 2; phone stacked. ---- */
+.persona { margin: 0; display: grid; gap: var(--space-12); }
+.persona-card { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); padding: var(--space-32) 0; border-radius: var(--radius-container); }
+.persona-col { display: grid; align-content: start; gap: var(--space-12); padding: 0 var(--space-32); min-width: 0; }
+.persona-col + .persona-col { border-left: 1px solid var(--stroke-default); }
+.persona-stat { display: grid; gap: 2px; }
+.persona-stat + .persona-stat { margin-top: var(--space-12); }
+.persona-num { margin: 0; font-size: 32px; line-height: 40px; font-weight: 500; color: var(--text-primary); }
+.persona-list { margin: 0; padding-left: 1.25em; display: grid; gap: var(--space-8); }
+.persona-list li { font-size: 16px; line-height: 24px; color: var(--text-secondary); }
+@media (min-width: 600px) and (max-width: 1099px) {
+  .persona-card { grid-template-columns: 1fr 1fr; }
+  .persona-col:first-child { grid-column: 1 / -1; padding-bottom: var(--space-24); margin-bottom: var(--space-24); border-bottom: 1px solid var(--stroke-default); }
+  .persona-col:nth-child(2) { border-left: 0; }
+}
+@media (max-width: 599px) {
+  .persona-card { grid-template-columns: 1fr; padding: 0 var(--space-20, 20px); }
+  .persona-col { padding: var(--space-24) 0; }
+  .persona-col + .persona-col { border-left: 0; border-top: 1px solid var(--stroke-default); }
+}

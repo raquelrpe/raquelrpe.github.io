@@ -66,13 +66,13 @@ _Basado en datos de Google Analytics y encuestas UX mensuales_
 
 ### 57%
 
-jugaba a diario o varias veces por semana
+juega a diario o varias veces por semana
 
 ### 65%
 
-depositaba menos de 50 £ al mes
+deposita menos de 50 £ al mes
 
-Frustraciones
+Qué se lo pone difícil:
 
 - No hay forma de depositar dentro del juego
 

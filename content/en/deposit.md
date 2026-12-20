@@ -66,13 +66,13 @@ _Based on Google Analytics data and monthly UX surveys_
 
 ### 57%
 
-played daily or several times a week
+play daily or several times a week
 
 ### 65%
 
-deposited less than £50 a month
+deposit less than £50 a month
 
-Frustrations
+What gets in their way:
 
 - Lack of deposit options in the game
 
