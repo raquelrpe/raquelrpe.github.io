@@ -673,3 +673,9 @@ figcaption { margin: 0; }
   .row.cols-4:has(> .step) { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 1fr; column-gap: var(--grid-gutter); row-gap: var(--space-32); }
   .row.cols-4:has(> .step) > .step { width: auto; max-width: none; }
 }
+/* Phones (20 Dec 2026): the rule above strips side padding from inline-padded blocks;
+   boxes with their own background keep theirs, so text never touches the box edge */
+@media (max-width: 599px) {
+  .bg-page[style*="padding:var(--space-12)"] { padding-left: var(--space-12) !important; padding-right: var(--space-12) !important; }
+  .bg-page[style*="padding:var(--space-8) 6px"] { padding-left: 6px !important; padding-right: 6px !important; }
+}
