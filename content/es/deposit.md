@@ -40,17 +40,7 @@ Tiempo para depositar, frente a 28 s antes
 
 ## Punto de partida
 
-El proyecto empezó cuando el Head of Gaming compartió datos internos y señaló que la competencia permitía depositar sin salir del juego. En nuestra web, depositar obligaba a salir, y la mayoría de quienes salían no volvían, así que dejaban de jugar y de gastar.
-
-Qué queríamos mejorar
-
-Jugadores que vuelven al juego tras depositar
-
-41%
-
-Tiempo para depositar
-
-28 s
+El proyecto empezó cuando el Head of Gaming compartió datos internos y señaló que la competencia permitía depositar sin salir del juego. En nuestra web, depositar obligaba a salir: un depósito tardaba 28 segundos y solo el 41% de los jugadores volvía después al juego.
 
 Qué tenía que cumplir la solución
 

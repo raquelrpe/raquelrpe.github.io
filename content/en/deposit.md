@@ -40,17 +40,7 @@ Time to deposit, down from 28s
 
 ## Starting point
 
-The project started when the Head of Gaming shared internal data and pointed out that competitors let players deposit without leaving the game. On our site, depositing meant leaving it, and most players who did never got back, so they stopped playing and spending.
-
-What we set out to improve
-
-Players back in their game after depositing
-
-41%
-
-Time to deposit
-
-28s
+The project started when the Head of Gaming shared internal data and pointed out that competitors let players deposit without leaving the game. On our site, depositing meant leaving it: a deposit took 28 seconds, and only 41% of players got back to their game afterwards.
 
 What the solution had to do
 
