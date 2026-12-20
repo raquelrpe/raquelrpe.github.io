@@ -64,14 +64,6 @@ Aplicar los controles de juego responsable a cada depósito (límites, autoexclu
 
 _El juego original en curso: no había forma de depositar sin salir de él._
 
-## Encuesta a jugadores
-
-Con Marketing, lancé una encuesta mensual a jugadores activos en los últimos 12 meses. Era una encuesta general sobre la web, sin preguntas sobre depósitos, pero depositar durante el juego salía una y otra vez en los comentarios.
-
-88%
-
-De los comentarios negativos trataban sobre depositar durante el juego
-
 ## Para quién diseñé
 
 Me centré en los jugadores habituales y fieles que depositaban durante el juego.
@@ -80,7 +72,7 @@ Me centré en los jugadores habituales y fieles que depositaban durante el juego
 
 Juega casi todos los días, hace depósitos pequeños para mantener una ronda de bonificación y también juega en otras webs.
 
-_Adaptado de un user persona interno y confidencial, y de un mes de la encuesta a jugadores_
+_Basado en datos de Google Analytics y encuestas UX mensuales_
 
 ### 57%
 
@@ -222,6 +214,8 @@ Depósito en la cabecera de la web
 
 Empecé en papel con tres imprescindibles: depositar, salir y sugerencias de otros juegos. Los juegos eran de otros proveedores, así que no se podía cambiar nada dentro de ellos. Todo tenía que ir en torno al juego, en web móvil y escritorio.
 
+Diseño y desarrollo iban en el mismo sprint, así que había poco margen para investigar. Me apoyé en datos internos y en mi experiencia, y fui validando las ideas con front-end sobre la marcha, para que todo lo que diseñaba se pudiera construir en el tiempo que teníamos.
+
 _Boceto_
 
 _Wireframe: el botón de depósito de la barra superior se quitó después_
@@ -328,7 +322,7 @@ Hasta entonces solo había diseñado para hípica, así que tuve que conocer rá
 
 ## Qué haría diferente
 
-Hablar con clientes que juegan con dinero real requiere la aprobación de Compliance, así que, para avanzar rápido, trabajamos con los datos de la encuesta. La próxima vez conseguiría esa aprobación al arrancar el proyecto, para que las entrevistas guíen el diseño desde el primer día.
+Hablar con clientes que juegan con dinero real requiere la aprobación de Compliance, así que, para avanzar rápido, trabajé con datos internos e investigaciones anteriores. La próxima vez conseguiría esa aprobación al arrancar el proyecto y lanzaría una encuesta a jugadores habituales de slots, para que sus respuestas guíen el diseño desde el primer día.
 
 ## ¿Hablamos de este proyecto?
 

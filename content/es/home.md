@@ -98,7 +98,7 @@ en mi grado (First Class Honours), la nota más alta de mi promoción
 
 ## Cómo trabajo
 
-Cómo abordo un problema, desde la primera pregunta hasta después del lanzamiento.
+Cómo abordo un problema, desde la primera pregunta hasta después del lanzamiento. He trabajado en equipos Scrum, con dailies y retrospectivas, y normalmente diseño uno o dos sprints por delante para que todo esté listo cuando desarrollo coge el ticket.
 
 _01_
 

@@ -64,14 +64,6 @@ Apply responsible gambling controls to every deposit (limits, cooling-off, a con
 
 _The original game: there was no way to deposit without leaving it._
 
-## Player survey
-
-With Marketing, I ran a monthly survey of players active in the last 12 months. It was a general survey about the website, with no questions about depositing, yet depositing during play kept coming up in players’ comments.
-
-88%
-
-Of negative comments were about depositing during play
-
 ## Who I designed for
 
 Loyal regulars who deposited during play were the focus.
@@ -80,7 +72,7 @@ Loyal regulars who deposited during play were the focus.
 
 Plays most days, makes small deposits to keep a bonus round going, and also plays on other sites.
 
-_Adapted from a confidential internal persona and one month of the player survey_
+_Based on Google Analytics data and monthly UX surveys_
 
 ### 57%
 
@@ -222,6 +214,8 @@ Deposit in the site header
 
 I started on paper with three must-haves: deposit, exit and suggestions for other games. The games came from other providers, so nothing inside them could change. Everything had to sit around the game, on mobile web and desktop.
 
+Design and development ran in the same sprint, so there was little time for research. I relied on internal data and my own experience, and checked ideas with the front-end developers as I went, so everything I designed could be built in the time we had.
+
 _Sketch_
 
 _Wireframe: the Deposit button in the top bar was later removed_
@@ -328,7 +322,7 @@ I had only designed for horse racing before, so I had to learn a new audience qu
 
 ## What I’d do differently
 
-Talking to real-money players needs compliance approval, so to move quickly we worked from survey data instead. Next time I’d get that sign-off at kick-off, so interviews can shape the design from day one.
+Talking to real-money players needs compliance approval, so to move quickly I worked from internal data and earlier research. Next time I’d get that sign-off at kick-off and run a survey with regular slots players, so their answers shape the design from day one.
 
 ## Want to talk about this project?
 

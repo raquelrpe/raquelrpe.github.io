@@ -98,7 +98,7 @@ Class Honours degree, top grade in my cohort
 
 ## How I work
 
-How I approach a problem, from the first question to after launch.
+How I approach a problem, from the first question to after launch. I’ve worked in Scrum teams, joining daily stand-ups and retrospectives, and I usually design a sprint or two ahead so work is ready when developers pick it up.
 
 _01_
 
