@@ -648,3 +648,15 @@ figcaption { margin: 0; }
   .persona-col { padding: var(--space-24) 0; }
   .persona-col + .persona-col { border-left: 0; border-top: 1px solid var(--stroke-default); }
 }
+/* Persona numbers on phones (20 Dec 2026): side by side, 24px numbers, 16px labels to match the list;
+   stacked again on very narrow phones, where two columns would wrap every label onto three lines */
+@media (max-width: 599px) {
+  .persona-col:nth-child(2) { grid-template-columns: 1fr 1fr; column-gap: var(--space-16); align-items: start; }
+  .persona-stat { align-content: start; }
+  .persona-stat + .persona-stat { margin-top: 0; }
+  .persona-num { font-size: 24px; line-height: 32px; }
+  .persona-stat .body { font-size: 16px; line-height: 24px; }
+}
+@media (max-width: 359px) {
+  .persona-col:nth-child(2) { grid-template-columns: 1fr; row-gap: var(--space-12); }
+}
