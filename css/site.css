@@ -623,3 +623,6 @@ figcaption { margin: 0; }
   #starting-point > figure, #punto-de-partida > figure { order: 2; }
   #starting-point .sp-req, #punto-de-partida .sp-req { order: 3; }
 }
+/* Caption sits straight under the original game instead of at the bottom of a stretched column */
+#starting-point > figure, #punto-de-partida > figure { align-self: flex-start; }
+#starting-point > figure > .media, #punto-de-partida > figure > .media { flex: 0 0 auto; }

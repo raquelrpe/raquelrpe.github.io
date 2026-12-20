@@ -52,7 +52,7 @@ Devolver el juego, y cualquier ronda de bonificación, justo donde el jugador lo
 
 Aplicar los controles de juego responsable a cada depósito (límites, autoexclusión temporal y un paso de confirmación)
 
-_El juego original en curso: no había forma de depositar sin salir de él._
+_Antes: los jugadores veían su crédito dentro del juego, pero para recargar tenían que salir._
 
 ## Para quién diseñé
 

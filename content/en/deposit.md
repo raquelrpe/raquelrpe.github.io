@@ -52,7 +52,7 @@ Bring the game and any bonus round back exactly where the player left off
 
 Apply responsible gambling controls to every deposit (limits, cooling-off, a confirmation step)
 
-_The original game: there was no way to deposit without leaving it._
+_Before: players could see their credit in the game, but the only way to add more was to leave it._
 
 ## Who I designed for
 
