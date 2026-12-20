@@ -153,7 +153,7 @@ Under the intro: an 8px dot in `--status-available` (#1f8a4c, the only green in 
 ### Motion (19 Dec 2026)
 All motion respects `prefers-reduced-motion` (off or reduced to an instant change).
 1. Fade-up on scroll: cards, How I work steps, number cards, tool tags, case study images and the footer contact block rise 16px and fade in once (400ms ease-out; steps and number cards 80ms apart).
-2. Case study card hover (mouse only): picture scales to 1.03 inside its frame (300ms), "Read case study" button goes to its hover colour.
+2. Case study card hover (mouse only): picture scales to 1.03 inside its frame and back again on mouse-out, with the same 450ms easing both ways. No dimming and no colour change on the card; the "Read case study" button only changes colour when the pointer is on the button itself.
 3. Phone and tablet menu: fades and drops 6px into place (180ms), same on close.
 4. Footer Copy button: turns `--status-available` green with a tick that pops in (260ms), back to "Copy" after 2 seconds.
 

@@ -656,3 +656,10 @@ figcaption { margin: 0; }
   .persona-num { font-size: 24px; line-height: 32px; }
   .persona-stat .body { font-size: 16px; line-height: 24px; }
 }
+
+/* Card hover (20 Dec 2026): zoom only, eased the same way in and out; no dimming, no colour change */
+@media (hover: hover) {
+  .case-card .media img { transition: transform 450ms cubic-bezier(.25, .1, .25, 1); }
+  .card-media-link:hover img { opacity: 1; }
+  .case-card:hover .btn:not(:hover) { background: var(--button-primary-default); }
+}
