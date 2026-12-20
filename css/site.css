@@ -679,3 +679,31 @@ figcaption { margin: 0; }
   .bg-page[style*="padding:var(--space-12)"] { padding-left: var(--space-12) !important; padding-right: var(--space-12) !important; }
   .bg-page[style*="padding:var(--space-8) 6px"] { padding-left: 6px !important; padding-right: 6px !important; }
 }
+
+/* ---- Carousel (20 Dec 2026): competitor analysis on phones ----
+   Swipe, scroll with the keyboard, or use the arrow buttons. Buttons follow the "Horizontal Scroll" component:
+   48px circles in the card grey, darker grey on hover, slightly smaller when pressed, white with a grey arrow at the ends. */
+.car-ctrl { display: none; }
+@media (max-width: 599px) {
+  .car-track { flex-direction: row !important; flex-wrap: nowrap !important; align-items: flex-start !important; gap: var(--space-16) !important;
+    overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scroll-behavior: smooth;
+    margin-right: calc(-1 * var(--page-margin)); padding-right: var(--page-margin); scroll-padding-left: 0; scrollbar-width: none; }
+  .car-track::-webkit-scrollbar { display: none; }
+  .car-track > .car-slide { flex: 0 0 85% !important; width: 85% !important; max-width: none !important; scroll-snap-align: start; }
+  .car-track:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 4px; border-radius: var(--radius-card); }
+  .js .car-ctrl { display: flex; align-items: center; justify-content: space-between; gap: var(--space-16); margin-top: var(--space-16); }
+  .car-count { margin: 0; font-size: 14px; line-height: 20px; color: var(--text-secondary); font-variant-numeric: tabular-nums; }
+  .car-btns { display: flex; gap: var(--space-12); }
+  .car-btn { display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; padding: 0; border: 0; border-radius: var(--radius-full);
+    background: var(--background-card); color: var(--text-primary); cursor: pointer; transition: background-color 150ms ease-out, transform 100ms ease-out; }
+  .car-btn:active { transform: scale(.92); background: var(--stroke-default); }
+  .car-btn[aria-disabled="true"] { background: #fff; color: #8c8c8c; box-shadow: inset 0 0 0 1px var(--stroke-default); cursor: default; transform: none; }
+  .car-btn:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 2px; border-radius: var(--radius-full); }
+}
+@media (max-width: 599px) and (hover: hover) {
+  .car-btn:not([aria-disabled="true"]):hover { background: var(--stroke-default); }
+}
+@media (max-width: 599px) and (prefers-reduced-motion: reduce) {
+  .car-track { scroll-behavior: auto; }
+  .car-btn { transition: none; }
+}

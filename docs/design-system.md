@@ -169,3 +169,12 @@ Every layout block starts and ends on a column line, at every width.
 - **Tablet (600–1099px):** 8 columns. Side-by-side pairs are 4 + 4 with the 24px gutter; images stacked under text span 4 columns. Footer from 900px: 3 + 5.
 - **Phone (under 600px):** 4 columns. Content images span all 4.
 - Internal spacing inside cards (padding, rows within a card) follows the spacing scale, not the column grid.
+
+## Carousel (20 Dec 2026)
+
+Used for the competitor screenshots in Deposit on Games, on phones only (under 600px). Tablet and desktop show the three operators side by side.
+
+- Swipe, scroll with the keyboard (the strip is focusable), or use the arrow buttons, which give a single-tap alternative to swiping (WCAG 2.5.7).
+- Slides are 85% wide so the next one peeks in; they snap into place.
+- Controls under the strip: "1 of 3" on the left, arrow buttons on the right. Buttons follow the Horizontal Scroll component: 48px circles in `--background-card`, `--stroke-default` on hover (mouse only), scale .92 when pressed, white with a grey arrow and thin border at the ends (`aria-disabled`, so they stay focusable).
+- Screen readers hear "carousel", each slide as "2 of 3: William Hill", and the new slide is announced after a button press. No autoplay. Reduced motion turns off the smooth scrolling.
