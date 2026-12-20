@@ -691,7 +691,7 @@ figcaption { margin: 0; }
   .car-track::-webkit-scrollbar { display: none; }
   .car-track > .car-slide { flex: 0 0 85% !important; width: 85% !important; max-width: none !important; scroll-snap-align: start; }
   .car-track:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 4px; border-radius: var(--radius-card); }
-  .js .car-ctrl { display: flex; align-items: center; justify-content: space-between; gap: var(--space-16); margin-top: var(--space-16); }
+  .js .car-ctrl { display: flex; align-items: center; justify-content: space-between; gap: var(--space-16); margin-bottom: var(--space-16); }
   .car-count { margin: 0; font-size: 14px; line-height: 20px; color: var(--text-secondary); font-variant-numeric: tabular-nums; }
   .car-btns { display: flex; gap: var(--space-12); }
   .car-btn { display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; padding: 0; border: 0; border-radius: var(--radius-full);

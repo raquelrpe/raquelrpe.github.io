@@ -176,5 +176,5 @@ Used for the competitor screenshots in Deposit on Games, on phones only (under 6
 
 - Swipe, scroll with the keyboard (the strip is focusable), or use the arrow buttons, which give a single-tap alternative to swiping (WCAG 2.5.7).
 - Slides are 85% wide so the next one peeks in; they snap into place.
-- Controls under the strip: "1 of 3" on the left, arrow buttons on the right. Buttons follow the Horizontal Scroll component: 48px circles in `--background-card`, `--stroke-default` on hover (mouse only), scale .92 when pressed, white with a grey arrow and thin border at the ends (`aria-disabled`, so they stay focusable).
+- Controls above the strip (so people see it scrolls sideways before reaching the cards, and keyboard users reach them first): "1 of 3" on the left, arrow buttons on the right. Buttons follow the Horizontal Scroll component: 48px circles in `--background-card`, `--stroke-default` on hover (mouse only), scale .92 when pressed, white with a grey arrow and thin border at the ends (`aria-disabled`, so they stay focusable).
 - Screen readers hear "carousel", each slide as "2 of 3: William Hill", and the new slide is announced after a button press. No autoplay. Reduced motion turns off the smooth scrolling.
