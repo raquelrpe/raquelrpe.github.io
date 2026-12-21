@@ -801,3 +801,9 @@ h3.card-title { margin: 0; }
 }
 /* Side-by-side journey cards: summaries take the same two lines so the steps start level */
 @media (min-width: 900px) { .journey-card > .body { min-height: calc(2 * 28px); } }
+
+/* Results as before → after (21 Dec 2026): old figure smaller in tertiary grey (passes 3:1 for large text) */
+.ba-nums { display: flex; align-items: baseline; flex-wrap: wrap; column-gap: var(--space-16); margin: 0; }
+.ba-before { font-size: 40px; line-height: 48px; font-weight: 500; color: var(--text-tertiary); }
+.ba-arrow { font-size: 32px; line-height: 40px; color: var(--text-tertiary); }
+@media (max-width: 1099px) { .ba-before { font-size: 32px; line-height: 40px; } .ba-arrow { font-size: 28px; } }

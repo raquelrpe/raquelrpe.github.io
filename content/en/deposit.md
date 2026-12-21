@@ -259,13 +259,13 @@ Try the prototype
 
 ## Results
 
-58%
+41% → 58%
 
-Players back in their game after depositing, up from 41% before launch.
+Players back in their game after depositing
 
-11s
+28s → 11s
 
-Time to deposit, down from 28s before launch.
+Time to deposit
 
 Both figures come from Google Analytics, measured two months after launch and compared with the period before it.
 
