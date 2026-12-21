@@ -720,3 +720,13 @@ figcaption { margin: 0; }
 /* Competitor screenshots (21 Dec 2026): all three images fill their column the same way at every width */
 .car-slide > .media { align-self: stretch; width: 100%; max-width: none; }
 .car-slide > .media img { width: 100%; height: auto; }
+/* Carousel arrows (21 Dec 2026): secondary button style, matching LinkedIn and CV.
+   Active: white, light border, dark arrow; border darkens on hover. Disabled: no border, pale arrow. */
+@media (max-width: 599px) {
+  .car-btn { background: #fff; box-shadow: inset 0 0 0 1px var(--stroke-default); transition: box-shadow 150ms ease-out, transform 100ms ease-out; }
+  .car-btn:active { background: #fff; box-shadow: inset 0 0 0 1px var(--text-tertiary); }
+  .car-btn[aria-disabled="true"] { background: #fff; color: #c4c4c4; box-shadow: none; }
+}
+@media (max-width: 599px) and (hover: hover) {
+  .car-btn:not([aria-disabled="true"]):hover { background: #fff; box-shadow: inset 0 0 0 1px var(--text-tertiary); }
+}
