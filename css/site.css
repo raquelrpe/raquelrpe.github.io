@@ -799,3 +799,5 @@ h3.card-title { margin: 0; }
   .ghost-wrap .ghost { padding: 11px 0; margin: -11px 0; }
   .ghost-wrap .ghost + .ghost-sep + .ghost { margin-top: 11px; }
 }
+/* Side-by-side journey cards: summaries take the same two lines so the steps start level */
+@media (min-width: 900px) { .journey-card > .body { min-height: calc(2 * 28px); } }
