@@ -40,7 +40,7 @@ Tiempo para depositar, frente a 28 s antes
 
 ## Punto de partida
 
-Los datos internos mostraban que un depósito tardaba 28 segundos y que solo el 41% de los jugadores volvía después al juego. El director de Casino lo señaló, porque la competencia ya permitía depositar sin salir del juego.
+Los jugadores veían su saldo dentro del juego, pero para añadir fondos tenían que salir de él. Los datos internos mostraban que un depósito tardaba 28 segundos y que solo el 41% de los jugadores volvía después al juego. El director de Casino lo señaló, porque la competencia ya permitía depositar sin salir del juego.
 
 La solución tenía que:
 
@@ -50,7 +50,7 @@ Ofrecer los mismos métodos de pago que el resto de la web
 
 Devolver al jugador al punto exacto en el que lo dejó, incluso en mitad de una ronda de bonificación
 
-_Antes del rediseño, los jugadores veían su crédito dentro del juego, pero para recargar tenían que salir._
+_Antes del rediseño_
 
 ## Para quién diseñé
 
