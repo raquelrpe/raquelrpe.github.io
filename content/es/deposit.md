@@ -22,7 +22,7 @@ Ver el prototipo
 
 ## El reto
 
-Para los jugadores habituales de tragaperras, depositar en mitad del juego significaba salir de él, y solo el 41% conseguía volver. Muchos también jugaban en otras webs, así que cada vez que salían del juego era una oportunidad para irse a otra. El reto era que siguieran en su juego cuando necesitaban más saldo, sin alterar su forma de jugar. Los juegos eran de otros proveedores, así que no se podía cambiar nada dentro de ellos: cada solución tenía que ir en torno al juego.
+Para los jugadores habituales de tragaperras, depositar en mitad del juego significaba salir de él, y solo el 41% conseguía volver. Muchos también jugaban en otras webs, así que cada vez que salían del juego era una oportunidad para irse a otra. El reto era que siguieran en su juego cuando necesitaban más saldo. Los juegos se cargaban en un iframe de otros proveedores, así que no se podía cambiar nada dentro de ellos: cada solución tenía que ir en torno al juego.
 
 ## La solución
 
@@ -202,7 +202,7 @@ Depósito en la cabecera de la web
 
 ## Proceso de diseño
 
-Empecé en papel con tres imprescindibles: depositar, salir y sugerencias de otros juegos. Los juegos eran de otros proveedores, así que no se podía cambiar nada dentro de ellos. Todo tenía que ir en torno al juego, en web móvil y escritorio.
+Empecé en papel con tres imprescindibles: depositar, salir y sugerencias de otros juegos. Los juegos se cargaban en un iframe de otros proveedores, así que no se podía cambiar nada dentro de ellos. Todo tenía que ir en torno al juego, en web móvil y escritorio.
 
 Diseño y desarrollo iban en el mismo sprint, así que había poco margen para investigar. Me apoyé en datos internos y en mi experiencia, y fui validando las ideas con front-end sobre la marcha, para que todo lo que diseñaba se pudiera construir en el tiempo que teníamos.
 

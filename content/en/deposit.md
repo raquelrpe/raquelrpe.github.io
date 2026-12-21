@@ -22,7 +22,7 @@ Try the prototype
 
 ## Challenge
 
-For regular slots players, depositing mid-game meant leaving the game, and only 41% made it back to it. Many of them also played on other sites, so every trip out of the game was a chance to go elsewhere. The challenge was to keep players in their game when they needed more funds, without disrupting how they already played. The games came from other providers, so nothing inside them could change: every fix had to sit around the game.
+For regular slots players, depositing mid-game meant leaving the game, and only 41% made it back to it. Many of them also played on other sites, so every trip out of the game was a chance to go elsewhere. The challenge was to keep players in their game when they needed more funds. The games loaded in an iframe from other providers, so nothing inside them could be changed: every fix had to sit around the game.
 
 ## Solution
 
@@ -202,7 +202,7 @@ Deposit in the site header
 
 ## Design process
 
-I started on paper with three must-haves: deposit, exit and suggestions for other games. The games came from other providers, so nothing inside them could change. Everything had to sit around the game, on mobile web and desktop.
+I started on paper with three must-haves: deposit, exit and suggestions for other games. The games loaded in an iframe from other providers, so nothing inside them could be changed. Everything had to sit around the game, on mobile web and desktop.
 
 Design and development ran in the same sprint, so there was little time for research. I relied on internal data and my own experience, and checked ideas with the front-end developers as I went, so everything I designed could be built in the time we had.
 
