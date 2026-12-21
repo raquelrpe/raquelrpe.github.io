@@ -707,3 +707,7 @@ figcaption { margin: 0; }
   .car-track { scroll-behavior: auto; }
   .car-btn { transition: none; }
 }
+/* Requirements list at body size with a plain lead-in (21 Dec 2026) */
+.req-intro { font-weight: 500; }
+.req-list { margin-top: var(--space-4, 4px); }
+.req-list li { font-size: 18px; line-height: 28px; }

@@ -42,7 +42,7 @@ Tiempo para depositar, frente a 28 s antes
 
 Los datos internos mostraban un problema: un depósito tardaba 28 segundos y solo el 41% de los jugadores volvía después al juego. El Head of Gaming lo señaló, ya que la competencia ya permitía depositar sin salir del juego.
 
-Qué tenía que cumplir la solución
+La solución tenía que:
 
 Funcionar dentro de cualquier juego, en escritorio y móvil
 

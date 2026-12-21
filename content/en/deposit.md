@@ -42,7 +42,7 @@ Time to deposit, down from 28s
 
 Internal data showed a problem: a deposit took 28 seconds, and only 41% of players got back to their game afterwards. The Head of Gaming flagged it, as competitors already let players deposit without leaving the game.
 
-What the solution had to do
+The solution had to:
 
 Work inside any game, on desktop and mobile
 
