@@ -788,3 +788,5 @@ figcaption { margin: 0; }
 }
 #design-process .device-panel figure, #proceso-de-diseno .device-panel figure { --gap: var(--space-12) !important; gap: var(--space-12) !important; }
 #design-process .device-panel figure .media, #proceso-de-diseno .device-panel figure .media { margin: 0; }
+/* Card titles used as headings keep the card-title look (21 Dec 2026) */
+h3.card-title { margin: 0; }
