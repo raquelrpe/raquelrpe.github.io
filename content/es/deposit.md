@@ -292,7 +292,7 @@ Jugadores que vuelven al juego tras depositar, frente al 41% antes del lanzamien
 
 Tiempo para depositar, frente a 28 s antes del lanzamiento.
 
-Las dos cifras salen de Google Analytics, comparadas con el periodo anterior al lanzamiento.
+Las dos cifras salen de Google Analytics, medidas dos meses después del lanzamiento y comparadas con el periodo anterior.
 
 ## Próximos pasos
 
