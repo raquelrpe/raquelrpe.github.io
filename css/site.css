@@ -790,3 +790,12 @@ figcaption { margin: 0; }
 #design-process .device-panel figure .media, #proceso-de-diseno .device-panel figure .media { margin: 0; }
 /* Card titles used as headings keep the card-title look (21 Dec 2026) */
 h3.card-title { margin: 0; }
+
+/* "Try the prototype" links (21 Dec 2026): 44px tap area, same look and position.
+   The extra height is padding cancelled by a negative margin, so nothing moves.
+   Where two links stack on phones, each keeps its own 44px row so the tap areas don't overlap. */
+.ghost { padding: 11px 0; margin: -11px 0; }
+@media (max-width: 599px) {
+  .ghost-wrap .ghost { padding: 11px 0; margin: -11px 0; }
+  .ghost-wrap .ghost + .ghost-sep + .ghost { margin-top: 11px; }
+}
