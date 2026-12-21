@@ -210,7 +210,7 @@ _Wireframe: el botón de depósito de la barra superior se quitó después_
 
 **Depositar desde el menú**
 
-Mi wireframe tenía el depósito en la barra superior además de en el menú, a un toque, como en William Hill y Bet365. El Head of Gaming también quería que los jugadores descubrieran otros juegos, así que el depósito se quedó solo en el menú, junto a las sugerencias de juegos. Un bottom sheet no habría funcionado en escritorio.
+Mi wireframe tenía el depósito en la barra superior además de en el menú, a un toque, como en William Hill y Bet365. El Head of Gaming quería que los jugadores descubrieran también otros juegos, así que dejamos el depósito solo en el menú, junto a las sugerencias de juegos.
 
 **El saldo, siempre a la vista**
 
@@ -218,7 +218,7 @@ Algunos juegos mostraban el crédito del jugador y otros no, así que el saldo v
 
 **Menú a la derecha en escritorio**
 
-El menú se abre a la derecha, donde ya se abren la pantalla de depósito y «My Account», así que resulta familiar.
+También valoré un bottom sheet para el menú, pero no habría funcionado en escritorio, así que pasó a ser un menú a pantalla completa en móvil y un panel lateral en escritorio. En escritorio se abre a la derecha, donde ya se abren la pantalla de depósito y «My Account», así que resulta familiar.
 
 ## Qué se lanzó
 

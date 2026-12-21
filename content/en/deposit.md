@@ -210,7 +210,7 @@ _Wireframe: the Deposit button in the top bar was later removed_
 
 **Deposit in the menu**
 
-My wireframe had Deposit in the top bar as well as the menu, one tap away, as on William Hill and Bet365. The Head of Gaming also wanted players to discover other games, so Deposit stayed only in the menu, next to game suggestions. A bottom sheet wouldn’t have worked on desktop.
+My wireframe had Deposit in the top bar as well as the menu, one tap away, as on William Hill and Bet365. The Head of Gaming wanted players to discover other games too, so we kept Deposit only in the menu, next to game suggestions.
 
 **Balance always in view**
 
@@ -218,7 +218,7 @@ Some games showed the player’s credit and some didn’t, so the balance sits i
 
 **Menu on the right on desktop**
 
-The menu opens on the right, where the deposit screen and My account already open, so it feels familiar.
+I also considered a bottom sheet for the menu, but it wouldn’t have worked on desktop, so it became a full-screen menu on mobile and a side drawer on desktop. On desktop it opens on the right, where the deposit screen and My account already open, so it feels familiar.
 
 ## What shipped
 
