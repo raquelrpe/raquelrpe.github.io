@@ -170,49 +170,6 @@ _Relieved, but wary_
 
 _Frustrated_
 
-From the map, I set out a shorter journey that never leaves the game.
-
-**Old journey**
-
-Players leave the game to deposit and lose their place.
-
-_Game_
-
-_→_
-
-_Exit game_
-
-_→_
-
-_Find deposit_
-
-_→_
-
-_Deposit_
-
-_→_
-
-_Find game_
-
-
-**New journey**
-
-Players deposit without leaving the game.
-
-_Game_
-
-_→_
-
-_In-game menu_
-
-_→_
-
-_Deposit_
-
-_→_
-
-_Back in game_
-
 ## Competitor analysis
 
 I compared how UK operators handle deposits during play, on mobile web and desktop: can a player deposit without leaving the game, and how many taps does it take?
@@ -266,6 +223,47 @@ I also considered a bottom sheet for the menu, but it wouldn’t have worked on 
 ## What shipped
 
 The top bar and in-game menu went live on mobile web and desktop. With limited developer time, we kept the existing deposit screen so we could ship sooner.
+
+**Old journey**
+
+Players leave the game to deposit and lose their place.
+
+_Game_
+
+_→_
+
+_Exit game_
+
+_→_
+
+_Find deposit_
+
+_→_
+
+_Deposit_
+
+_→_
+
+_Find game_
+
+
+**New journey**
+
+Players deposit without leaving the game.
+
+_Game_
+
+_→_
+
+_In-game menu_
+
+_→_
+
+_Deposit_
+
+_→_
+
+_Back in game_
 
 **The full journey**
 

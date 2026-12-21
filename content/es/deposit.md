@@ -170,49 +170,6 @@ _Aliviado, pero con recelo_
 
 _Frustrado_
 
-A partir del mapa, planteé un recorrido más corto que no sale del juego.
-
-**Recorrido antiguo**
-
-Los jugadores salen del juego para depositar y pierden el punto en el que estaban.
-
-_Juego_
-
-_→_
-
-_Salir_
-
-_→_
-
-_Buscar depósito_
-
-_→_
-
-_Depositar_
-
-_→_
-
-_Buscar juego_
-
-
-**Recorrido nuevo**
-
-Los jugadores depositan sin salir del juego.
-
-_Juego_
-
-_→_
-
-_Menú del juego_
-
-_→_
-
-_Depositar_
-
-_→_
-
-_De vuelta al juego_
-
 ## Análisis de la competencia
 
 Comparé cómo gestionan los operadores británicos los depósitos durante el juego, en web móvil y escritorio: ¿se puede depositar sin salir del juego? ¿Cuántos toques hacen falta?
@@ -266,6 +223,47 @@ También valoré un bottom sheet para el menú, pero no habría funcionado en es
 ## Qué se lanzó
 
 La barra superior y el menú del juego se lanzaron en web móvil y escritorio. Con poco tiempo de desarrollo disponible, mantuvimos la pantalla de depósito existente para lanzar antes.
+
+**Recorrido antiguo**
+
+Los jugadores salen del juego para depositar y pierden el punto en el que estaban.
+
+_Juego_
+
+_→_
+
+_Salir_
+
+_→_
+
+_Buscar depósito_
+
+_→_
+
+_Depositar_
+
+_→_
+
+_Buscar juego_
+
+
+**Recorrido nuevo**
+
+Los jugadores depositan sin salir del juego.
+
+_Juego_
+
+_→_
+
+_Menú del juego_
+
+_→_
+
+_Depositar_
+
+_→_
+
+_De vuelta al juego_
 
 **El recorrido completo**
 
