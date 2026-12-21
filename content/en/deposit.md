@@ -150,7 +150,7 @@ Touchpoints
 
 - Top navigation bar
 
-- ‘My Account’ drawer
+- My Account drawer
 
 - Deposit flow
 
@@ -218,7 +218,7 @@ Some games showed the player’s credit and some didn’t, so the balance sits i
 
 **Menu on the right on desktop**
 
-I also considered a bottom sheet for the menu, but it wouldn’t have worked on desktop, so it became a full-screen menu on mobile and a side drawer on desktop. On desktop it opens on the right, where the deposit screen and My account already open, so it feels familiar.
+I also considered a bottom sheet for the menu, but it wouldn’t have worked on desktop, so it became a full-screen menu on mobile and a side drawer on desktop. On desktop it opens on the right, where the deposit screen and My Account already open, so it feels familiar.
 
 ## What shipped
 
