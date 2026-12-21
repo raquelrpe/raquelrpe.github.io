@@ -170,6 +170,49 @@ _Aliviado, pero con recelo_
 
 _Frustrado_
 
+A partir del mapa, planteé un recorrido más corto que no sale del juego.
+
+**Recorrido antiguo**
+
+Los jugadores salen del juego para depositar y pierden el punto en el que estaban.
+
+_Juego_
+
+_→_
+
+_Salir_
+
+_→_
+
+_Buscar depósito_
+
+_→_
+
+_Depositar_
+
+_→_
+
+_Buscar juego_
+
+
+**Recorrido nuevo**
+
+Los jugadores depositan sin salir del juego.
+
+_Juego_
+
+_→_
+
+_Menú del juego_
+
+_→_
+
+_Depositar_
+
+_→_
+
+_De vuelta al juego_
+
 ## Análisis de la competencia
 
 Comparé cómo gestionan los operadores británicos los depósitos durante el juego, en web móvil y escritorio: ¿se puede depositar sin salir del juego? ¿Cuántos toques hacen falta?
@@ -238,65 +281,18 @@ El saldo, las ganancias y pérdidas y el tiempo de sesión quedan a la vista sob
 
 Con un toque se abre un menú a pantalla completa en móvil, o un panel a la derecha en escritorio. Muestra el saldo con Depositar y Retirar, además de los juegos recientes y los más populares, para que nadie tenga que volver al lobby.
 
-## Test del rediseño
-
-Comparamos el recorrido de depósito antiguo con el rediseño: tráfico repartido al 50% durante ocho semanas, en web móvil y escritorio. Medimos cuántos jugadores volvían al juego tras depositar y cuánto tardaban en depositar.
-
-**A. Recorrido antiguo**
-
-Los jugadores salen del juego para depositar y pierden la sesión.
-
-_Juego_
-
-_→_
-
-_Salir_
-
-_→_
-
-_Buscar depósito_
-
-_→_
-
-_Depositar_
-
-_→_
-
-_Buscar juego_
-
-_Casi todo el recorrido ocurre fuera del juego._
-
-**B. Rediseño**
-
-Los jugadores depositan sin salir del juego.
-
-_Juego_
-
-_→_
-
-_Menú del juego_
-
-_→_
-
-_Depositar_
-
-_→_
-
-_De vuelta al juego_
-
-_Todos los pasos ocurren dentro del juego._
 
 ## Resultados
 
 58%
 
-Jugadores que vuelven al juego tras depositar, frente al 41% antes del test.
+Jugadores que vuelven al juego tras depositar, frente al 41% antes del lanzamiento.
 
 11 s
 
-Tiempo para depositar, frente a 28 s antes del test.
+Tiempo para depositar, frente a 28 s antes del lanzamiento.
 
-Las dos cifras salen de Google Analytics, comparadas con el punto de partida antes del test.
+Las dos cifras salen de Google Analytics, comparadas con el periodo anterior al lanzamiento.
 
 ## Próximos pasos
 
@@ -314,7 +310,7 @@ Hablar con clientes que juegan con dinero real requiere la aprobación de Compli
 
 ## ¿Hablamos de este proyecto?
 
-Te enseño encantada el prototipo, la investigación y el test A/B. Tienes mis datos de contacto abajo.
+Te enseño encantada el prototipo, la investigación y los resultados. Tienes mis datos de contacto abajo.
 
 _Proyecto anterior_
 

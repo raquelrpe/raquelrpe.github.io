@@ -170,6 +170,49 @@ _Relieved, but wary_
 
 _Frustrated_
 
+From the map, I set out a shorter journey that never leaves the game.
+
+**Old journey**
+
+Players leave the game to deposit and lose their place.
+
+_Game_
+
+_→_
+
+_Exit game_
+
+_→_
+
+_Find deposit_
+
+_→_
+
+_Deposit_
+
+_→_
+
+_Find game_
+
+
+**New journey**
+
+Players deposit without leaving the game.
+
+_Game_
+
+_→_
+
+_In-game menu_
+
+_→_
+
+_Deposit_
+
+_→_
+
+_Back in game_
+
 ## Competitor analysis
 
 I compared how UK operators handle deposits during play, on mobile web and desktop: can a player deposit without leaving the game, and how many taps does it take?
@@ -238,65 +281,18 @@ Balance, win and loss and the session timer stay in view above the game, so play
 
 One tap opens a full-screen menu on mobile, or a drawer on the right on desktop. It shows the balance with Deposit and Withdraw, plus recently played and top games, so players never go back to the lobby.
 
-## Testing the redesign
-
-We tested the old deposit journey against the redesign: a 50/50 split over eight weeks, on mobile web and desktop. We measured how many players got back to their game after depositing, and how long a deposit took.
-
-**A. Old journey**
-
-Players leave the game to deposit and lose their session.
-
-_Game_
-
-_→_
-
-_Exit game_
-
-_→_
-
-_Find deposit_
-
-_→_
-
-_Deposit_
-
-_→_
-
-_Find game_
-
-_Most of the journey happens outside the game._
-
-**B. Redesign**
-
-Players deposit without leaving the game.
-
-_Game_
-
-_→_
-
-_In-game menu_
-
-_→_
-
-_Deposit_
-
-_→_
-
-_Back in game_
-
-_Every step happens inside the game._
 
 ## Results
 
 58%
 
-Players back in their game after depositing, up from 41% before the test.
+Players back in their game after depositing, up from 41% before launch.
 
 11s
 
-Time to deposit, down from 28s before the test.
+Time to deposit, down from 28s before launch.
 
-Both figures come from Google Analytics, compared with the baseline before the test.
+Both figures come from Google Analytics, compared with the period before launch.
 
 ## Next steps
 
@@ -314,7 +310,7 @@ Talking to real-money players needs compliance approval, so to move quickly I wo
 
 ## Want to talk about this project?
 
-I’m happy to walk you through the prototype, the research and the A/B test. My contact details are below.
+I’m happy to walk you through the prototype, the research and the results. My contact details are below.
 
 _Previous project_
 

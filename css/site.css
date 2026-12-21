@@ -730,3 +730,5 @@ figcaption { margin: 0; }
 @media (max-width: 599px) and (hover: hover) {
   .car-btn:not([aria-disabled="true"]):hover { background: #fff; box-shadow: inset 0 0 0 1px var(--text-tertiary); }
 }
+/* Journey comparison (21 Dec 2026): an arrow always stays with the step after it */
+.flow-pair { display: inline-flex; align-items: center; gap: var(--space-4); }
