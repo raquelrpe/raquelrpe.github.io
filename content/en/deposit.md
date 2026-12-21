@@ -210,7 +210,7 @@ _Wireframe: the add funds (deposit) button in the top bar was later removed_
 
 **Deposit in the menu**
 
-My wireframe had Deposit in the top bar as well as the menu, one tap away, as on William Hill and Bet365. The Head of Gaming wanted players to discover other games too, so we kept Deposit only in the menu, next to game suggestions.
+My wireframe had Deposit in the top bar as well as the menu, one tap away, as on William Hill and Bet365. When I reviewed it with the Head of Gaming, he wanted players to discover other games too, so we moved Deposit into the menu, next to game suggestions.
 
 **Balance always in view**
 

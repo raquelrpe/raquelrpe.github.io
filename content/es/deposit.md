@@ -210,7 +210,7 @@ _Wireframe: el botón de añadir fondos (depositar) de la barra superior se quit
 
 **Depositar desde el menú**
 
-Mi wireframe tenía el depósito en la barra superior además de en el menú, a un toque, como en William Hill y Bet365. El director de Casino quería que los jugadores descubrieran también otros juegos, así que dejamos el depósito solo en el menú, junto a las sugerencias de juegos.
+Mi wireframe tenía el depósito en la barra superior además de en el menú, a un toque, como en William Hill y Bet365. Al revisarlo con el director de Casino, quiso que los jugadores descubrieran también otros juegos, así que movimos el depósito al menú, junto a las sugerencias de juegos.
 
 **El saldo, siempre a la vista**
 
