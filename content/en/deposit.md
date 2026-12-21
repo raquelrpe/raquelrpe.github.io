@@ -196,7 +196,7 @@ Deposit in the site header
 
 | Bet365 | 1 | Game suggestions inside the game |
 
-| Tote | – | No deposit inside the game: players had to leave it to deposit |
+| Tote | – | No deposit inside the game, so players had to leave it to deposit |
 
 ## Design process
 

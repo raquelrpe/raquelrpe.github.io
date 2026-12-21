@@ -196,7 +196,7 @@ Depósito en la cabecera de la web
 
 | Bet365 | 1 | Sugerencias de juegos dentro del juego |
 
-| Tote | – | Sin depósito dentro del juego: había que salir para depositar |
+| Tote | – | Sin depósito dentro del juego, así que había que salir para depositar |
 
 ## Proceso de diseño
 
