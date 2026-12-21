@@ -22,7 +22,7 @@ Ver el prototipo
 
 ## El reto
 
-Para los jugadores habituales de tragaperras, depositar en mitad del juego significaba salir de él, y solo el 41% conseguía volver. Muchos también jugaban en otras webs, así que quien salía del juego para depositar podía acabar fácilmente su sesión en otro sitio. El reto era que pudieran depositar dentro del propio juego, sin alterar su forma de jugar. Los juegos eran de otros proveedores, así que no se podía cambiar nada dentro de ellos: cada solución tenía que ir en torno al juego.
+Para los jugadores habituales de tragaperras, depositar en mitad del juego significaba salir de él, y solo el 41% conseguía volver. Muchos también jugaban en otras webs, así que cada vez que salían del juego era una oportunidad para irse a otra. El reto era que siguieran en su juego cuando necesitaban más saldo, sin alterar su forma de jugar. Los juegos eran de otros proveedores, así que no se podía cambiar nada dentro de ellos: cada solución tenía que ir en torno al juego.
 
 ## La solución
 

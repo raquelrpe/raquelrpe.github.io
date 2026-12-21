@@ -22,7 +22,7 @@ Try the prototype
 
 ## Challenge
 
-For regular slots players, depositing mid-game meant leaving the game, and only 41% made it back to it. Many of them also played on other sites, so a player who left the game to deposit could easily finish their session elsewhere. The challenge was to let them deposit inside the game itself, without disrupting how they already played. The games came from other providers, so nothing inside them could change: every fix had to sit around the game.
+For regular slots players, depositing mid-game meant leaving the game, and only 41% made it back to it. Many of them also played on other sites, so every trip out of the game was a chance to go elsewhere. The challenge was to keep players in their game when they needed more funds, without disrupting how they already played. The games came from other providers, so nothing inside them could change: every fix had to sit around the game.
 
 ## Solution
 
