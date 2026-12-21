@@ -26,7 +26,7 @@ For regular slots players, depositing mid-game meant leaving the game, and only 
 
 ## Solution
 
-I designed a persistent top bar that keeps the balance, win and loss and the session timer in view, and an in-game menu with Deposit and Withdraw that opens full-screen on mobile and as a side drawer on desktop. Players deposit through the existing deposit screen and carry on playing, without going back to the lobby.
+I designed an in-game menu that opens over the game, so players can deposit and carry on where they left off, and a persistent top bar that keeps their balance in view. On mobile the menu opens full-screen; on desktop, as a side drawer.
 
 ## Impact
 

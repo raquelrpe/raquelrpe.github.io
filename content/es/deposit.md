@@ -26,7 +26,7 @@ Para los jugadores habituales de tragaperras, depositar en mitad del juego signi
 
 ## La solución
 
-Diseñé una barra superior fija que mantiene a la vista el saldo, las ganancias y pérdidas y el tiempo de sesión, y un menú dentro del juego con Depositar y Retirar, que se abre a pantalla completa en móvil y como panel lateral en escritorio. Los jugadores depositan desde la pantalla de depósito existente y siguen jugando, sin volver al lobby.
+Diseñé un menú que se abre sobre el juego, para que los jugadores depositen y sigan donde lo dejaron, y una barra superior fija que mantiene el saldo a la vista. En móvil el menú se abre a pantalla completa; en escritorio, como panel lateral.
 
 ## Impacto
 
