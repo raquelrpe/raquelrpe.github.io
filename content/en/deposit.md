@@ -1,6 +1,6 @@
 # Letting players deposit without leaving the game
 
-Casino players can now deposit mid-game, so more of them get back to their game: up from 41% to 58%.
+Casino players can now deposit mid-game, and the share who get back to their game rose from 41% to 58%.
 
 _Role_
 
@@ -22,7 +22,7 @@ Try the prototype
 
 ## Challenge
 
-For regular slots players, depositing mid-game meant leaving the game, and only 41% made it back to it. Many of them also played on other sites, so every trip out of the game was a chance to go elsewhere. The challenge was to keep players in their game when they needed more funds. The games loaded in an iframe from other providers, so nothing inside them could be changed: every fix had to sit around the game.
+For regular slots players, depositing mid-game meant leaving the game, and only 41% made it back to it. Many of them also played on other sites, so every trip out of the game was a chance to go elsewhere. The challenge was to keep players in their game when they needed more funds. The games loaded in an iframe from other providers, so nothing inside them could be changed, and every fix had to sit around the game.
 
 ## Solution
 
@@ -40,7 +40,7 @@ Time to deposit, down from 28s
 
 ## Starting point
 
-Internal data showed a problem: a deposit took 28 seconds, and only 41% of players got back to their game afterwards. The Head of Gaming flagged it, as competitors already let players deposit without leaving the game.
+Internal data showed that a deposit took 28 seconds, and only 41% of players got back to their game afterwards. The Head of Gaming flagged it, as competitors already let players deposit without leaving the game.
 
 The solution had to:
 
@@ -50,7 +50,7 @@ Offer the same payment methods as the rest of the site
 
 Return players to the exact point they left, even mid-bonus round
 
-_Before: players could see their credit in the game, but the only way to add more was to leave it._
+_Before the redesign, players could see their credit in the game, but the only way to add more was to leave it._
 
 ## Who I designed for
 
@@ -172,7 +172,7 @@ _Frustrated_
 
 ## Competitor analysis
 
-I compared how UK operators handle deposits during play, on mobile web and desktop: can a player deposit without leaving the game, and how many taps does it take?
+I compared how UK operators handle deposits during play, on mobile web and desktop. Can a player deposit without leaving the game, and how many taps does it take?
 
 #### Paddy Power
 
@@ -277,7 +277,7 @@ When developer time allows, redesign the deposit screen so it feels part of the 
 
 ## What I learned
 
-I had only designed for horse racing before, so I had to learn a new audience quickly. Gaming moves at a completely different pace: a race bet can take minutes to settle, while a game round is over in seconds and the next one starts straight away. It taught me not to assume one product’s customers behave like another’s, even within the same company.
+I had only designed for horse racing before, so I had to learn a new audience quickly. Gaming moves at a completely different pace. A race bet can take minutes to settle, while a game round is over in seconds and the next one starts straight away. It taught me not to assume one product’s customers behave like another’s, even within the same company.
 
 ## What I’d do differently
 

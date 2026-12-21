@@ -22,7 +22,7 @@ Ver el prototipo
 
 ## El reto
 
-Para los jugadores habituales de tragaperras, depositar en mitad del juego significaba salir de él, y solo el 41% conseguía volver. Muchos también jugaban en otras webs, así que cada vez que salían del juego era una oportunidad para irse a otra. El reto era que siguieran en su juego cuando necesitaban más saldo. Los juegos se cargaban en un iframe de otros proveedores, así que no se podía cambiar nada dentro de ellos: cada solución tenía que ir en torno al juego.
+Para los jugadores habituales de tragaperras, depositar en mitad del juego significaba salir de él, y solo el 41% conseguía volver. Muchos también jugaban en otras webs, así que cada vez que salían del juego era una oportunidad para irse a otra. El reto era que siguieran en su juego cuando necesitaban más saldo. Los juegos se cargaban en un iframe de otros proveedores, así que no se podía cambiar nada dentro de ellos y cada solución tenía que ir en torno al juego.
 
 ## La solución
 
@@ -40,7 +40,7 @@ Tiempo para depositar, frente a 28 s antes
 
 ## Punto de partida
 
-Los datos internos mostraban un problema: un depósito tardaba 28 segundos y solo el 41% de los jugadores volvía después al juego. El Head of Gaming lo señaló, ya que la competencia ya permitía depositar sin salir del juego.
+Los datos internos mostraban que un depósito tardaba 28 segundos y que solo el 41% de los jugadores volvía después al juego. La dirección de Casino lo señaló, porque la competencia ya permitía depositar sin salir del juego.
 
 La solución tenía que:
 
@@ -50,7 +50,7 @@ Ofrecer los mismos métodos de pago que el resto de la web
 
 Devolver al jugador al punto exacto en el que lo dejó, incluso en mitad de una ronda de bonificación
 
-_Antes: los jugadores veían su crédito dentro del juego, pero para recargar tenían que salir._
+_Antes del rediseño, los jugadores veían su crédito dentro del juego, pero para recargar tenían que salir._
 
 ## Para quién diseñé
 
@@ -172,7 +172,7 @@ _Frustrado_
 
 ## Análisis de la competencia
 
-Comparé cómo gestionan los operadores británicos los depósitos durante el juego, en web móvil y escritorio: ¿se puede depositar sin salir del juego? ¿Cuántos toques hacen falta?
+Comparé cómo gestionan los operadores británicos los depósitos durante el juego, en web móvil y escritorio. ¿Se puede depositar sin salir del juego? ¿Cuántos toques hacen falta?
 
 #### Paddy Power
 
@@ -210,7 +210,7 @@ _Wireframe: el botón de añadir fondos (depositar) de la barra superior se quit
 
 **Depositar desde el menú**
 
-Mi wireframe tenía el depósito en la barra superior además de en el menú, a un toque, como en William Hill y Bet365. El Head of Gaming quería que los jugadores descubrieran también otros juegos, así que dejamos el depósito solo en el menú, junto a las sugerencias de juegos.
+Mi wireframe tenía el depósito en la barra superior además de en el menú, a un toque, como en William Hill y Bet365. La dirección de Casino quería que los jugadores descubrieran también otros juegos, así que dejamos el depósito solo en el menú, junto a las sugerencias de juegos.
 
 **El saldo, siempre a la vista**
 
@@ -277,11 +277,11 @@ Cuando haya tiempo de desarrollo, rediseñar la pantalla de depósito para que f
 
 ## Qué aprendí
 
-Hasta entonces solo había diseñado para hípica, así que tuve que conocer rápido a un público nuevo. El casino va a un ritmo completamente distinto: una apuesta a una carrera puede tardar minutos en resolverse, mientras que una ronda de juego dura segundos y la siguiente empieza enseguida. Aprendí a no dar por hecho que los clientes de un producto se comportan como los de otro, ni siquiera dentro de la misma empresa.
+Hasta entonces solo había diseñado para hípica, así que tuve que conocer rápido a un público nuevo. El casino va a un ritmo completamente distinto. Una apuesta a una carrera puede tardar minutos en resolverse, mientras que una ronda de juego dura segundos y la siguiente empieza enseguida. Aprendí a no dar por hecho que los clientes de un producto se comportan como los de otro, ni siquiera dentro de la misma empresa.
 
 ## Qué haría diferente
 
-Hablar con clientes que juegan con dinero real requiere la aprobación de Compliance, así que, para avanzar rápido, trabajé con datos internos e investigaciones anteriores. La próxima vez conseguiría esa aprobación al arrancar el proyecto y lanzaría una encuesta a jugadores habituales de slots, para que sus respuestas guíen el diseño desde el primer día.
+Hablar con clientes que juegan con dinero real requiere la aprobación de Compliance, así que, para avanzar rápido, trabajé con datos internos e investigaciones anteriores. La próxima vez conseguiría esa aprobación al arrancar el proyecto y lanzaría una encuesta a jugadores habituales de tragaperras, para que sus respuestas guíen el diseño desde el primer día.
 
 ## ¿Hablamos de este proyecto?
 
