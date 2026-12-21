@@ -58,7 +58,7 @@ I started by building a picture of who these players were. Loyal regulars who de
 
 ### The regular player
 
-Plays most days, makes small deposits to keep a bonus round going, and also plays on other sites.
+Plays several times a week, makes small deposits to keep a bonus round going, and also plays on other sites.
 
 _Based on Google Analytics data and monthly UX surveys_
 

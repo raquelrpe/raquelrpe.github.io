@@ -58,7 +58,7 @@ Empecé por entender quiénes eran estos jugadores. Me centré en los jugadores 
 
 ### El jugador habitual
 
-Juega casi todos los días, hace depósitos pequeños para mantener una ronda de bonificación y también juega en otras webs.
+Juega varias veces por semana, hace depósitos pequeños para mantener una ronda de bonificación y también juega en otras webs.
 
 _Basado en datos de Google Analytics y encuestas UX mensuales_
 
