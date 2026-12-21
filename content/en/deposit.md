@@ -80,7 +80,7 @@ What gets in their way:
 
 ## Journey audit
 
-To see where the session broke, I followed the regular player through every step, from deciding to deposit to getting back into the game. Their mood dropped at each step, and by the end the game had reset.
+To see where the session broke, I followed the regular player through every step, from deciding to deposit to getting back into the game. Their mood dropped as soon as they left the game, lifted briefly once they’d deposited, then fell again when they had to find a game that had reset.
 
 Stage
 

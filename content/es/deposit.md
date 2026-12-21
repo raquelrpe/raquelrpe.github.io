@@ -80,7 +80,7 @@ Qué se lo pone difícil:
 
 ## Auditoría del customer journey
 
-Para ver dónde se rompía la sesión, seguí al jugador habitual paso a paso, desde que decide depositar hasta que vuelve al juego. Su estado de ánimo empeoraba en cada paso y, al final, el juego se había reiniciado.
+Para ver dónde se rompía la sesión, seguí al jugador habitual paso a paso, desde que decide depositar hasta que vuelve al juego. Su estado de ánimo empeoraba en cuanto salía del juego, mejoraba un poco al depositar y volvía a caer al tener que buscar un juego que se había reiniciado.
 
 Etapa
 
