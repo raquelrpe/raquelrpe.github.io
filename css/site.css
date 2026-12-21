@@ -761,3 +761,14 @@ figcaption { margin: 0; }
 .jl-group.out .journey-list li { background: transparent; outline: 1px dashed #8c8c8c; outline-offset: -1px; }
 .jl-group.out .jl-t { color: var(--text-secondary); }
 @media (max-width: 419px) { .jl-group .journey-list li { grid-template-columns: 24px 1fr; } }
+
+/* Journey map (21 Dec 2026): inside / outside the game on the stage headers */
+.zone-row { display: flex; gap: var(--space-8); width: 100%; }
+.zone-row > span { flex: 0 0 auto; padding: 0 var(--space-12); font-size: 14px; line-height: 20px; font-weight: 500; }
+.zone-row > span { min-width: 0; white-space: nowrap; overflow: visible; }
+.zone-row .z0 { flex: 0 1 128px; }
+.zone-row .z1 { flex: 0 1 176px; color: var(--text-primary); }
+.zone-row .z2, .zone-row .z3 { flex: 0 1 176px; color: var(--text-tertiary); }
+.journey-map .stage-in { background: #e9ecf0; box-shadow: none !important; }
+.journey-map .stage-out { background: transparent; box-shadow: none !important; outline: 1px dashed #8c8c8c; outline-offset: -1px; }
+@media (max-width: 1099px) { .zone-row { width: max-content; } .zone-row > span[class] { flex-shrink: 0; } }
