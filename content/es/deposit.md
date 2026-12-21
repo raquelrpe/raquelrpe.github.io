@@ -236,7 +236,7 @@ La barra superior y el menú del juego se lanzaron en web móvil y escritorio. C
 
 **Recorrido nuevo**
 
-4 pasos, todos dentro del juego
+4 pasos, todos dentro del juego, con el depósito a 2 toques
 
 1. Jugar
 2. Abrir el menú del juego

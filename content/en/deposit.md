@@ -236,7 +236,7 @@ The top bar and in-game menu went live on mobile web and desktop. With limited d
 
 **New journey**
 
-4 steps, all inside the game
+4 steps, all inside the game, with deposit 2 taps away
 
 1. Play the game
 2. Open the in-game menu
