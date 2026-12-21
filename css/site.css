@@ -767,7 +767,7 @@ figcaption { margin: 0; }
 .zone-row > span { flex: 0 0 auto; padding: 0 var(--space-12); font-size: 14px; line-height: 20px; font-weight: 500; }
 .zone-row > span { min-width: 0; white-space: nowrap; overflow: visible; }
 .zone-row .z0 { flex: 0 1 128px; }
-.zone-row .z1 { flex: 0 1 176px; color: var(--text-primary); }
+.zone-row .z1, .zone-row .z1b { flex: 0 1 176px; color: var(--text-primary); }
 .zone-row .z2, .zone-row .z3 { flex: 0 1 176px; color: var(--text-tertiary); }
 .journey-map .stage-in { background: #e9ecf0; box-shadow: none !important; }
 .journey-map .stage-out { background: transparent; box-shadow: none !important; outline: 1px dashed #8c8c8c; outline-offset: -1px; }

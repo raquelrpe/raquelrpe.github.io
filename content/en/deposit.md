@@ -226,22 +226,22 @@ The top bar and in-game menu went live on mobile web and desktop. With limited d
 
 **Old journey**
 
-5 steps, 4 of them outside the game
+5 steps, 3 of them outside the game
 
-1. Game
-2. Exit game
-3. Find deposit
-4. Deposit
-5. Find game
+1. Play the game
+2. Exit the game
+3. Find the deposit page (outside the game)
+4. Deposit (outside the game)
+5. Find the game again (outside the game)
 
 **New journey**
 
 4 steps, all inside the game
 
-1. Game
-2. In-game menu
+1. Play the game
+2. Open the in-game menu
 3. Deposit
-4. Back in game
+4. Carry on playing
 
 **A persistent top bar**
 

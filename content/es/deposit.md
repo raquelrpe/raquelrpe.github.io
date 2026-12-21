@@ -226,22 +226,22 @@ La barra superior y el menú del juego se lanzaron en web móvil y escritorio. C
 
 **Recorrido antiguo**
 
-5 pasos, 4 de ellos fuera del juego
+5 pasos, 3 de ellos fuera del juego
 
-1. Juego
-2. Salir
-3. Buscar depósito
-4. Depositar
-5. Buscar juego
+1. Jugar
+2. Salir del juego
+3. Buscar la página de depósito (fuera del juego)
+4. Depositar (fuera del juego)
+5. Volver a buscar el juego (fuera del juego)
 
 **Recorrido nuevo**
 
 4 pasos, todos dentro del juego
 
-1. Juego
-2. Menú del juego
+1. Jugar
+2. Abrir el menú del juego
 3. Depositar
-4. De vuelta al juego
+4. Seguir jugando
 
 **Una barra superior fija**
 
