@@ -732,3 +732,22 @@ figcaption { margin: 0; }
 }
 /* Journey comparison (21 Dec 2026): an arrow always stays with the step after it */
 .flow-pair { display: inline-flex; align-items: center; gap: var(--space-4); }
+
+/* ---- Journey comparison (21 Dec 2026): numbered steps; steps outside the game are dashed and labelled ---- */
+.journey-compare { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--grid-gutter); width: 100%; }
+.journey-card { display: grid; align-content: start; gap: var(--space-12); padding: var(--space-32); border-radius: var(--radius-card); }
+.journey-card .card-title { margin: 0; }
+.journey-card > .body { margin: 0; color: var(--text-secondary); }
+.journey-list { list-style: none; margin: var(--space-12) 0 0; padding: 0; display: grid; gap: var(--space-8); }
+.journey-list li { display: grid; grid-template-columns: 24px 1fr auto; align-items: center; gap: var(--space-12); padding: 10px 14px; border-radius: 10px; background: #fff; }
+.journey-list li.out { background: transparent; outline: 1px dashed #8c8c8c; outline-offset: -1px; }
+.jl-n { font-size: 14px; line-height: 20px; color: var(--text-tertiary); font-variant-numeric: tabular-nums; }
+.jl-t { font-size: 16px; line-height: 24px; color: var(--text-primary); }
+.jl-where { font-size: 14px; line-height: 20px; color: var(--text-tertiary); text-align: right; }
+@media (max-width: 899px) { .journey-compare { grid-template-columns: 1fr; gap: var(--space-16); } }
+@media (max-width: 599px) { .journey-card { padding: var(--space-20, 20px); } }
+/* Narrow phones: the "outside the game" label drops under the step name instead of squeezing beside it */
+@media (max-width: 419px) {
+  .journey-list li { grid-template-columns: 24px 1fr; row-gap: 0; }
+  .jl-where { grid-column: 2; text-align: left; }
+}

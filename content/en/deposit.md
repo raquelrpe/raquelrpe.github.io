@@ -226,44 +226,22 @@ The top bar and in-game menu went live on mobile web and desktop. With limited d
 
 **Old journey**
 
-Players leave the game to deposit and lose their place.
+5 steps, 4 of them outside the game
 
-_Game_
-
-_→_
-
-_Exit game_
-
-_→_
-
-_Find deposit_
-
-_→_
-
-_Deposit_
-
-_→_
-
-_Find game_
-
+1. Game
+2. Exit game (outside the game)
+3. Find deposit (outside the game)
+4. Deposit (outside the game)
+5. Find game (outside the game)
 
 **New journey**
 
-Players deposit without leaving the game.
+4 steps, all inside the game
 
-_Game_
-
-_→_
-
-_In-game menu_
-
-_→_
-
-_Deposit_
-
-_→_
-
-_Back in game_
+1. Game
+2. In-game menu
+3. Deposit
+4. Back in game
 
 **The full journey**
 

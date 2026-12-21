@@ -226,44 +226,22 @@ La barra superior y el menú del juego se lanzaron en web móvil y escritorio. C
 
 **Recorrido antiguo**
 
-Los jugadores salen del juego para depositar y pierden el punto en el que estaban.
+5 pasos, 4 de ellos fuera del juego
 
-_Juego_
-
-_→_
-
-_Salir_
-
-_→_
-
-_Buscar depósito_
-
-_→_
-
-_Depositar_
-
-_→_
-
-_Buscar juego_
-
+1. Juego
+2. Salir (fuera del juego)
+3. Buscar depósito (fuera del juego)
+4. Depositar (fuera del juego)
+5. Buscar juego (fuera del juego)
 
 **Recorrido nuevo**
 
-Los jugadores depositan sin salir del juego.
+4 pasos, todos dentro del juego
 
-_Juego_
-
-_→_
-
-_Menú del juego_
-
-_→_
-
-_Depositar_
-
-_→_
-
-_De vuelta al juego_
+1. Juego
+2. Menú del juego
+3. Depositar
+4. De vuelta al juego
 
 **El recorrido completo**
 
