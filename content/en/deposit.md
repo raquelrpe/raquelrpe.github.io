@@ -206,7 +206,7 @@ Design and development ran in the same sprint, so there was little time for rese
 
 _Sketch_
 
-_Wireframe: the Deposit button in the top bar was later removed_
+_Wireframe: the add funds (deposit) button in the top bar was later removed_
 
 **Deposit in the menu**
 

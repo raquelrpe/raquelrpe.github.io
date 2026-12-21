@@ -206,7 +206,7 @@ Diseño y desarrollo iban en el mismo sprint, así que había poco margen para i
 
 _Boceto_
 
-_Wireframe: el botón de depósito de la barra superior se quitó después_
+_Wireframe: el botón de añadir fondos (depositar) de la barra superior se quitó después_
 
 **Depositar desde el menú**
 
