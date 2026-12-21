@@ -243,20 +243,19 @@ The top bar and in-game menu went live on mobile web and desktop. With limited d
 3. Deposit
 4. Back in game
 
-**The full journey**
-
-Open the menu, deposit and carry straight on playing, without leaving the game.
-
-Try the prototype
-
 **A persistent top bar**
 
 Balance, win and loss and the session timer stay in view above the game, so players always see where they stand.
 
 **An in-game menu**
 
-One tap opens a full-screen menu on mobile, or a drawer on the right on desktop. It shows the balance with Deposit and Withdraw, plus recently played and top games, so players never go back to the lobby.
+One tap opens a full-screen menu on mobile, or a drawer on the right on desktop. It shows the balance with Deposit and Withdraw, plus recently played and top games, so players don’t need to go back to the lobby.
 
+**The full journey**
+
+Open the menu, deposit and carry straight on playing, without leaving the game.
+
+Try the prototype
 
 ## Results
 

@@ -243,12 +243,6 @@ La barra superior y el menú del juego se lanzaron en web móvil y escritorio. C
 3. Depositar
 4. De vuelta al juego
 
-**El recorrido completo**
-
-Abrir el menú, depositar y seguir jugando, sin salir del juego.
-
-Ver el prototipo
-
 **Una barra superior fija**
 
 El saldo, las ganancias y pérdidas y el tiempo de sesión quedan a la vista sobre el juego, para que el jugador sepa siempre cómo va.
@@ -257,6 +251,11 @@ El saldo, las ganancias y pérdidas y el tiempo de sesión quedan a la vista sob
 
 Con un toque se abre un menú a pantalla completa en móvil, o un panel a la derecha en escritorio. Muestra el saldo con Depositar y Retirar, además de los juegos recientes y los más populares, para que nadie tenga que volver al lobby.
 
+**El recorrido completo**
+
+Abrir el menú, depositar y seguir jugando, sin salir del juego.
+
+Ver el prototipo
 
 ## Resultados
 
