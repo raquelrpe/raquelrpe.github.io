@@ -229,10 +229,10 @@ The top bar and in-game menu went live on mobile web and desktop. With limited d
 5 steps, 4 of them outside the game
 
 1. Game
-2. Exit game (outside the game)
-3. Find deposit (outside the game)
-4. Deposit (outside the game)
-5. Find game (outside the game)
+2. Exit game
+3. Find deposit
+4. Deposit
+5. Find game
 
 **New journey**
 

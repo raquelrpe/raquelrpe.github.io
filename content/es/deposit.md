@@ -229,10 +229,10 @@ La barra superior y el menú del juego se lanzaron en web móvil y escritorio. C
 5 pasos, 4 de ellos fuera del juego
 
 1. Juego
-2. Salir (fuera del juego)
-3. Buscar depósito (fuera del juego)
-4. Depositar (fuera del juego)
-5. Buscar juego (fuera del juego)
+2. Salir
+3. Buscar depósito
+4. Depositar
+5. Buscar juego
 
 **Recorrido nuevo**
 

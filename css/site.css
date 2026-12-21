@@ -751,3 +751,13 @@ figcaption { margin: 0; }
   .journey-list li { grid-template-columns: 24px 1fr; row-gap: 0; }
   .jl-where { grid-column: 2; text-align: left; }
 }
+/* Journey comparison, option D (21 Dec 2026): the game as a shaded box; steps outside it sit below, dashed */
+.jl-group { margin-top: var(--space-12); }
+.jl-group.in { background: #e9ecf0; border-radius: 14px; padding: var(--space-12); }
+.jl-label { margin: 0; font-size: 14px; line-height: 20px; font-weight: 500; color: var(--text-primary); }
+.jl-group.out .jl-label { color: var(--text-tertiary); }
+.jl-group .journey-list { margin-top: var(--space-8); }
+.jl-group .journey-list li { grid-template-columns: 24px 1fr; background: #fff; outline: none; }
+.jl-group.out .journey-list li { background: transparent; outline: 1px dashed #8c8c8c; outline-offset: -1px; }
+.jl-group.out .jl-t { color: var(--text-secondary); }
+@media (max-width: 419px) { .jl-group .journey-list li { grid-template-columns: 24px 1fr; } }
