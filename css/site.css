@@ -717,3 +717,6 @@ figcaption { margin: 0; }
 ::selection { background: #cfe0ff; color: var(--text-primary); }
 .site-footer ::selection, .bg-inverse ::selection, .btn ::selection, .seg-btn[aria-pressed="true"] ::selection,
 .site-footer::selection, .btn::selection, .seg-btn[aria-pressed="true"]::selection { background: #ffffff; color: var(--text-primary); }
+/* Competitor screenshots (21 Dec 2026): all three images fill their column the same way at every width */
+.car-slide > .media { align-self: stretch; width: 100%; max-width: none; }
+.car-slide > .media img { width: 100%; height: auto; }
