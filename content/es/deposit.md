@@ -40,7 +40,7 @@ Tiempo para depositar, frente a 28 s antes
 
 ## Punto de partida
 
-El proyecto empezó cuando el Head of Gaming compartió datos internos y señaló que la competencia permitía depositar sin salir del juego. En nuestra web, depositar obligaba a salir: un depósito tardaba 28 segundos y solo el 41% de los jugadores volvía después al juego.
+Los datos internos mostraban un problema: un depósito tardaba 28 segundos y solo el 41% de los jugadores volvía después al juego. El Head of Gaming lo señaló, ya que la competencia ya permitía depositar sin salir del juego.
 
 Qué tenía que cumplir la solución
 
@@ -56,7 +56,7 @@ _Antes: los jugadores veían su crédito dentro del juego, pero para recargar te
 
 ## Para quién diseñé
 
-Me centré en los jugadores habituales y fieles que depositaban durante el juego.
+Empecé por entender quiénes eran estos jugadores. Me centré en los jugadores habituales y fieles que depositaban durante el juego.
 
 ### El jugador habitual
 
@@ -202,7 +202,7 @@ Depósito en la cabecera de la web
 
 ## Proceso de diseño
 
-Empecé en papel con tres imprescindibles: depositar, salir y sugerencias de otros juegos. Los juegos se cargaban en un iframe de otros proveedores, así que no se podía cambiar nada dentro de ellos. Todo tenía que ir en torno al juego, en web móvil y escritorio.
+Empecé en papel con tres imprescindibles para el menú: depositar, salir y sugerencias de otros juegos. Todo tenía que ir en torno al juego, en web móvil y escritorio.
 
 Diseño y desarrollo iban en el mismo sprint, así que había poco margen para investigar. Me apoyé en datos internos y en mi experiencia, y fui validando las ideas con front-end sobre la marcha, para que todo lo que diseñaba se pudiera construir en el tiempo que teníamos.
 

@@ -40,7 +40,7 @@ Time to deposit, down from 28s
 
 ## Starting point
 
-The project started when the Head of Gaming shared internal data and pointed out that competitors let players deposit without leaving the game. On our site, depositing meant leaving it: a deposit took 28 seconds, and only 41% of players got back to their game afterwards.
+Internal data showed a problem: a deposit took 28 seconds, and only 41% of players got back to their game afterwards. The Head of Gaming flagged it, as competitors already let players deposit without leaving the game.
 
 What the solution had to do
 
@@ -56,7 +56,7 @@ _Before: players could see their credit in the game, but the only way to add mor
 
 ## Who I designed for
 
-Loyal regulars who deposited during play were the focus.
+I started by building a picture of who these players were. Loyal regulars who deposited during play were the focus.
 
 ### The regular player
 
@@ -202,7 +202,7 @@ Deposit in the site header
 
 ## Design process
 
-I started on paper with three must-haves: deposit, exit and suggestions for other games. The games loaded in an iframe from other providers, so nothing inside them could be changed. Everything had to sit around the game, on mobile web and desktop.
+I started on paper with three must-haves for the menu: deposit, exit and suggestions for other games. Everything had to sit around the game, on mobile web and desktop.
 
 Design and development ran in the same sprint, so there was little time for research. I relied on internal data and my own experience, and checked ideas with the front-end developers as I went, so everything I designed could be built in the time we had.
 
