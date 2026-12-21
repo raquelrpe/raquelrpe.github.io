@@ -807,3 +807,7 @@ h3.card-title { margin: 0; }
 .ba-before { font-size: 40px; line-height: 48px; font-weight: 500; color: var(--text-tertiary); }
 .ba-arrow { font-size: 32px; line-height: 40px; color: var(--text-tertiary); }
 @media (max-width: 1099px) { .ba-before { font-size: 32px; line-height: 40px; } .ba-arrow { font-size: 28px; } }
+
+/* Starting point: caption sits inside the grey card, like Design process */
+#starting-point > figure, #punto-de-partida > figure { background:var(--background-card); border-radius:var(--radius-card); overflow:clip; --gap:0; }
+#starting-point > figure > figcaption, #punto-de-partida > figure > figcaption { padding:0 var(--space-24) var(--space-24); box-sizing:border-box; }
