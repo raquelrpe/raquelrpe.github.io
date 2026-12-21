@@ -40,7 +40,7 @@ Tiempo para depositar, frente a 28 s antes
 
 ## Punto de partida
 
-Los datos internos mostraban que un depósito tardaba 28 segundos y que solo el 41% de los jugadores volvía después al juego. La dirección de Casino lo señaló, porque la competencia ya permitía depositar sin salir del juego.
+Los datos internos mostraban que un depósito tardaba 28 segundos y que solo el 41% de los jugadores volvía después al juego. El director de Casino lo señaló, porque la competencia ya permitía depositar sin salir del juego.
 
 La solución tenía que:
 
@@ -210,7 +210,7 @@ _Wireframe: el botón de añadir fondos (depositar) de la barra superior se quit
 
 **Depositar desde el menú**
 
-Mi wireframe tenía el depósito en la barra superior además de en el menú, a un toque, como en William Hill y Bet365. La dirección de Casino quería que los jugadores descubrieran también otros juegos, así que dejamos el depósito solo en el menú, junto a las sugerencias de juegos.
+Mi wireframe tenía el depósito en la barra superior además de en el menú, a un toque, como en William Hill y Bet365. El director de Casino quería que los jugadores descubrieran también otros juegos, así que dejamos el depósito solo en el menú, junto a las sugerencias de juegos.
 
 **El saldo, siempre a la vista**
 
