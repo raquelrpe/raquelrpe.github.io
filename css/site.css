@@ -772,3 +772,19 @@ figcaption { margin: 0; }
 .journey-map .stage-in { background: #e9ecf0; box-shadow: none !important; }
 .journey-map .stage-out { background: transparent; box-shadow: none !important; outline: 1px dashed #8c8c8c; outline-offset: -1px; }
 @media (max-width: 1099px) { .zone-row { width: max-content; } .zone-row > span[class] { flex-shrink: 0; } }
+
+/* Design process sketch + wireframe (21 Dec 2026): both pictures share one height at every width,
+   so the captions line up. Each figure's share of the row follows its picture's proportions. */
+@media (min-width: 600px) {
+  #design-process .device-panel > .row.cols-2, #proceso-de-diseno .device-panel > .row.cols-2 { flex-wrap: nowrap; align-items: flex-start; }
+  #design-process .device-panel > .row.cols-2 > figure, #proceso-de-diseno .device-panel > .row.cols-2 > figure { min-width: 0; max-width: none; width: auto; align-items: stretch; }
+  #design-process #view-2-m .row > figure:first-child, #proceso-de-diseno #view-2-m .row > figure:first-child { flex: 1043 1 0 !important; }
+  #design-process #view-2-m .row > figure:last-child, #proceso-de-diseno #view-2-m .row > figure:last-child { flex: 845 1 0 !important; }
+  #design-process #view-2-d .row > figure:first-child, #proceso-de-diseno #view-2-d .row > figure:first-child { flex: 1027 1 0 !important; }
+  #design-process #view-2-d .row > figure:last-child, #proceso-de-diseno #view-2-d .row > figure:last-child { flex: 814 1 0 !important; }
+  #design-process .device-panel figure .media, #proceso-de-diseno .device-panel figure .media { width: 100%; max-width: none; }
+  #design-process .device-panel figure img, #proceso-de-diseno .device-panel figure img { width: 100%; height: auto; display: block; }
+  #design-process .device-panel figcaption, #proceso-de-diseno .device-panel figcaption { width: 100% !important; text-align: left; }
+}
+#design-process .device-panel figure, #proceso-de-diseno .device-panel figure { --gap: var(--space-12) !important; gap: var(--space-12) !important; }
+#design-process .device-panel figure .media, #proceso-de-diseno .device-panel figure .media { margin: 0; }
