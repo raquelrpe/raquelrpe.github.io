@@ -711,3 +711,9 @@ figcaption { margin: 0; }
 .req-intro { font-weight: 500; }
 .req-list { margin-top: var(--space-4, 4px); }
 .req-list li { font-size: 18px; line-height: 28px; }
+
+/* ---- Text selection (21 Dec 2026): readable highlight everywhere ----
+   Light areas: dark text on a pale blue highlight. Dark areas (footer, dark buttons, selected switch): dark text on white. */
+::selection { background: #cfe0ff; color: var(--text-primary); }
+.site-footer ::selection, .bg-inverse ::selection, .btn ::selection, .seg-btn[aria-pressed="true"] ::selection,
+.site-footer::selection, .btn::selection, .seg-btn[aria-pressed="true"]::selection { background: #ffffff; color: var(--text-primary); }

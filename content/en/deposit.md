@@ -48,9 +48,7 @@ Work inside any game, on desktop and mobile
 
 Offer the same payment methods as the rest of the site
 
-Bring the game and any bonus round back exactly where the player left off
-
-Apply responsible gambling controls to every deposit (limits, cooling-off, a confirmation step)
+Return players to the exact point they left, even mid-bonus round
 
 _Before: players could see their credit in the game, but the only way to add more was to leave it._
 

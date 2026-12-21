@@ -48,9 +48,7 @@ Funcionar dentro de cualquier juego, en escritorio y móvil
 
 Ofrecer los mismos métodos de pago que el resto de la web
 
-Devolver el juego, y cualquier ronda de bonificación, justo donde el jugador lo dejó
-
-Aplicar los controles de juego responsable a cada depósito (límites, autoexclusión temporal y un paso de confirmación)
+Devolver al jugador al punto exacto en el que lo dejó, incluso en mitad de una ronda de bonificación
 
 _Antes: los jugadores veían su crédito dentro del juego, pero para recargar tenían que salir._
 
