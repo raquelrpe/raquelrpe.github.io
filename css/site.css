@@ -813,11 +813,10 @@ h3.card-title { margin: 0; }
 #starting-point > figure > figcaption, #punto-de-partida > figure > figcaption { padding:0 var(--space-24) var(--space-24); box-sizing:border-box; }
 
 /* Stayers Starting point (22 Dec 2026): problem and goal side by side; the two questions as cards, the shipped one outlined */
-.sp-stats { display: grid; grid-template-columns: repeat(2, minmax(0, 344px)); column-gap: var(--grid-gutter); row-gap: var(--space-32); }
 .sp-q { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--grid-gutter); width: 100%; }
 .sp-q-card { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-12); padding: var(--space-24); border-radius: var(--radius-card); background: var(--background-card); border: 1px solid transparent; }
 .sp-q-card.is-shipped { background: var(--background-page); border-color: var(--text-primary); }
 .sp-q-card .card-title { margin: 0; }
 .sp-tag { font-size: 14px; line-height: 20px; padding: 2px 12px; border-radius: var(--radius-full); background: var(--background-page); color: var(--text-tertiary); border: 1px solid var(--stroke-default); }
 .sp-tag.on { background: var(--text-primary); color: #fff; border-color: var(--text-primary); }
-@media (max-width: 599px) { .sp-stats, .sp-q { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 599px) { .sp-q { grid-template-columns: minmax(0, 1fr); } }

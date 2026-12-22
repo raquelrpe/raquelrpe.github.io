@@ -48,13 +48,7 @@ Of opted-in customers contacted Customer Care to check their bets
 
 Average, January–March 2024
 
-+10%
-
-More customers opted in and qualifying
-
-Goal set by stakeholders
-
-Stakeholders asked us to improve the journey, which gave us two questions:
+Stakeholders asked us to improve the journey, with a goal of 10% more customers opted in and qualifying. That gave us two questions:
 
 _Didn’t ship_ · **How might we get eligible customers to join?**
 

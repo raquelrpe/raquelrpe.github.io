@@ -48,13 +48,7 @@ De los clientes inscritos contactaron con Atención al Cliente para comprobar su
 
 Media de enero a marzo de 2024
 
-+10%
-
-Más clientes inscritos que cumplen los requisitos
-
-Objetivo de los stakeholders
-
-Los stakeholders nos pidieron mejorar el recorrido, y eso nos dejó dos preguntas:
+Los stakeholders nos pidieron mejorar el recorrido, con el objetivo de aumentar un 10% los clientes que se inscribían y cumplían los requisitos. Eso nos dejó dos preguntas:
 
 _No se lanzó_ · **¿Cómo podríamos conseguir que se inscribieran los clientes que podían hacerlo?**
 
