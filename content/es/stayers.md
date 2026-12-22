@@ -42,7 +42,7 @@ La longitud de la página de la promoción en web móvil, frente a la original
 
 Para el negocio, Stayers Club funcionaba. Los datos internos de Tote mostraban que los clientes que se inscribían y cumplían los requisitos eran los clientes de hípica que más ingresos generaban por cliente activo. Los stakeholders nos pidieron sacarle más partido, con el objetivo de aumentar un 10% los clientes que se inscribían y cumplían los requisitos. Eso nos dejó dos preguntas:
 
-_Se dejó en segundo plano_ · **¿Cómo podríamos conseguir que se inscribieran los clientes que podían hacerlo?** Por falta de tiempo y por limitaciones de desarrollo.
+_Se dejó en segundo plano_ · **¿Cómo podríamos conseguir que más clientes que cumplían las condiciones se inscribieran?** Por falta de tiempo y por limitaciones de desarrollo.
 
 _Este caso de estudio_ · **¿Cómo podríamos asegurarnos de que quienes se inscriben saben que sus apuestas cuentan?** El **8%** de los clientes inscritos contactaba con Atención al Cliente para comprobar sus apuestas (media de enero a marzo de 2024).
 
