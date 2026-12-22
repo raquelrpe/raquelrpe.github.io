@@ -40,13 +40,11 @@ The length of the promotion page on mobile web, compared with the original
 
 ## Starting point
 
-For the business, Stayers Club worked. Tote’s internal data showed that customers who joined and qualified brought in the most revenue per active customer. But once they’d joined, customers couldn’t easily tell where they stood, and **8%** of them contacted Customer Care to check their bets (average, January–March 2024).
-
-Stakeholders asked us to improve the journey, with a goal of 10% more customers opted in and qualifying. That gave us two questions:
+For the business, Stayers Club worked. Tote’s internal data showed that customers who joined and qualified brought in the most revenue per active customer. Stakeholders asked us to build on that, with a goal of 10% more customers opted in and qualifying. That gave us two questions:
 
 _Deprioritised_ · **How might we get eligible customers to join?** Because of time and development constraints.
 
-_This case study_ · **How might we make sure those who join know their bets count?**
+_This case study_ · **How might we make sure those who join know their bets count?** **8%** of opted-in customers contacted Customer Care to check their bets (average, January–March 2024).
 
 ## Journey audit
 
