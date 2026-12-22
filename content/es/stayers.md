@@ -48,17 +48,17 @@ De los clientes inscritos contactaron con Atención al Cliente para comprobar su
 
 Media de enero a marzo de 2024
 
-Los stakeholders nos pidieron mejorar el recorrido, con el objetivo de aumentar un 10% los clientes que se inscribían y cumplían los requisitos. Eso nos dejó dos preguntas:
++10%
 
-**1.**
+Más clientes inscritos que cumplen los requisitos
 
-**¿Cómo podríamos conseguir que se inscribieran los clientes que podían hacerlo?**
+Objetivo de los stakeholders
 
-**2.**
+Los stakeholders nos pidieron mejorar el recorrido, y eso nos dejó dos preguntas:
 
-**¿Cómo podríamos asegurarnos de que quienes se inscriben saben que sus apuestas cuentan?**
+_No se lanzó_ · **¿Cómo podríamos conseguir que se inscribieran los clientes que podían hacerlo?**
 
-Solo se lanzó el trabajo de la segunda pregunta, así que este caso de estudio se centra en él.
+_Este caso de estudio_ · **¿Cómo podríamos asegurarnos de que quienes se inscriben saben que sus apuestas cuentan?**
 
 ## Auditoría del customer journey
 

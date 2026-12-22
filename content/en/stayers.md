@@ -48,17 +48,17 @@ Of opted-in customers contacted Customer Care to check their bets
 
 Average, January–March 2024
 
-Stakeholders asked us to improve the journey, with a goal of 10% more customers opted in and qualifying. That gave us two questions:
++10%
 
-**1.**
+More customers opted in and qualifying
 
-**How might we get eligible customers to join?**
+Goal set by stakeholders
 
-**2.**
+Stakeholders asked us to improve the journey, which gave us two questions:
 
-**How might we make sure those who join know their bets count?**
+_Didn’t ship_ · **How might we get eligible customers to join?**
 
-Only the work for the second question shipped, so that’s what this case study follows.
+_This case study_ · **How might we make sure those who join know their bets count?**
 
 ## Journey audit
 
