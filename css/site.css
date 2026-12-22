@@ -823,3 +823,4 @@ h3.card-title { margin: 0; }
 
 /* A key number inside a sentence: medium weight, same colour as the text */
 .em-num { font-weight: 500; color: var(--text-primary); }
+.sp-q-card .body { margin: 0; }
