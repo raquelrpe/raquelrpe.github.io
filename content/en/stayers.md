@@ -40,7 +40,7 @@ The length of the promotion page on mobile web, compared with the original
 
 ## Starting point
 
-For the business, Stayers Club worked. Tote’s internal data showed that customers who joined and qualified brought in the most revenue per active customer. Stakeholders asked us to build on that, with a goal of 10% more customers opted in and qualifying. That gave us two questions:
+For the business, Stayers Club worked. Tote’s internal data showed that customers who joined and qualified were the racing customers who brought in the most revenue per active customer. Stakeholders asked us to build on that, with a goal of 10% more customers opted in and qualifying. That gave us two questions:
 
 _Deprioritised_ · **How might we get eligible customers to join?** Because of time and development constraints.
 

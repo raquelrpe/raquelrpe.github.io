@@ -40,7 +40,7 @@ La longitud de la página de la promoción en web móvil, frente a la original
 
 ## Punto de partida
 
-Para el negocio, Stayers Club funcionaba. Los datos internos de Tote mostraban que los clientes que se inscribían y cumplían los requisitos eran los que más ingresos generaban por cliente activo. Los stakeholders nos pidieron sacarle más partido, con el objetivo de aumentar un 10% los clientes que se inscribían y cumplían los requisitos. Eso nos dejó dos preguntas:
+Para el negocio, Stayers Club funcionaba. Los datos internos de Tote mostraban que los clientes que se inscribían y cumplían los requisitos eran los clientes de hípica que más ingresos generaban por cliente activo. Los stakeholders nos pidieron sacarle más partido, con el objetivo de aumentar un 10% los clientes que se inscribían y cumplían los requisitos. Eso nos dejó dos preguntas:
 
 _Se dejó en segundo plano_ · **¿Cómo podríamos conseguir que se inscribieran los clientes que podían hacerlo?** Por falta de tiempo y por limitaciones de desarrollo.
 
