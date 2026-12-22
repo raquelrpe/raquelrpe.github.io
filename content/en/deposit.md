@@ -40,7 +40,7 @@ Time to deposit, down from 28s
 
 ## Starting point
 
-Players could see their credit inside the game, but to add funds they had to leave it. Internal data showed that a deposit took 28 seconds, and only 41% of players got back to their game afterwards. The Head of Gaming flagged it, as competitors already let players deposit without leaving the game.
+Players could see their credit inside the game, but to add funds they had to leave it. Internal data showed that a deposit took 28 seconds, and only 41% of players got back to their game afterwards. The Head of Gaming flagged this as a problem, as competitors already let players deposit without leaving the game.
 
 The solution had to:
 
