@@ -50,7 +50,7 @@ Average, January–March 2024
 
 Stakeholders asked us to improve the journey, with a goal of 10% more customers opted in and qualifying. That gave us two questions:
 
-_Didn’t ship_ · **How might we get eligible customers to join?**
+_Deprioritised_ · **How might we get eligible customers to join?** Because of time and development constraints.
 
 _This case study_ · **How might we make sure those who join know their bets count?**
 

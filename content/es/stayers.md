@@ -50,7 +50,7 @@ Media de enero a marzo de 2024
 
 Los stakeholders nos pidieron mejorar el recorrido, con el objetivo de aumentar un 10% los clientes que se inscribían y cumplían los requisitos. Eso nos dejó dos preguntas:
 
-_No se lanzó_ · **¿Cómo podríamos conseguir que se inscribieran los clientes que podían hacerlo?**
+_Se dejó en segundo plano_ · **¿Cómo podríamos conseguir que se inscribieran los clientes que podían hacerlo?** Por falta de tiempo y por limitaciones de desarrollo.
 
 _Este caso de estudio_ · **¿Cómo podríamos asegurarnos de que quienes se inscriben saben que sus apuestas cuentan?**
 
