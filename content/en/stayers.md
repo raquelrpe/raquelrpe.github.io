@@ -134,7 +134,7 @@ The changes shipped, but there wasn’t time to re-test them before handover.
 
 **Progress that’s always visible**
 
-Progress now sits where customers place their bets. A tracker at the top of the betslip shows how many qualifying bets they’ve placed and how many days are left, and a Stayers Club tick next to Place Bet shows whether the bet will count. The same tick appears on the bet receipt and in Open bets.
+Progress sits where customers place their bets. A tracker at the top of the betslip shows how many qualifying bets they’ve placed and how many days are left, and a Stayers Club tick next to Place Bet shows whether the bet will count. The same tick appears on the bet receipt and in Open bets.
 
 I wanted customers to feel confident about their bets, not pressured into placing extra ones.
 
@@ -142,7 +142,7 @@ _Try the prototype_
 
 **One place for the detail**
 
-The promotion page now opens with the three rewards and the steps to earn them, with the terms folded into accordions at the bottom. On mobile web it’s about a third of its original length, so customers get the essentials without scrolling through legal text.
+The redesigned promotion page opens with the three rewards and the steps to earn them, with the terms folded into accordions at the bottom. On mobile web it’s about a third of its original length, so customers get the essentials without scrolling through legal text.
 
 _Try the prototype_
 

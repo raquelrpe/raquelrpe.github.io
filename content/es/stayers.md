@@ -134,7 +134,7 @@ Los cambios se lanzaron, pero no hubo tiempo de volver a testearlos antes de la 
 
 **Progreso siempre visible**
 
-El progreso está ahora donde los clientes apuestan. Un indicador en la parte superior del boleto muestra cuántas apuestas válidas llevan y cuántos días quedan, y un check de Stayers Club junto a «Place Bet» indica si la apuesta contará. El mismo check aparece en el recibo de la apuesta y en «Open bets».
+El progreso está donde los clientes apuestan. Un indicador en la parte superior del boleto muestra cuántas apuestas válidas llevan y cuántos días quedan, y un check de Stayers Club junto a «Place Bet» indica si la apuesta contará. El mismo check aparece en el recibo de la apuesta y en «Open bets».
 
 Quería que los clientes se sintieran seguros con sus apuestas, no presionados para apostar de más.
 
@@ -142,7 +142,7 @@ _Ver el prototipo_
 
 **Toda la información, en un solo sitio**
 
-La página de la promoción empieza ahora con las tres recompensas y los pasos para conseguirlas, y las condiciones van plegadas en acordeones al final. En web móvil mide más o menos un tercio de lo que medía, así que los clientes ven lo esencial sin tener que bajar por todo el texto legal.
+La página de la promoción rediseñada empieza con las tres recompensas y los pasos para conseguirlas, y las condiciones van plegadas en acordeones al final. En web móvil mide más o menos un tercio de lo que medía, así que los clientes ven lo esencial sin tener que bajar por todo el texto legal.
 
 _Ver el prototipo_
 
