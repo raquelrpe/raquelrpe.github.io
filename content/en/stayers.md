@@ -66,7 +66,7 @@ I audited the original journey and found that once a customer had opted in, noth
 
 The promotion page that explained the scheme was long and text‑heavy, so even the rules were hard to check.
 
-Not knowing whether a bet had counted meant some customers bet extra just to be sure, or contacted Customer Care to check their qualifying bets. For the business, that meant avoidable queries, and extra bets that helped short-term revenue in a way that wasn’t good for customers.
+Not knowing whether a bet had counted meant some customers bet extra just to be sure, contacted Customer Care, or went back through their bet history counting which bets had qualified. For the business, that meant avoidable queries, and extra bets that helped short-term revenue in a way that wasn’t good for customers.
 
 _The original journey on mobile web, from the homepage banner, through opting in, to placing a qualifying bet._
 

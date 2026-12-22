@@ -66,7 +66,7 @@ Audité el recorrido original y vi que, una vez inscrito, al cliente no le cambi
 
 La página de la promoción que explicaba el programa era larga y estaba llena de texto, así que hasta las reglas costaba consultarlas.
 
-Al no saber si una apuesta había contado, algunos clientes apostaban de más para asegurarse o contactaban con Atención al Cliente para comprobar sus apuestas válidas. Para el negocio, eso suponía consultas evitables y apuestas de más que ayudaban a los ingresos a corto plazo de una forma que no era buena para los clientes.
+Al no saber si una apuesta había contado, algunos clientes apostaban de más para asegurarse, contactaban con Atención al Cliente o repasaban su historial de apuestas contando cuáles eran válidas. Para el negocio, eso suponía consultas evitables y apuestas de más que ayudaban a los ingresos a corto plazo de una forma que no era buena para los clientes.
 
 _El recorrido original en web móvil, desde el banner de la página de inicio y la inscripción hasta hacer una apuesta válida._
 
