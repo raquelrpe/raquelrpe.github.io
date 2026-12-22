@@ -26,7 +26,7 @@ Stayers Club era el programa de fidelización semanal de Tote para las carreras 
 
 ## La solución
 
-Llevé el progreso al lugar donde los clientes apuestan. Un indicador en la parte superior del boleto muestra cuántas apuestas válidas llevan y cuántos días les quedan esa semana, y un check de Stayers Club junto a «Place Bet» indica si la apuesta contará. El recibo de la apuesta les avisa en cuanto cumplen los requisitos. También reduje la página de la promoción a un tercio de su longitud en web móvil.
+Llevé el progreso al lugar donde los clientes apuestan. Un indicador en el boleto muestra cuánto les falta para cada recompensa, y un check junto a «Place Bet» confirma que la apuesta contará antes de hacerla. También reduje la página de la promoción a más o menos un tercio de su longitud en web móvil.
 
 ## Impacto
 
