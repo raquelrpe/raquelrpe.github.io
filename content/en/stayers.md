@@ -22,7 +22,7 @@ Watch the full journey (1 min)
 
 ## Challenge
 
-Stayers Club was Tote’s weekly loyalty scheme for horse racing: customers opted in, placed six qualifying bets in a week and earned free bet credit the following week. But once they’d opted in, nothing in the journey showed their progress. They couldn’t tell if their bets were counting, so some bet extra or contacted Customer Care to check.
+Stayers Club was Tote’s weekly loyalty scheme for horse racing. Customers opted in, placed six qualifying bets in a week and earned free bet credit the following week. But once they’d opted in, nothing in the journey showed their progress. They couldn’t tell if their bets were counting, so some bet extra or contacted Customer Care to check.
 
 ## Solution
 
@@ -40,7 +40,7 @@ The length of the promotion page on mobile web, compared with the original
 
 ## Starting point
 
-For the business, Stayers Club worked: Tote’s internal data showed that customers who joined and qualified brought in the most revenue per active customer. But once they’d joined, customers couldn’t easily tell where they stood.
+For the business, Stayers Club worked. Tote’s internal data showed that customers who joined and qualified brought in the most revenue per active customer. But once they’d joined, customers couldn’t easily tell where they stood.
 
 8%
 
@@ -62,7 +62,7 @@ Only the work for the second question shipped, so that’s what this case study 
 
 ## Journey audit
 
-I audited the original journey. The main finding: once a customer had opted in, nothing changed. There was no progress and no sign that a bet had counted towards the scheme.
+I audited the original journey and found that once a customer had opted in, nothing changed. There was no progress and no sign that a bet had counted towards the scheme.
 
 The promotion page that explained the scheme was long and text‑heavy, so even the rules were hard to check.
 
@@ -72,7 +72,7 @@ _The original journey on mobile web, from the homepage banner, through opting in
 
 ## Other loyalty schemes
 
-I started by looking at how other loyalty schemes show progress, inside and outside betting. Three things stood out: Sky Bet Club spells out the target and shows progress right in the betslip, Asda tells you how close you are and how long is left, and Costa’s stamp card fills towards a reward you can see.
+I started by looking at how other loyalty schemes show progress, inside and outside betting. Three things stood out. Sky Bet Club spells out the target and shows progress right in the betslip, Asda tells you how close you are and how long is left, and Costa’s stamp card fills towards a reward you can see.
 
 #### Sky Bet Club
 
@@ -88,7 +88,7 @@ A numbered stamp card filling towards a reward you can see
 
 ## Design process
 
-I sketched ideas for mobile web and desktop together, then worked out two things: what progress should look like, and where it should live.
+I sketched ideas for mobile web and desktop together, then worked out what progress should look like and where it should live.
 
 _Marketing’s banner, where each reward was already a ring_
 
@@ -178,7 +178,7 @@ _The live site, November 2024: the opt-in banner (1) and the squeezed tracker (2
 
 | 1 | The opt-in banner still invited customers to opt in after they had, which confused them | Replace the banner for opted-in customers with something relevant to them |
 
-| 2 | At higher zoom levels, the betslip tracker didn’t adapt: its text wrapped onto several lines and squeezed the rings | Work closely with developers to check the tracker at every breakpoint |
+| 2 | At higher zoom levels, the betslip tracker didn’t adapt, so its text wrapped onto several lines and squeezed the rings | Work closely with developers to check the tracker at every breakpoint |
 
 | – | Information about the scheme itself was hard to find, such as where Stayers Credit could be used | Make the explanation on the promotion page clearer about how the scheme and Stayers Credit work |
 
@@ -188,7 +188,7 @@ I also recommended making Stayers Club easier to find and join. I shared all of 
 
 Evidence settles debates that opinions can’t. Tote’s data, testing and session replays turned what the team “just knew” into proof, and made the case for progress that’s always visible.
 
-It also showed me that business goals and customer needs don’t have to compete: what was clearer for customers was better for the business too.
+It also showed me that business goals and customer needs don’t have to compete. What was clearer for customers was better for the business too.
 
 ## What I’d do differently
 

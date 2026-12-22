@@ -22,7 +22,7 @@ Ver el recorrido completo (1 min)
 
 ## El reto
 
-Stayers Club era el programa de fidelización semanal de Tote para las carreras de caballos: los clientes se inscribían, hacían seis apuestas válidas en una semana y recibían crédito en apuestas gratis la semana siguiente. Pero, una vez inscritos, nada en el recorrido mostraba su progreso. No sabían si sus apuestas contaban, así que algunos apostaban de más o contactaban con Atención al Cliente para comprobarlo.
+Stayers Club era el programa de fidelización semanal de Tote para las carreras de caballos. Los clientes se inscribían, hacían seis apuestas válidas en una semana y recibían crédito en apuestas gratis la semana siguiente. Pero, una vez inscritos, nada en el recorrido mostraba su progreso. No sabían si sus apuestas contaban, así que algunos apostaban de más o contactaban con Atención al Cliente para comprobarlo.
 
 ## La solución
 
@@ -40,7 +40,7 @@ La longitud de la página de la promoción en web móvil, frente a la original
 
 ## Punto de partida
 
-Para el negocio, Stayers Club funcionaba: los datos internos de Tote mostraban que los clientes que se inscribían y cumplían los requisitos eran los que más ingresos generaban por cliente activo. Pero, una vez inscritos, no les resultaba fácil saber cómo iban.
+Para el negocio, Stayers Club funcionaba. Los datos internos de Tote mostraban que los clientes que se inscribían y cumplían los requisitos eran los que más ingresos generaban por cliente activo. Pero, una vez inscritos, no les resultaba fácil saber cómo iban.
 
 8%
 
@@ -62,7 +62,7 @@ Solo se lanzó el trabajo de la segunda pregunta, así que este caso de estudio 
 
 ## Auditoría del customer journey
 
-Audité el recorrido original. El hallazgo principal: una vez inscrito, al cliente no le cambiaba nada. No había progreso ni ninguna señal de que una apuesta hubiera contado para el programa.
+Audité el recorrido original y vi que, una vez inscrito, al cliente no le cambiaba nada. No había progreso ni ninguna señal de que una apuesta hubiera contado para el programa.
 
 La página de la promoción que explicaba el programa era larga y estaba llena de texto, así que hasta las reglas costaba consultarlas.
 
@@ -72,7 +72,7 @@ _El recorrido original en web móvil, desde el banner de la página de inicio y 
 
 ## Otros programas de fidelización
 
-Empecé viendo cómo muestran el progreso otros programas de fidelización, dentro y fuera de las apuestas. Destacaron tres cosas: Sky Bet Club deja claro el objetivo y muestra el progreso en el propio boleto, Asda te dice cuánto te falta y cuánto tiempo queda, y la tarjeta de sellos de Costa se va llenando hacia una recompensa que puedes ver.
+Empecé viendo cómo muestran el progreso otros programas de fidelización, dentro y fuera de las apuestas. Destacaron tres cosas. Sky Bet Club deja claro el objetivo y muestra el progreso en el propio boleto, Asda te dice cuánto te falta y cuánto tiempo queda, y la tarjeta de sellos de Costa se va llenando hacia una recompensa que puedes ver.
 
 #### Sky Bet Club
 
@@ -88,7 +88,7 @@ Una tarjeta de sellos numerada que se llena hacia una recompensa visible
 
 ## Proceso de diseño
 
-Hice bocetos para web móvil y escritorio a la vez y después resolví dos cosas: cómo debía verse el progreso y dónde debía estar.
+Hice bocetos para web móvil y escritorio a la vez y después resolví cómo debía verse el progreso y dónde debía estar.
 
 _El banner de Marketing, donde cada recompensa ya era un anillo_
 
@@ -178,7 +178,7 @@ _La web en producción, noviembre de 2024: el banner de inscripción (1) y el in
 
 | 1 | El banner seguía invitando a inscribirse a clientes que ya lo estaban, y eso les confundía | Sustituir el banner, para los clientes inscritos, por algo que les sea útil |
 
-| 2 | Con más zoom, el indicador del boleto no se adaptaba: el texto ocupaba varias líneas y comprimía los anillos | Trabajar de cerca con desarrollo para revisar el indicador en cada breakpoint |
+| 2 | Con más zoom, el indicador del boleto no se adaptaba, así que el texto ocupaba varias líneas y comprimía los anillos | Trabajar de cerca con desarrollo para revisar el indicador en cada breakpoint |
 
 | – | Costaba encontrar información sobre el propio programa, como dónde se podía usar Stayers Credit | Explicar con más claridad en la página de la promoción cómo funcionan el programa y Stayers Credit |
 
@@ -188,7 +188,7 @@ También recomendé que fuera más fácil encontrar Stayers Club e inscribirse. 
 
 Los datos zanjan debates que las opiniones no pueden. Los datos de Tote, los tests y las grabaciones de sesión convirtieron lo que el equipo «ya sabía» en pruebas, y respaldaron un progreso siempre visible.
 
-También me demostró que los objetivos de negocio y las necesidades de los clientes no tienen por qué competir: lo que era más claro para los clientes también era mejor para el negocio.
+También me demostró que los objetivos de negocio y las necesidades de los clientes no tienen por qué competir. Lo que era más claro para los clientes también era mejor para el negocio.
 
 ## Qué haría diferente
 
