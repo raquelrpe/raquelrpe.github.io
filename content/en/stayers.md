@@ -40,13 +40,7 @@ The length of the promotion page on mobile web, compared with the original
 
 ## Starting point
 
-For the business, Stayers Club worked. Tote’s internal data showed that customers who joined and qualified brought in the most revenue per active customer. But once they’d joined, customers couldn’t easily tell where they stood.
-
-8%
-
-Of opted-in customers contacted Customer Care to check their bets
-
-Average, January–March 2024
+For the business, Stayers Club worked. Tote’s internal data showed that customers who joined and qualified brought in the most revenue per active customer. But once they’d joined, customers couldn’t easily tell where they stood, and **8%** of them contacted Customer Care to check their bets (average, January–March 2024).
 
 Stakeholders asked us to improve the journey, with a goal of 10% more customers opted in and qualifying. That gave us two questions:
 

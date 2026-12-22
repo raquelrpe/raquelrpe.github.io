@@ -40,13 +40,7 @@ La longitud de la página de la promoción en web móvil, frente a la original
 
 ## Punto de partida
 
-Para el negocio, Stayers Club funcionaba. Los datos internos de Tote mostraban que los clientes que se inscribían y cumplían los requisitos eran los que más ingresos generaban por cliente activo. Pero, una vez inscritos, no les resultaba fácil saber cómo iban.
-
-8%
-
-De los clientes inscritos contactaron con Atención al Cliente para comprobar sus apuestas
-
-Media de enero a marzo de 2024
+Para el negocio, Stayers Club funcionaba. Los datos internos de Tote mostraban que los clientes que se inscribían y cumplían los requisitos eran los que más ingresos generaban por cliente activo. Pero, una vez inscritos, no les resultaba fácil saber cómo iban, y el **8%** contactaba con Atención al Cliente para comprobar sus apuestas (media de enero a marzo de 2024).
 
 Los stakeholders nos pidieron mejorar el recorrido, con el objetivo de aumentar un 10% los clientes que se inscribían y cumplían los requisitos. Eso nos dejó dos preguntas:
 

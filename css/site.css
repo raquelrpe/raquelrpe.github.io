@@ -820,3 +820,6 @@ h3.card-title { margin: 0; }
 .sp-tag { font-size: 14px; line-height: 20px; padding: 2px 12px; border-radius: var(--radius-full); background: var(--background-page); color: var(--text-tertiary); border: 1px solid var(--stroke-default); }
 .sp-tag.on { background: var(--text-primary); color: #fff; border-color: var(--text-primary); }
 @media (max-width: 599px) { .sp-q { grid-template-columns: minmax(0, 1fr); } }
+
+/* A key number inside a sentence: medium weight, same colour as the text */
+.em-num { font-weight: 500; color: var(--text-primary); }
