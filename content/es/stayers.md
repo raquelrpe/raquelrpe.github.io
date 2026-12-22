@@ -18,7 +18,7 @@ _Fechas_
 
 Marzo – diciembre de 2024
 
-Ver el recorrido completo (1 min)
+_Ver el prototipo_
 
 ## El reto
 
@@ -149,6 +149,12 @@ _Ver el prototipo_
 **Siempre la recompensa correcta**
 
 Cada recompensa tiene su propio anillo, que se llena con cada apuesta válida. Cuando un cliente alcanza una recompensa más alta, sustituye a la anterior, así que el indicador siempre muestra lo que va a recibir de verdad. Después del test, añadí un mensaje en el recibo de la apuesta que lo confirma al momento.
+
+_Ver el prototipo_
+
+**El recorrido completo**
+
+Desde que el cliente se inscribe hasta que el recibo le confirma la recompensa.
 
 _Ver el prototipo_
 

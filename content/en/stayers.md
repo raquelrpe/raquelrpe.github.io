@@ -18,7 +18,7 @@ _Timeline_
 
 Mar–Dec 2024
 
-Watch the full journey (1 min)
+_Try the prototype_
 
 ## Challenge
 
@@ -138,19 +138,25 @@ Progress now sits where customers place their bets. A tracker at the top of the 
 
 I wanted customers to feel confident about their bets, not pressured into placing extra ones.
 
-_View Prototype_
+_Try the prototype_
 
 **One place for the detail**
 
 The promotion page now opens with the three rewards and the steps to earn them, with the terms folded into accordions at the bottom. On mobile web it’s about a third of its original length, so customers get the essentials without scrolling through legal text.
 
-_View Prototype_
+_Try the prototype_
 
 **Always the right reward**
 
 Each reward has its own ring that fills with every qualifying bet. When a customer reaches a higher reward, it replaces the lower one, so the tracker always shows what they’ll actually get. After testing, I added a message on the bet receipt that confirms it straight away.
 
-_View Prototype_
+_Try the prototype_
+
+**The full journey**
+
+From opting in to the receipt that confirms the reward.
+
+_Try the prototype_
 
 ## Results
 
