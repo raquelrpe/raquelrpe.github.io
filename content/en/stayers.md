@@ -26,7 +26,7 @@ Stayers Club was Tote’s weekly loyalty scheme for horse racing. Customers opte
 
 ## Solution
 
-I put progress where customers bet. The betslip shows how close they are to each reward and confirms a bet will count before it’s placed. I also cut the promotion page to about a third of its length on mobile web.
+I put progress where customers bet. The betslip has a tracker that fills towards each reward with every qualifying bet, and it confirms a bet will count before it’s placed. I also cut the promotion page to about a third of its length on mobile web.
 
 ## Impact
 
