@@ -144,13 +144,11 @@ _Ver el prototipo_
 
 ## Resultados
 
-El rediseño se lanzó en escritorio y web móvil en julio de 2024. Muchos menos clientes necesitaron contactar con Atención al Cliente para comprobar sus apuestas.
-
 83%
 
-Menos consultas del tipo «¿Ha contado mi apuesta?» por cliente inscrito
+Menos contactos con Atención al Cliente para preguntar si una apuesta había contado
 
-_Ago.–oct. 2024 frente a ene.–mar. 2024_
+El rediseño se lanzó en web móvil y escritorio en julio de 2024. La cifra es por cliente inscrito y compara agosto–octubre de 2024 con enero–marzo de 2024.
 
 ## Tras el lanzamiento
 

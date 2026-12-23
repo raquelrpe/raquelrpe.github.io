@@ -965,3 +965,8 @@ p.lead { max-width: min(100%, 32em) !important; }
   #testing-with-customers > .row:first-child p.lead, #test-con-clientes > .row:first-child p.lead { width: auto !important; }
   #testing-with-customers > p.lead, #test-con-clientes > p.lead { width: auto !important; max-width: min(32em, calc(8 * (100% + var(--grid-gutter)) / 12 - var(--grid-gutter))) !important; }
 }
+/* Results note stays within 8 columns between 1100 and 1425px (Stayers, Deposit) */
+@media (min-width: 1100px) {
+  #results > p.body, #resultados > p.body { width: auto !important; max-width: min(34em, calc(8 * (100% + var(--grid-gutter)) / 12 - var(--grid-gutter))) !important; }
+}
+.result-ba > p.body { text-wrap: balance; }

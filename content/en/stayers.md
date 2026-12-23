@@ -144,13 +144,11 @@ _Try the prototype_
 
 ## Results
 
-The redesign went live on desktop and mobile web in July 2024. Far fewer customers needed to contact Customer Care to check their bets.
-
 83%
 
-Fewer “did my bet count?” contacts, per opted-in customer
+Fewer contacts to Customer Care asking whether a bet had counted
 
-_Aug–Oct 2024 vs Jan–Mar 2024_
+The redesign went live on desktop and mobile web in July 2024. The figure is per opted-in customer, comparing August–October 2024 with January–March 2024.
 
 ## After launch
 
