@@ -921,3 +921,6 @@ p.lead { max-width: min(100%, 32em) !important; }
 .m-home::after, .li-btn::after { content: ""; position: absolute; inset: 0 -2px; }
 .lang-switch a.lang-opt { position: relative; }
 .lang-switch a.lang-opt::after { content: ""; position: absolute; top: 0; bottom: 0; left: -8px; right: 0; }
+
+/* Headings (23 Dec 2026, On Web Typography): no lone word on the last line */
+.h1, .h2, .h3, .h4, .card-title, .hero-sub, .hmw-q { text-wrap: balance; }
