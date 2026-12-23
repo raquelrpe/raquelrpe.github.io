@@ -52,7 +52,7 @@ I audited the original journey, from the homepage banner to placing a bet. Optin
 
 Internal data also showed that, besides contacting Customer Care, some customers placed extra bets or went back through their bet history to count which bets had qualified. For the business, that meant avoidable queries and extra bets that lifted short-term revenue but weren’t in customers’ interest.
 
-The promotion page that explained the scheme was long and text‑heavy, so even the rules were hard to check.
+The promotion page that explained the scheme was long and text‑heavy, so the rules were hard to find.
 
 _After opting in, the betslip looks exactly the same, with no sign the bet counted._
 

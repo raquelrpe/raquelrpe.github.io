@@ -52,7 +52,7 @@ Audité el recorrido original, desde el banner de la página de inicio hasta hac
 
 Los datos internos también mostraban que, además de contactar con Atención al Cliente, algunos clientes hacían apuestas de más o repasaban su historial de apuestas para contar cuáles eran válidas. Para el negocio, eso suponía consultas evitables y apuestas de más que subían los ingresos a corto plazo, pero que no iban en interés de los clientes.
 
-La página de la promoción que explicaba el programa era larga y estaba llena de texto, así que hasta las reglas costaba consultarlas.
+La página de la promoción que explicaba el programa era larga y estaba llena de texto, así que costaba encontrar las reglas.
 
 _Tras inscribirse, el boleto se ve exactamente igual, sin ninguna señal de que la apuesta contara._
 
