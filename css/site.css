@@ -876,3 +876,25 @@ h3.card-title { margin: 0; }
 .meta dt { margin-bottom: 4px; }
 @media (max-width: 1099px) { .meta { row-gap: var(--space-24); } }
 @media (max-width: 599px) { .meta { gap: var(--space-24); } }
+
+/* ---------- Spacing pass (23 Dec 2026, Refactoring UI: space between groups > space within a group) ---------- */
+/* Rows that stack on smaller screens get a real gap between the stacked blocks (some had none) */
+@media (max-width: 1099px) {
+  .row.cols-split, .row.cols-1 { row-gap: max(var(--space-32), var(--gap, 0px)); }
+}
+@media (max-width: 599px) {
+  .row.cols-2:not(.car-track), .row.cols-3:not(.car-track), .row.cols-4 { row-gap: max(var(--space-32), var(--gap, 0px)); }
+}
+/* A section whose items sit 64px apart: its intro sits at least as far from the first item */
+section.stack:has(> .stack[style*="--gap:var(--space-64)"]) { gap: var(--space-64); }
+@media (max-width: 599px) {
+  /* phones: sections are 64px apart, so items inside a section drop to 48px */
+  section.stack:has(> .stack[style*="--gap:var(--space-64)"]) { gap: var(--space-48); }
+  section.stack > .stack[style*="--gap:var(--space-64)"] { gap: var(--space-48); }
+}
+/* How I work cards: the step number sits apart from the title and text it labels */
+#how-i-work .step > .bg-card { gap: var(--space-16); }
+/* Homepage case cards when stacked (below 900px): the button stays with its summary */
+@media (max-width: 899px) {
+  .case-card .stack.stretch[style*="--gap:var(--space-48)"] { gap: var(--space-24); }
+}

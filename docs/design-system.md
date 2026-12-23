@@ -178,3 +178,10 @@ Used for the competitor screenshots in Deposit on Games, on phones only (under 6
 - Slides are 85% wide so the next one peeks in; they snap into place.
 - Controls above the strip (so people see it scrolls sideways before reaching the cards, and keyboard users reach them first): "1 of 3" on the left, arrow buttons on the right. Buttons use the secondary style of the LinkedIn and CV buttons, as 48px circles: white, 1px `--stroke-default` border, dark arrow; the border darkens to `--text-tertiary` on hover (mouse only) and when pressed, with a slight shrink. At the ends the button has no border and a pale arrow (`aria-disabled`, so it stays focusable).
 - Screen readers hear "carousel", each slide as "2 of 3: William Hill", and the new slide is announced after a button press. No autoplay. Reduced motion turns off the smooth scrolling.
+
+## Spacing rule (23 Dec 2026)
+Space between groups is always larger than the space inside a group (Refactoring UI).
+- Label to value: 4px (meta block, stats). Heading to its text: 8–12px. Step number to title: 16px.
+- Blocks that stack on smaller screens: at least 32px apart (rows stacked below 1100px or 600px).
+- A section's intro sits at least as far from its content as the items inside it are from each other (64px on desktop; 48px on phones, where sections are 64px apart).
+- Spacing values come from the scale: 4, 8, 12, 16, 24, 32, 40, 48, 64, 80, 112. Odd values left in buttons and the top bar are there for tap-target sizes.
