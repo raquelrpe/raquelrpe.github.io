@@ -828,3 +828,9 @@ h3.card-title { margin: 0; }
 .sp-fig { display: flex; flex-direction: column; gap: var(--space-4, 4px); margin-top: var(--space-8); }
 .sp-num { margin: 0; font-size: 32px; line-height: 40px; font-weight: 500; color: var(--text-primary); }
 .sp-q.one { grid-template-columns: minmax(0, 720px); }
+
+/* Stayers Starting point question (23 Dec 2026): "How might we…" small and grey, the rest large */
+.hmw { display: flex; flex-direction: column; gap: var(--space-4); width: 720px; max-width: 100%; }
+.hmw > p { margin: 0; }
+.hmw-q { font-size: 32px; line-height: 40px; font-weight: 500; color: var(--text-primary); }
+@media (max-width: 599px) { .hmw-q { font-size: 26px; line-height: 34px; } }
