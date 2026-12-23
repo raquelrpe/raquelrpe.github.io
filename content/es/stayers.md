@@ -50,9 +50,9 @@ _¿Cómo podríamos…_ **ayudar a los clientes inscritos a saber si sus apuesta
 
 Audité el recorrido original, desde el banner de la página de inicio hasta hacer una apuesta. Inscribirse no cambiaba nada en pantalla. El boleto se veía igual que antes, y nada mostraba el progreso ni si una apuesta había contado para el programa.
 
-La página de la promoción que explicaba el programa era larga y estaba llena de texto, así que hasta las reglas costaba consultarlas.
-
 Al no saber si una apuesta había contado, algunos clientes apostaban de más para asegurarse, contactaban con Atención al Cliente o repasaban su historial de apuestas contando cuáles eran válidas. Para el negocio, eso suponía consultas evitables y apuestas de más que ayudaban a los ingresos a corto plazo de una forma que no era buena para los clientes.
+
+La página de la promoción que explicaba el programa era larga y estaba llena de texto, así que hasta las reglas costaba consultarlas.
 
 _El recorrido original en web móvil, desde el banner de la página de inicio y la inscripción hasta hacer una apuesta válida._
 
