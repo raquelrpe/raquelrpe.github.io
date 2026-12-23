@@ -154,7 +154,7 @@ El rediseño se lanzó en web móvil y escritorio en julio de 2024. La cifra es 
 
 De octubre a diciembre de 2024, revisé grabaciones de sesión en FullStory para ver cómo usaban los clientes el nuevo recorrido. Destacaron tres problemas.
 
-_La web en producción, noviembre de 2024: el banner de inscripción (1) y el indicador comprimido (2)._
+_El banner de inscripción (1) y el indicador comprimido (2) en la web en producción, noviembre de 2024_
 
 1
 
@@ -168,9 +168,9 @@ _La web en producción, noviembre de 2024: el banner de inscripción (1) y el in
 
 | 2 | Con más zoom, el indicador del boleto no se adaptaba, así que el texto ocupaba varias líneas y comprimía los anillos | Trabajar de cerca con desarrollo para revisar el indicador en cada breakpoint |
 
-| – | Costaba encontrar información sobre el propio programa, como dónde se podía usar Stayers Credit | Explicar con más claridad en la página de la promoción cómo funcionan el programa y Stayers Credit |
+|  | Los clientes seguían sin saber dónde podían usar Stayers Credit, la misma confusión que en el test | Explicar con más claridad en la página de la promoción cómo funcionan el programa y Stayers Credit |
 
-También recomendé que fuera más fácil encontrar Stayers Club e inscribirse. Compartí todo esto con el equipo, pero Tote desactivó Stayers Club antes de que se hiciera nada.
+Compartí todo esto con el equipo, pero Tote desactivó Stayers Club antes de que se hiciera nada.
 
 ## Qué aprendí
 

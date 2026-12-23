@@ -970,3 +970,20 @@ p.lead { max-width: min(100%, 32em) !important; }
   #results > p.body, #resultados > p.body { width: auto !important; max-width: min(34em, calc(8 * (100% + var(--grid-gutter)) / 12 - var(--grid-gutter))) !important; }
 }
 .result-ba > p.body { text-wrap: balance; }
+
+/* Stayers After launch on phones (23 Dec 2026): the screenshot as two same-size crops, the table as stacked rows */
+.al-crops { display: none; }
+@media (max-width: 599px) {
+  #after-launch figure > .overlay, #tras-el-lanzamiento figure > .overlay { display: none; }
+  .al-crops { display: flex; flex-direction: column; gap: var(--space-12); width: 100%; }
+  .al-crops .overlay { position: relative; border-radius: var(--radius-card); overflow: hidden; border: 1px solid var(--stroke-default); }
+  .al-crops img { display: block; width: 100%; height: auto; }
+  :is(#after-launch, #tras-el-lanzamiento) .table-wrap { overflow: visible; width: 100%; }
+  :is(#after-launch, #tras-el-lanzamiento) .tbl { min-width: 0 !important; display: block; }
+  :is(#after-launch, #tras-el-lanzamiento) .tbl thead { display: none; }
+  :is(#after-launch, #tras-el-lanzamiento) .tbl tbody { display: block; }
+  :is(#after-launch, #tras-el-lanzamiento) .tbl tr { display: grid; grid-template-columns: 28px minmax(0, 1fr); column-gap: var(--space-8); padding: var(--space-16) 0; border-bottom: 1px solid var(--stroke-default); }
+  :is(#after-launch, #tras-el-lanzamiento) .tbl td { display: block; padding: 0 !important; border: 0; min-width: 0; }
+  :is(#after-launch, #tras-el-lanzamiento) .tbl td:nth-child(2) { color: var(--text-primary); font-weight: 500; }
+  :is(#after-launch, #tras-el-lanzamiento) .tbl td:nth-child(3) { grid-column: 2; margin-top: var(--space-4); }
+}

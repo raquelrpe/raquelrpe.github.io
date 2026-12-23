@@ -154,7 +154,7 @@ The redesign went live on desktop and mobile web in July 2024. The figure is per
 
 From October to December 2024, I watched FullStory session replays to see how customers used the new journey. Three issues stood out.
 
-_The live site, November 2024: the opt-in banner (1) and the squeezed tracker (2)._
+_The opt-in banner (1) and the squeezed tracker (2) on the live site, November 2024_
 
 1
 
@@ -168,9 +168,9 @@ _The live site, November 2024: the opt-in banner (1) and the squeezed tracker (2
 
 | 2 | At higher zoom levels, the betslip tracker didn’t adapt, so its text wrapped onto several lines and squeezed the rings | Work closely with developers to check the tracker at every breakpoint |
 
-| – | Information about the scheme itself was hard to find, such as where Stayers Credit could be used | Make the explanation on the promotion page clearer about how the scheme and Stayers Credit work |
+|  | Customers still couldn’t tell where Stayers Credit could be used, the same confusion testers had | Make the explanation on the promotion page clearer about how the scheme and Stayers Credit work |
 
-I also recommended making Stayers Club easier to find and join. I shared all of this with the team, but Tote turned off Stayers Club before any of it was made.
+I shared all of this with the team, but Tote turned off Stayers Club before any of it was made.
 
 ## What I learned
 
