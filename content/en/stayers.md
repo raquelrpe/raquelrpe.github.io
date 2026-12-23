@@ -58,7 +58,7 @@ _After opting in, the betslip looks exactly the same, with no sign the bet count
 
 ## Other loyalty schemes
 
-I started by looking at how other loyalty schemes show progress, inside and outside betting. Three things stood out. Sky Bet Club spells out the target and shows progress right in the betslip, Asda tells you how close you are and how long is left, and Costa’s stamp card fills towards a reward you can see.
+Next, I looked at how other loyalty schemes show progress, inside and outside betting. Three things stood out. Sky Bet Club spells out the target and shows progress right in the betslip, Asda tells you how close you are and how long is left, and Costa’s stamp card fills towards a reward you can see.
 
 #### Sky Bet Club
 

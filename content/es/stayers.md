@@ -58,7 +58,7 @@ _Tras inscribirse, el boleto se ve exactamente igual, sin ninguna señal de que 
 
 ## Otros programas de fidelización
 
-Empecé viendo cómo muestran el progreso otros programas de fidelización, dentro y fuera de las apuestas. Destacaron tres cosas. Sky Bet Club deja claro el objetivo y muestra el progreso en el propio boleto, Asda te dice cuánto te falta y cuánto tiempo queda, y la tarjeta de sellos de Costa se va llenando hacia una recompensa que puedes ver.
+Después, analicé cómo muestran el progreso otros programas de fidelización, dentro y fuera de las apuestas. Destacaron tres cosas. Sky Bet Club deja claro el objetivo y muestra el progreso en el propio boleto, Asda te dice cuánto te falta y cuánto tiempo queda, y la tarjeta de sellos de Costa se va llenando hacia una recompensa que puedes ver.
 
 #### Sky Bet Club
 
