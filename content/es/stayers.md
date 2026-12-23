@@ -54,7 +54,7 @@ Los datos internos también mostraban que, además de contactar con Atención al
 
 La página de la promoción que explicaba el programa era larga y estaba llena de texto, así que hasta las reglas costaba consultarlas.
 
-_El recorrido original en web móvil, desde el banner de la página de inicio y la inscripción hasta hacer una apuesta válida._
+_Tras inscribirse, el boleto se ve exactamente igual, sin ninguna señal de que la apuesta contara._
 
 ## Otros programas de fidelización
 

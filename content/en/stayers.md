@@ -54,7 +54,7 @@ Internal data also showed that, besides contacting Customer Care, some customers
 
 The promotion page that explained the scheme was long and text‑heavy, so even the rules were hard to check.
 
-_The original journey on mobile web, from the homepage banner, through opting in, to placing a qualifying bet._
+_After opting in, the betslip looks exactly the same, with no sign the bet counted._
 
 ## Other loyalty schemes
 
