@@ -40,13 +40,9 @@ The length of the promotion page on mobile web, compared with the original
 
 ## Starting point
 
-For the business, Stayers Club worked. According to Tote’s internal data, customers who opted in and qualified for a reward brought in more revenue per active customer than any other racing customers. The trouble started once customers had opted in, which left us with one question:
+For the business, Stayers Club worked. According to Tote’s internal data, customers who opted in and qualified for a reward brought in more revenue per active customer than any other racing customers. But the trouble started once they’d opted in, and **8%** of them contacted Customer Care to check their bets (average, January–March 2024). That left us with one question:
 
 **How might we make sure those who join know their bets count?**
-
-8%
-
-of opted-in customers contacted Customer Care to check their bets (average, January–March 2024).
 
 ## Journey audit
 
