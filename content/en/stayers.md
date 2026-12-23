@@ -50,7 +50,7 @@ _How might we…_ **help opted-in customers know whether their bets count?**
 
 I audited the original journey, from the homepage banner to placing a bet. Opting in changed nothing on screen. The betslip looked the same as before, and nothing showed progress or whether a bet had counted towards the scheme.
 
-Besides contacting Customer Care, some customers bet extra just to be sure, or went back through their bet history counting which bets had qualified. For the business, that meant avoidable queries, and extra bets that helped short-term revenue in a way that wasn’t good for customers.
+Internal data also showed that, besides contacting Customer Care, some customers placed extra bets or went back through their bet history to count which bets had qualified. For the business, that meant avoidable queries, and extra bets that helped short-term revenue in a way that wasn’t good for customers.
 
 The promotion page that explained the scheme was long and text‑heavy, so even the rules were hard to check.
 
