@@ -824,3 +824,6 @@ h3.card-title { margin: 0; }
 /* A key number inside a sentence: medium weight, same colour as the text */
 .em-num { font-weight: 500; color: var(--text-primary); }
 .sp-q-card .body { margin: 0; }
+/* Stayers Starting point (23 Dec 2026): the 8% as a small figure on the shipped card, well below the 72px Impact figures */
+.sp-fig { display: flex; flex-direction: column; gap: var(--space-4, 4px); margin-top: var(--space-8); }
+.sp-num { margin: 0; font-size: 32px; line-height: 40px; font-weight: 500; color: var(--text-primary); }

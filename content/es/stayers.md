@@ -44,7 +44,11 @@ Para el negocio, Stayers Club funcionaba. Según los datos internos de Tote, los
 
 _Se dejó en segundo plano_ · **¿Cómo podríamos conseguir que más clientes que cumplían las condiciones se inscribieran?** Por falta de tiempo y por limitaciones de desarrollo.
 
-_Este caso de estudio_ · **¿Cómo podríamos asegurarnos de que quienes se inscriben saben que sus apuestas cuentan?** El **8%** de los clientes inscritos contactaba con Atención al Cliente para comprobar sus apuestas (media de enero a marzo de 2024).
+_Este caso de estudio_ · **¿Cómo podríamos asegurarnos de que quienes se inscriben saben que sus apuestas cuentan?**
+
+8%
+
+de los clientes inscritos contactaba con Atención al Cliente para comprobar sus apuestas (media de enero a marzo de 2024).
 
 ## Auditoría del customer journey
 

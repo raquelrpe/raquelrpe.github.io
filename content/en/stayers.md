@@ -44,7 +44,11 @@ For the business, Stayers Club worked. According to Tote’s internal data, cust
 
 _Deprioritised_ · **How might we get eligible customers to join?** Because of time and development constraints.
 
-_This case study_ · **How might we make sure those who join know their bets count?** **8%** of opted-in customers contacted Customer Care to check their bets (average, January–March 2024).
+_This case study_ · **How might we make sure those who join know their bets count?**
+
+8%
+
+of opted-in customers contacted Customer Care to check their bets (average, January–March 2024).
 
 ## Journey audit
 
