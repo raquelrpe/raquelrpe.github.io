@@ -78,13 +78,11 @@ Hice bocetos para web móvil y escritorio a la vez y después resolví cómo deb
 
 _El banner de Marketing, donde cada recompensa ya era un anillo_
 
-_Boceto: una barra de progreso o los anillos de la página de la promoción_
+_Boceto_
 
-_Boceto: ¿el progreso dentro del boleto o fuera?_
+_Wireframe_
 
-_Wireframe: los anillos en la parte superior del boleto_
-
-_Diseño testeado: el check junto a Stayers Club confirma que la apuesta contará_
+_Diseño testeado_
 
 **Anillos, no una barra de progreso**
 
