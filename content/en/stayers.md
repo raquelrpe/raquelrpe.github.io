@@ -40,11 +40,9 @@ The length of the promotion page on mobile web, compared with the original
 
 ## Starting point
 
-For the business, Stayers Club worked. According to Tote’s internal data, customers who opted in and qualified for a reward brought in more revenue per active customer than any other racing customers. Stakeholders wanted more of them, with a goal of 10% more customers opting in and qualifying. That gave us two questions:
+For the business, Stayers Club worked. According to Tote’s internal data, customers who opted in and qualified for a reward brought in more revenue per active customer than any other racing customers. The trouble started once customers had opted in, which left us with one question:
 
-_Deprioritised_ · **How might we get eligible customers to join?** Because of time and development constraints.
-
-_This case study_ · **How might we make sure those who join know their bets count?**
+**How might we make sure those who join know their bets count?**
 
 8%
 
@@ -150,7 +148,7 @@ _Try the prototype_
 
 ## Results
 
-The redesign went live on desktop and mobile web in July 2024. Customers could now see for themselves whether their bets counted, and far fewer needed to contact Customer Care. That’s how I measured success, as the opt-in goal belonged to the part that didn’t ship.
+The redesign went live on desktop and mobile web in July 2024. Far fewer customers needed to contact Customer Care to check their bets.
 
 83%
 

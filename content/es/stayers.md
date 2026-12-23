@@ -40,11 +40,9 @@ La longitud de la página de la promoción en web móvil, frente a la original
 
 ## Punto de partida
 
-Para el negocio, Stayers Club funcionaba. Según los datos internos de Tote, los clientes que se inscribían y cumplían los requisitos para una recompensa generaban más ingresos por cliente activo que cualquier otro cliente de hípica. Los stakeholders querían más clientes así, con el objetivo de aumentar un 10% los que se inscribían y cumplían los requisitos. Eso nos dejó dos preguntas:
+Para el negocio, Stayers Club funcionaba. Según los datos internos de Tote, los clientes que se inscribían y cumplían los requisitos para una recompensa generaban más ingresos por cliente activo que cualquier otro cliente de hípica. Los problemas empezaban una vez inscritos, lo que nos dejó una pregunta:
 
-_Se dejó en segundo plano_ · **¿Cómo podríamos conseguir que más clientes que cumplían las condiciones se inscribieran?** Por falta de tiempo y por limitaciones de desarrollo.
-
-_Este caso de estudio_ · **¿Cómo podríamos asegurarnos de que quienes se inscriben saben que sus apuestas cuentan?**
+**¿Cómo podríamos asegurarnos de que quienes se inscriben saben que sus apuestas cuentan?**
 
 8%
 
@@ -150,7 +148,7 @@ _Ver el prototipo_
 
 ## Resultados
 
-El rediseño se lanzó en escritorio y web móvil en julio de 2024. Los clientes ya podían ver por sí mismos si sus apuestas contaban, y muchos menos necesitaron contactar con Atención al Cliente. Así medí el éxito, ya que el objetivo de inscripciones correspondía a la parte que no se lanzó.
+El rediseño se lanzó en escritorio y web móvil en julio de 2024. Muchos menos clientes necesitaron contactar con Atención al Cliente para comprobar sus apuestas.
 
 83%
 
