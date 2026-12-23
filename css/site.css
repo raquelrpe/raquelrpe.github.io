@@ -924,3 +924,12 @@ p.lead { max-width: min(100%, 32em) !important; }
 
 /* Headings (23 Dec 2026, On Web Typography): no lone word on the last line */
 .h1, .h2, .h3, .h4, .card-title, .hero-sub, .hmw-q { text-wrap: balance; }
+
+/* Type scale (23 Dec 2026, Refactoring UI): the one-off 15px becomes 16px; the one-off 700 weight becomes 600 */
+.copy-btn { font-size: 16px; }
+@media (max-width: 1099px) {
+  .js .lang-switch .lang-opt { font-size: 16px; }
+  .sec-btn { font-size: 16px; }
+  .sec-list a { font-size: 16px; line-height: 24px; padding-top: 10px; padding-bottom: 10px; }
+}
+.footer-name { font-weight: 600; }
