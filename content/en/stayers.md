@@ -48,7 +48,7 @@ _How might we…_ **help opted-in customers know whether their bets count?**
 
 ## Journey audit
 
-I audited the original journey and found that once a customer had opted in, nothing changed. There was no progress and no sign that a bet had counted towards the scheme.
+I audited the original journey, from the homepage banner to placing a bet. Opting in changed nothing on screen. The betslip looked the same as before, and nothing showed progress or whether a bet had counted towards the scheme.
 
 The promotion page that explained the scheme was long and text‑heavy, so even the rules were hard to check.
 

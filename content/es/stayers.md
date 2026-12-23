@@ -48,7 +48,7 @@ _¿Cómo podríamos…_ **ayudar a los clientes inscritos a saber si sus apuesta
 
 ## Auditoría del customer journey
 
-Audité el recorrido original y vi que, una vez inscrito, al cliente no le cambiaba nada. No había progreso ni ninguna señal de que una apuesta hubiera contado para el programa.
+Audité el recorrido original, desde el banner de la página de inicio hasta hacer una apuesta. Inscribirse no cambiaba nada en pantalla. El boleto se veía igual que antes, y nada mostraba el progreso ni si una apuesta había contado para el programa.
 
 La página de la promoción que explicaba el programa era larga y estaba llena de texto, así que hasta las reglas costaba consultarlas.
 
