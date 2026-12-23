@@ -224,7 +224,7 @@ Conversión del registro con el formulario de tres pasos en su test A/B de cuatr
 
 40 s → 3 s
 
-Tiempo medio hasta que quien ya tiene cuenta lo descubre. Con los formularios antiguos eran 40 segundos; tras el lanzamiento, Mixpanel registró 3.
+Tiempo medio hasta que quien ya tiene cuenta lo descubre, medido en Mixpanel tras el lanzamiento.
 
 ## Próximos pasos
 

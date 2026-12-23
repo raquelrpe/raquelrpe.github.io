@@ -224,7 +224,7 @@ Sign-up conversion with the three-step form in its four-week A/B test, past the 
 
 40s → 3s
 
-Average time before returning customers find out they already have an account. With the old forms it was 40 seconds; after launch, Mixpanel showed 3.
+Average time before returning customers find out they already have an account, measured in Mixpanel after launch.
 
 ## Next steps
 
