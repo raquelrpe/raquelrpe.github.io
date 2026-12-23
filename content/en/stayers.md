@@ -76,9 +76,7 @@ A numbered stamp card filling towards a reward you can see
 
 I sketched ideas for mobile web and desktop together, then worked out what progress should look like and where it should live.
 
-_Marketing’s banner, where each reward was already a ring_
-
-_Sketch_
+<!-- Row 1 card: Marketing’s banner and two sketches, no caption -->
 
 _Wireframe_
 

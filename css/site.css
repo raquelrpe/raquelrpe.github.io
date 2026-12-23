@@ -933,3 +933,26 @@ p.lead { max-width: min(100%, 32em) !important; }
   .sec-list a { font-size: 16px; line-height: 24px; padding-top: 10px; padding-bottom: 10px; }
 }
 .footer-name { font-weight: 600; }
+
+/* Stayers design process (23 Dec 2026, option C): decisions beside their pictures, 4 + 8 on desktop */
+.dp-rows { display: flex; flex-direction: column; gap: var(--space-64); width: 100%; }
+.dp-row { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--grid-gutter); row-gap: var(--space-24); align-items: start; }
+.dp-texts { grid-column: 1 / span 4; display: flex; flex-direction: column; gap: var(--space-40); }
+.dp-text { display: flex; flex-direction: column; gap: var(--space-8); }
+.dp-card { grid-column: 5 / span 8; background: var(--background-card); border-radius: var(--radius-container); padding: var(--card-padding); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-16); align-items: center; }
+.dp-card-pair { gap: var(--grid-gutter); align-items: start; }
+.dp-card img { display: block; width: 100%; height: auto; }
+.dp-sketches { display: flex; flex-direction: column; gap: var(--space-16); }
+.dp-tile { background: var(--background-page, #fff); border-radius: var(--radius-card); padding: var(--space-12); }
+.dp-fig { display: flex; flex-direction: column; gap: var(--space-12); margin: 0; }
+@media (max-width: 1099px) {
+  .dp-row { grid-template-columns: repeat(8, minmax(0, 1fr)); }
+  .dp-texts, .dp-card { grid-column: 1 / -1; }
+  .dp-texts { gap: var(--space-32); }
+}
+@media (max-width: 599px) {
+  .dp-rows { gap: var(--space-48); }
+  .dp-row { grid-template-columns: minmax(0, 1fr); }
+  .dp-card { grid-template-columns: minmax(0, 1fr); padding: var(--space-16); }
+  .dp-card-pair { gap: var(--space-24); }
+}

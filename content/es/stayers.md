@@ -76,9 +76,7 @@ Una tarjeta de sellos numerada que se llena hacia una recompensa visible
 
 Hice bocetos para web móvil y escritorio a la vez y después resolví cómo debía verse el progreso y dónde debía estar.
 
-_El banner de Marketing, donde cada recompensa ya era un anillo_
-
-_Boceto_
+<!-- Fila 1: banner de Marketing y dos bocetos, sin pie -->
 
 _Wireframe_
 
