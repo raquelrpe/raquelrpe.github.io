@@ -185,3 +185,4 @@ Space between groups is always larger than the space inside a group (Refactoring
 - Blocks that stack on smaller screens: at least 32px apart (rows stacked below 1100px or 600px).
 - A section's intro sits at least as far from its content as the items inside it are from each other (64px on desktop; 48px on phones, where sections are 64px apart).
 - Spacing values come from the scale: 4, 8, 12, 16, 24, 32, 40, 48, 64, 80, 112. Odd values left in buttons and the top bar are there for tap-target sizes.
+- Line length: body text and captions stop at 34em (about 70 characters), leads at 32em. Set in site.css, overrides inline widths.

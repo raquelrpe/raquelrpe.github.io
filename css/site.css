@@ -898,3 +898,7 @@ section.stack:has(> .stack[style*="--gap:var(--space-64)"]) { gap: var(--space-6
 @media (max-width: 899px) {
   .case-card .stack.stretch[style*="--gap:var(--space-48)"] { gap: var(--space-24); }
 }
+
+/* Line length (23 Dec 2026, Refactoring UI / On Web Typography): body text and captions stop at about 70 characters */
+p.body, ul.body, ol.body, .caption, figcaption, .prose p { max-width: min(100%, 34em) !important; }
+p.lead { max-width: min(100%, 32em) !important; }
