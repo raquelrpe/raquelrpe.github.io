@@ -40,7 +40,9 @@ La longitud de la página de la promoción en web móvil, frente a la original
 
 ## Punto de partida
 
-Para el negocio, Stayers Club funcionaba. Según los datos internos de Tote, los clientes que se inscribían y cumplían los requisitos para una recompensa generaban más ingresos por cliente activo que cualquier otro cliente de hípica. Para los clientes, no tanto. Una vez inscritos, no tenían forma de ver si sus apuestas contaban, y entre enero y marzo de 2024 una media del 8% contactó con Atención al Cliente para comprobarlo. Eso nos dejó una pregunta:
+Para el negocio, Stayers Club funcionaba. Según los datos internos de Tote, los clientes que se inscribían y cumplían los requisitos para una recompensa generaban más ingresos por cliente activo que cualquier otro cliente de hípica.
+
+Para los clientes, no tanto. Una vez inscritos, no tenían forma de ver si sus apuestas contaban, y entre enero y marzo de 2024 una media del 8% contactó con Atención al Cliente para comprobarlo. Eso nos dejó una pregunta:
 
 _¿Cómo podríamos…_ **ayudar a los clientes inscritos a saber si sus apuestas cuentan?**
 
