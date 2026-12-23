@@ -94,7 +94,7 @@ Keep only the questions the account really needs
 
 ## Testing with users
 
-I ran two unmoderated remote tests on UserZoom: 12 people in the first and 10 in the second, split equally between desktop and mobile and aged 18 to 59. Signing up isn’t specific to betting, but everyone we recruited already bet online, mostly on football and horse racing.
+I ran two unmoderated remote tests on UserZoom, with 12 and then 10 people who already bet online, split evenly between desktop and mobile.
 
 ### Round 1: what people said vs what they did
 
@@ -114,7 +114,7 @@ Half the participants used the single page and half the old multi-page form. Eve
 
 ### Round 2: three competitors
 
-This time, participants signed up on the live sites of three UK competitors, each built in a different way.
+This time, they signed up on the live sites of three UK competitors, each built differently.
 
 #### 888 Sport
 
@@ -140,7 +140,7 @@ Every question on one page
 
 | BetUK’s single page felt quicker | Keep a single page as an option and test it |
 
-People were split down the middle: 5 preferred a single page and 5 preferred steps. So I designed both layouts, and we A/B tested them to find out which worked better.
+People were split down the middle, 5 preferring a single page and 5 preferring steps, so I designed both layouts and we A/B tested them.
 
 ## Design process
 

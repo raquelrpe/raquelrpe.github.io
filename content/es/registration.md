@@ -94,7 +94,7 @@ Mantener solo las preguntas que la cuenta necesita de verdad
 
 ## Tests con usuarios
 
-Hice dos tests remotos no moderados en UserZoom: 12 personas en el primero y 10 en el segundo, repartidas a partes iguales entre escritorio y móvil, de 18 a 59 años. Registrarse no es algo exclusivo de las apuestas, pero todas las personas que reclutamos ya apostaban online, sobre todo en fútbol y carreras de caballos.
+Hice dos tests remotos no moderados en UserZoom, con 12 y luego 10 personas que ya apostaban online, repartidas a partes iguales entre escritorio y móvil.
 
 ### Ronda 1: lo que decían frente a lo que hacían
 
@@ -114,7 +114,7 @@ La mitad de los participantes usó la versión de una página y la otra mitad, e
 
 ### Ronda 2: tres competidores
 
-Esta vez, los participantes se registraron en las webs reales de tres competidores británicos, cada una planteada de forma distinta.
+Esta vez, se registraron en las webs reales de tres competidores británicos, cada una planteada de forma distinta.
 
 #### 888 Sport
 
@@ -140,7 +140,7 @@ Todas las preguntas en una página
 
 | La página única de BetUK parecía más rápida | Mantener la página única como opción y testearla |
 
-Las opiniones se dividieron por la mitad: 5 preferían una sola página y 5, pasos. Así que diseñé los dos formatos e hicimos un test A/B para ver cuál funcionaba mejor.
+Las opiniones se dividieron por la mitad, 5 a favor de una sola página y 5 de los pasos, así que diseñé los dos formatos e hicimos un test A/B.
 
 ## Proceso de diseño
 
