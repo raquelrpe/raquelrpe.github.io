@@ -78,13 +78,11 @@ I sketched ideas for mobile web and desktop together, then worked out what progr
 
 _Marketing’s banner, where each reward was already a ring_
 
-_Sketch: a progress bar, or the rings from the promotion page_
+_Sketch_
 
-_Sketch: progress inside the betslip, or outside it?_
+_Wireframe_
 
-_Wireframe: the rings at the top of the betslip_
-
-_Tested design: the tick next to Stayers Club confirms the bet will count_
+_Tested design_
 
 **Rings, not a progress bar**
 
