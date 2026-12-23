@@ -40,7 +40,7 @@ Average time before returning customers find out they already have an account
 
 ## Starting point
 
-When the project started, a multi-page form and a single-page version had been running as an A/B test on mobile web and desktop for two weeks. Whichever one people got, only about half of those who started signing up finished, well short of the acquisition team’s 60% target.
+The two forms had been running side by side for two weeks, on mobile web and desktop.
 
 A. Multi-page
 
@@ -60,7 +60,7 @@ One question per screen, across 10 screens.
 
 Every question on one page, in sections.
 
-Internal company data showed a second problem: many people signing up already had an account, and only found out part-way through.
+Internal company data also showed that many people signing up already had an account, and only found out part-way through.
 
 4/10
 

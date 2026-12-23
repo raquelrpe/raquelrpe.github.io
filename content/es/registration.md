@@ -40,7 +40,7 @@ Tiempo medio hasta que quien ya tiene cuenta lo descubre
 
 ## Punto de partida
 
-Cuando empezó el proyecto, un formulario de varias páginas y otro de una sola página llevaban dos semanas en un test A/B en web móvil y escritorio. Con cualquiera de los dos, solo terminaba el registro aproximadamente la mitad de quienes lo empezaban, muy lejos del objetivo del 60% del equipo de captación.
+Los dos formularios llevaban dos semanas funcionando en paralelo, en web móvil y escritorio.
 
 A. Varias páginas
 
@@ -60,7 +60,7 @@ Una pregunta por pantalla, en 10 pantallas.
 
 Todas las preguntas en una página, por secciones.
 
-Los datos internos de la empresa mostraban un segundo problema: muchas personas que se registraban ya tenían cuenta y solo lo descubrían a mitad del proceso.
+Los datos internos de la empresa también mostraban que muchas personas que se registraban ya tenían cuenta y solo lo descubrían a mitad del proceso.
 
 4/10
 
@@ -70,7 +70,7 @@ Personas que empezaban el registro y ya tenían cuenta
 
 De media, hasta que quien ya tenía cuenta lo descubría
 
-#### Goals
+#### Objetivos
 
 Del briefing
 
