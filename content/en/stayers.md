@@ -98,7 +98,7 @@ A green validation tick shows whether a bet will count before it’s placed, so 
 
 Before development, I ran an unmoderated usability test with seven customers who already used other loyalty schemes. Across four think-aloud tasks, they opted in, placed qualifying bets and explained what they expected to earn.
 
-_The tracker as tested, with chevrons on the ring. Testers misread them, so the reward number became the main element._
+_Tested design, with chevrons on the rings_
 
 | Where they got stuck | What I changed |
 

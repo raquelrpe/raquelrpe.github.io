@@ -98,7 +98,7 @@ Un check verde indica si una apuesta contará antes de hacerla, para que los cli
 
 Antes del desarrollo, hice un test de usabilidad no moderado con siete clientes que ya usaban otros programas de fidelización. En cuatro tareas con pensamiento en voz alta, se inscribieron, hicieron apuestas válidas y explicaron qué esperaban ganar.
 
-_El indicador tal y como se testeó, con chevrons en el anillo. Los participantes los malinterpretaron, así que el importe de la recompensa pasó a ser el elemento principal._
+_Diseño testeado, con chevrons en los anillos_
 
 | Dónde se atascaron | Qué cambié |
 

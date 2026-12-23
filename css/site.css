@@ -956,3 +956,12 @@ p.lead { max-width: min(100%, 32em) !important; }
   .dp-card { grid-template-columns: minmax(0, 1fr); padding: var(--space-16); }
   .dp-card-pair { gap: var(--space-24); }
 }
+
+/* Stayers testing (23 Dec 2026): intro 8 columns + tested tracker 4; closing line stays within 8 columns */
+@media (min-width: 1100px) {
+  #testing-with-customers > .row:first-child, #test-con-clientes > .row:first-child { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--grid-gutter); }
+  #testing-with-customers > .row:first-child > :first-child, #test-con-clientes > .row:first-child > :first-child { grid-column: 1 / span 8; }
+  #testing-with-customers > .row:first-child > figure, #test-con-clientes > .row:first-child > figure { grid-column: 9 / span 4; width: auto; max-width: none; }
+  #testing-with-customers > .row:first-child p.lead, #test-con-clientes > .row:first-child p.lead { width: auto !important; }
+  #testing-with-customers > p.lead, #test-con-clientes > p.lead { width: auto !important; max-width: min(32em, calc(8 * (100% + var(--grid-gutter)) / 12 - var(--grid-gutter))) !important; }
+}
