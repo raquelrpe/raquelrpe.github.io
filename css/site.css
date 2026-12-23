@@ -902,3 +902,22 @@ section.stack:has(> .stack[style*="--gap:var(--space-64)"]) { gap: var(--space-6
 /* Line length (23 Dec 2026, Refactoring UI / On Web Typography): body text and captions stop at about 70 characters */
 p.body, ul.body, ol.body, .caption, figcaption, .prose p { max-width: min(100%, 34em) !important; }
 p.lead { max-width: min(100%, 32em) !important; }
+
+/* Tap targets (23 Dec 2026, Krug / Apple guidelines): at least 44px tappable, without changing how things look */
+.btn { position: relative; }
+.btn::after { content: ""; position: absolute; inset: -2px 0; }
+.contact-links a, .contact-list a { display: inline-block; padding: 8px 0; margin: -8px 0; }
+.footer-nav a { display: inline-block; padding: 12px 0; margin: -12px 0; }
+@media (max-width: 1099px) {
+  .js .lang-switch a.lang-opt { position: relative; }
+  .js .lang-switch a.lang-opt::after { content: ""; position: absolute; top: 0; bottom: 0; left: -13px; right: -4px; }
+  .sec-list a { padding-top: 12px; padding-bottom: 12px; }
+}
+.contact-mail { display: inline-block; padding-top: 8px; padding-bottom: 8px; margin-top: -8px; margin-bottom: -8px; }
+.back-link { padding-top: 10px; padding-bottom: 10px; margin-top: -10px; margin-bottom: -10px; }
+.copy-btn, .seg-btn, .m-home, .li-btn { position: relative; }
+.copy-btn::after { content: ""; position: absolute; inset: -2px 0; }
+.seg-btn::after { content: ""; position: absolute; inset: -4px 0; }
+.m-home::after, .li-btn::after { content: ""; position: absolute; inset: 0 -2px; }
+.lang-switch a.lang-opt { position: relative; }
+.lang-switch a.lang-opt::after { content: ""; position: absolute; top: 0; bottom: 0; left: -8px; right: 0; }
