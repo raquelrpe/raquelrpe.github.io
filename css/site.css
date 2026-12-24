@@ -1057,3 +1057,11 @@ p.lead { max-width: min(100%, 32em) !important; }
   .footer-bar > p:last-child { grid-column: 13 / 16; }
   .contact-cta { padding-top: var(--space-80); }
 }
+/* Footer on phones and tablets (24 Dec 2026): name first, then the links, then the copyright; 80px above "Let's talk" on tablets */
+@media (max-width: 1099px) {
+  .footer-logo { grid-row: 1; }
+  .footer-bar nav { grid-row: 2; }
+  .footer-bar > p:last-child { grid-row: 3; }
+  .contact-cta { padding-top: var(--space-80); }
+}
+@media (max-width: 599px) { .contact-cta { padding-top: var(--space-64); } }
