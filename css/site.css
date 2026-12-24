@@ -166,7 +166,7 @@ figcaption { margin: 0; }
 .lang-switch { display: flex; align-items: center; gap: 4px; }
 .lang-opt { display: inline-flex; align-items: center; height: 48px; padding: 0 8px; font-size: 16px; line-height: 24px; font-weight: 500; }
 /* Current language: primary colour, bolder, underlined. Other language: secondary, underline on hover. */
-.lang-switch span.lang-opt { color: var(--text-primary); font-weight: 600; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.lang-switch span.lang-opt, .lang-switch span.lang-opt abbr { color: var(--text-primary); font-weight: 600; text-decoration: none; }
 .lang-switch a.lang-opt { color: var(--text-secondary); text-decoration: none; }
 .lang-switch a.lang-opt:hover { color: var(--text-primary); text-decoration: underline; text-underline-offset: 4px; }
 .lang-div { width: 1px; height: 16px; background: var(--stroke-default); }
@@ -988,3 +988,11 @@ p.lead { max-width: min(100%, 32em) !important; }
   :is(#after-launch, #tras-el-lanzamiento) .tbl td:nth-child(2) { color: var(--text-primary); font-weight: 500; }
   :is(#after-launch, #tras-el-lanzamiento) .tbl td:nth-child(3) { grid-column: 2; margin-top: var(--space-4); }
 }
+
+/* Header and section bar (24 Dec 2026): home icon on the content edge, section bar joins the header in grey, arrow next to the section name */
+@media (max-width: 1099px) {
+  .m-home { margin-left: -12px; }
+  .js .sec-bar { background: var(--background-card); border-top: 1px solid var(--stroke-default); border-bottom: 0; }
+  .sec-btn { justify-content: flex-start; gap: 6px; }
+}
+@media (max-width: 599px) { .m-home { margin-left: -10px; } }
