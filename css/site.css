@@ -1014,3 +1014,9 @@ p.lead { max-width: min(100%, 32em) !important; }
 /* Header text (24 Dec 2026): unselected nav links and the other language share one style; only the current page and language are bold and dark */
 .lang-switch a.lang-opt { color: var(--text-tertiary); font-weight: 400; }
 .lang-switch a.lang-opt:hover { color: var(--text-primary); }
+
+/* Nav (24 Dec 2026): on case studies, "Case studies" shows where you are, like the current page */
+.nav-links a.is-section { color: var(--text-primary); font-weight: 600; }
+@media (max-width: 1099px) {
+  .js .main-nav .nav-links a.is-section { background: var(--background-card); color: var(--text-primary); font-weight: 500; }
+}
