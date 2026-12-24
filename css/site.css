@@ -1014,12 +1014,6 @@ p.lead { max-width: min(100%, 32em) !important; }
 /* Header text (24 Dec 2026): unselected nav links and the other language share one style; only the current page and language are bold and dark */
 .lang-switch a.lang-opt { color: var(--text-tertiary); font-weight: 400; }
 .lang-switch a.lang-opt:hover { color: var(--text-primary); }
-
-/* Nav (24 Dec 2026): on case studies, "Case studies" shows where you are, like the current page */
-.nav-links a.is-section { color: var(--text-primary); font-weight: 600; }
-@media (max-width: 1099px) {
-  .js .main-nav .nav-links a.is-section { background: var(--background-card); color: var(--text-primary); font-weight: 500; }
-}
 /* Overlays (24 Dec 2026): take the full width before their image loads, so in-page links land in the right place */
 .stack.a-start > .overlay { align-self: stretch; }
 /* Images that sat in shrink-to-fit boxes had no width until they loaded, which made the page grow while
@@ -1027,3 +1021,15 @@ p.lead { max-width: min(100%, 32em) !important; }
 .media:has(> img[src*="card-b-old-single-page-screen"]) { width: 183px; max-width: 100%; }
 .media:has(> img[src*="card-text-images"]) { width: 376px; max-width: 100%; }
 .media.fixed:has(> img[src*="participant-avatar"]) { width: var(--w); max-width: 100%; }
+
+/* Case study header without section links: the actions stay on the right */
+.brand + .nav-actions { margin-left: auto; }
+
+/* Phone and tablet top bar (24 Dec 2026): initials in the same style as the name on desktop, on the content edge */
+.m-initials { font-size: 18px; line-height: 24px; font-weight: 600; color: var(--text-primary); letter-spacing: 0; }
+@media (max-width: 1099px) {
+  .js .m-home, .m-home { margin-left: 0; padding: 0; min-width: 44px; justify-content: flex-start; }
+  .m-home:hover { background: none; }
+  .m-home:hover .m-initials { text-decoration: underline; text-underline-offset: 4px; }
+}
+@media (max-width: 599px) { .js .m-home, .m-home { margin-left: 0; } }
