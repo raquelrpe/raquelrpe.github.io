@@ -1037,7 +1037,14 @@ p.lead { max-width: min(100%, 32em) !important; }
 @media (max-width: 599px) { .js .m-home, .m-home { margin-left: 0; } }
 
 /* Homepage case cards (24 Dec 2026): title 32px below the top of the picture, button 32px above its bottom, on every card */
-@media (min-width: 900px) {
+@media (min-width: 1100px) {
   .row.case-card { align-items: stretch !important; }
   .row.case-card > .stack.stretch { justify-content: space-between !important; padding-block: var(--space-32); box-sizing: border-box; }
+}
+
+/* When the text makes the row taller than the picture, the box keeps the picture's own grey (#F4F6F8) above and below it, so all four corners keep the same 24px curve */
+@media (min-width: 1100px) {
+  .row.case-card > .media { background: #f4f6f8; }
+  .row.case-card > .media:has(img[src*="stayers-cover"]) { background: #f6f8fa; }
+  .row.case-card > .media .card-media-link { height: 100%; display: flex; align-items: center; }
 }
