@@ -1020,3 +1020,10 @@ p.lead { max-width: min(100%, 32em) !important; }
 @media (max-width: 1099px) {
   .js .main-nav .nav-links a.is-section { background: var(--background-card); color: var(--text-primary); font-weight: 500; }
 }
+/* Overlays (24 Dec 2026): take the full width before their image loads, so in-page links land in the right place */
+.stack.a-start > .overlay { align-self: stretch; }
+/* Images that sat in shrink-to-fit boxes had no width until they loaded, which made the page grow while
+   scrolling and in-page links stop short. These boxes now reserve the image's width from the start. */
+.media:has(> img[src*="card-b-old-single-page-screen"]) { width: 183px; max-width: 100%; }
+.media:has(> img[src*="card-text-images"]) { width: 376px; max-width: 100%; }
+.media.fixed:has(> img[src*="participant-avatar"]) { width: var(--w); max-width: 100%; }
