@@ -186,3 +186,19 @@ Space between groups is always larger than the space inside a group (Refactoring
 - A section's intro sits at least as far from its content as the items inside it are from each other (64px on desktop; 48px on phones, where sections are 64px apart).
 - Spacing values come from the scale: 4, 8, 12, 16, 24, 32, 40, 48, 64, 80, 112. Odd values left in buttons and the top bar are there for tap-target sizes.
 - Line length: body text and captions stop at 34em (about 70 characters), leads at 32em. Set in site.css, overrides inline widths.
+
+## Dark footer colours (24 Dec 2026)
+| Token | Value | Use |
+|---|---|---|
+| --background-inverse | #1A1A1A | Footer background |
+| --text-inverse | #FFFFFF | Headings, email, contact values |
+| --text-inverse-secondary | #B3B3B3 | Intro line, labels, footer links, copyright (8.9:1) |
+| --stroke-inverse | white at 15% | Every footer divider |
+| --fill-inverse-subtle / -hover | white at 12% / 20% | Copy button |
+
+## Header and footer decisions (24 Dec 2026)
+- Desktop header 80px (16px above and below). Phones and tablets 68px, with the initials "RRP" (18/24 semibold) instead of a home icon.
+- Current page, section and language: bold (600) and dark, no underline. Other items: regular, #6B6B6B.
+- CV is the dark primary button; LinkedIn stays white.
+- Case studies have no homepage section links in the header; the homepage keeps "Case studies · About me · Contact".
+- Footer: no Contact link; bottom-row links start on the email's column line; name first on phones and tablets.
