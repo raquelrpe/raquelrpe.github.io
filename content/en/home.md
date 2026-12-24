@@ -18,7 +18,7 @@ _Casino_
 
 _2024_
 
-I designed an in-game menu so players could deposit without leaving the game. 58% got back to playing, up from 41%, and depositing went from 28 to 11 seconds.
+Google Analytics showed only 41% of players got back to their game after depositing. I designed an in-game menu so they could deposit without leaving it, and 58% got back to playing, with depositing down from 28 to 11 seconds.
 
 Read case study
 
@@ -30,7 +30,7 @@ _Racing_
 
 _2024_
 
-I put loyalty progress in the betslip, so customers could see their bets counting. “Did my bet count?” contacts to Customer Care fell by 83% per opted-in customer.
+After auditing the journey and testing with seven customers, I put loyalty progress in the betslip so customers could see their bets counting. “Did my bet count?” contacts to Customer Care fell by 83% per opted-in customer.
 
 Read case study
 
@@ -42,7 +42,7 @@ _Sign-up_
 
 _2022_
 
-I redesigned sign-up as a three-step form. Conversion rose from 52% to 61%, past the 60% target, and returning customers learn they already have an account in 3 seconds, not 40.
+After two rounds of user testing, I redesigned sign-up as a three-step form. In an A/B test, conversion rose from 52% to 61%, past the 60% target, and returning customers learn they already have an account in 3 seconds, not 40.
 
 Read case study
 
@@ -54,7 +54,7 @@ _Travel_
 
 _2025_
 
-I tested multi-city booking with eye tracking: all 5 participants had to start their search again. My concept lets travellers compare dates and prices without losing their itinerary. A degree project, not affiliated with Iberia.
+I tested multi-city booking with eye tracking, and all 5 participants had to start their search again. My concept lets travellers compare dates and prices without losing their itinerary. A degree project, not affiliated with Iberia.
 
 Read case study
 

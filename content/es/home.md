@@ -18,7 +18,7 @@ _Casino_
 
 _2024_
 
-Diseñé un menú dentro del juego para que los jugadores pudieran depositar sin salir. El 58% volvió a jugar, frente al 41%, y depositar pasó de 28 a 11 segundos.
+Google Analytics mostraba que solo el 41% de los jugadores volvía al juego después de depositar. Diseñé un menú dentro del juego para que pudieran depositar sin salir, y el 58% volvió a jugar, con el depósito bajando de 28 a 11 segundos.
 
 Leer caso de estudio
 
@@ -30,7 +30,7 @@ _Hípica_
 
 _2024_
 
-Llevé el progreso del programa de fidelización al boleto, para que los clientes vieran que sus apuestas contaban. Las consultas a Atención al Cliente del tipo «¿Ha contado mi apuesta?» bajaron un 83% por cliente inscrito.
+Tras auditar el recorrido y testear con siete clientes, llevé el progreso del programa de fidelización al boleto, para que los clientes vieran que sus apuestas contaban. Las consultas a Atención al Cliente del tipo «¿Ha contado mi apuesta?» bajaron un 83% por cliente inscrito.
 
 Leer caso de estudio
 
@@ -42,7 +42,7 @@ _Registro_
 
 _2022_
 
-Rediseñé el registro como un formulario de tres pasos. La conversión pasó del 52% al 61%, por encima del objetivo del 60%, y quien ya tiene cuenta lo descubre en 3 segundos, no en 40.
+Tras dos rondas de tests con usuarios, rediseñé el registro como un formulario de tres pasos. En un test A/B, la conversión pasó del 52% al 61%, por encima del objetivo del 60%, y quien ya tiene cuenta lo descubre en 3 segundos, no en 40.
 
 Leer caso de estudio
 
@@ -54,7 +54,7 @@ _Viajes_
 
 _2025_
 
-Testeé la reserva multidestino con eye tracking: los 5 participantes tuvieron que empezar la búsqueda de nuevo. Mi concepto permite comparar fechas y precios sin perder el itinerario. Un proyecto de mi grado, sin vinculación con Iberia.
+Testeé la reserva multidestino con eye tracking, y los 5 participantes tuvieron que empezar la búsqueda de nuevo. Mi concepto permite comparar fechas y precios sin perder el itinerario. Un proyecto de mi grado, sin vinculación con Iberia.
 
 Leer caso de estudio
 
