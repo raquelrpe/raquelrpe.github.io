@@ -156,8 +156,8 @@ figcaption { margin: 0; }
 /* ---------- header ---------- */
 .site-header { position: sticky; top: 0; z-index: 50; background: var(--background-card); }
 /* --header-h is kept in sync with the real header height by js/site.js (fallback for no JS) */
-:root { --header-h: 112px; }
-.nav-bar { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding-top: 40px; padding-bottom: 24px; }
+:root { --header-h: 80px; }
+.nav-bar { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding-top: 16px; padding-bottom: 16px; }
 .nav-links { display: flex; flex-wrap: wrap; gap: 8px 24px; list-style: none; padding: 0; margin: 0; }
 .nav-links a { display: inline-block; padding: 12px 0; font-size: 16px; line-height: 24px; color: var(--text-tertiary); text-decoration: none; }
 .nav-links a:hover { color: var(--text-primary); text-decoration: underline; }
