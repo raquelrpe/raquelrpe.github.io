@@ -185,11 +185,16 @@
     update();
   });
 
+  // The section menu is always open on desktop and collapsed below 1100px. It follows resizes too,
+  // so a page opened in a narrow window still shows the menu once the window is widened.
   var toc = document.querySelector('.toc');
-  if (toc && window.matchMedia('(max-width: 1100px)').matches) {
-    toc.removeAttribute('open');
+  if (toc) {
+    var narrow = window.matchMedia('(max-width: 1099px)');
+    var syncToc = function () { if (narrow.matches) toc.removeAttribute('open'); else toc.setAttribute('open', ''); };
+    syncToc();
+    if (narrow.addEventListener) narrow.addEventListener('change', syncToc); else if (narrow.addListener) narrow.addListener(syncToc);
     toc.querySelectorAll('a').forEach(function (a) {
-      a.addEventListener('click', function () { toc.removeAttribute('open'); });
+      a.addEventListener('click', function () { if (narrow.matches) toc.removeAttribute('open'); });
     });
   }
 })();
