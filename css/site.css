@@ -994,3 +994,19 @@ p.lead { max-width: min(100%, 32em) !important; }
   .sec-btn { justify-content: flex-start; gap: 6px; }
 }
 @media (max-width: 599px) { .m-home { margin-left: -10px; } }
+
+/* Header spacing (24 Dec 2026): 24px between groups (links, languages, buttons) on desktop, 8px between LinkedIn and CV */
+@media (min-width: 1100px) {
+  .nav-bar { column-gap: 16px; }
+  .main-nav { margin-right: 0; }
+  .nav-actions { gap: 16px; }
+  .m-grp { gap: 8px; }
+}
+@media (max-width: 1099px) {
+  .js .nav-actions { gap: 12px; }
+  .js .m-grp { gap: 8px; }
+}
+@media (max-width: 374px) {
+  .js .nav-actions { gap: 6px; }
+  .js .m-grp { gap: 6px; }
+}
