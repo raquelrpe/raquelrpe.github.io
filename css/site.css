@@ -1010,3 +1010,7 @@ p.lead { max-width: min(100%, 32em) !important; }
   .js .nav-actions { gap: 6px; }
   .js .m-grp { gap: 6px; }
 }
+
+/* Header text (24 Dec 2026): unselected nav links and the other language share one style; only the current page and language are bold and dark */
+.lang-switch a.lang-opt { color: var(--text-tertiary); font-weight: 400; }
+.lang-switch a.lang-opt:hover { color: var(--text-primary); }
