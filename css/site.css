@@ -914,7 +914,8 @@ p.lead { max-width: min(100%, 32em) !important; }
   .sec-list a { padding-top: 12px; padding-bottom: 12px; }
 }
 .contact-mail { display: inline-block; padding-top: 8px; padding-bottom: 8px; margin-top: -8px; margin-bottom: -8px; }
-.back-link { padding-top: 10px; padding-bottom: 10px; margin-top: -10px; margin-bottom: -10px; }
+.back-link { padding-top: 10px; padding-bottom: 10px; margin-top: -10px; margin-bottom: 54px; }
+@media (max-width: 1099px) { .back-link { margin-bottom: 14px; } }
 .copy-btn, .seg-btn, .m-home, .li-btn { position: relative; }
 .copy-btn::after { content: ""; position: absolute; inset: -2px 0; }
 .seg-btn::after { content: ""; position: absolute; inset: -4px 0; }
