@@ -1104,3 +1104,5 @@ p.lead { max-width: min(100%, 32em) !important; }
   .cv-skills { grid-template-columns: 1fr; row-gap: 0; }
   .cv-skills dd { margin-bottom: var(--space-12); }
 }
+/* CV: earlier title at the same company (24 Dec 2026) */
+.cv-prev { margin-top: var(--space-12); font-size: 16px; line-height: 24px; font-weight: 600; color: var(--text-primary); }
