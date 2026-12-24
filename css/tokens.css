@@ -29,6 +29,10 @@
   --background-salmon: #f7ede2;
   --background-green: #d7d7c6;
   --background-inverse: #1a1a1a;
+  --text-inverse-secondary: #b3b3b3;  /* footer: secondary text, labels and links on the dark background (8.9:1) */
+  --stroke-inverse: rgba(255, 255, 255, 0.15);  /* footer dividers */
+  --fill-inverse-subtle: rgba(255, 255, 255, 0.12);  /* footer Copy button */
+  --fill-inverse-subtle-hover: rgba(255, 255, 255, 0.2);
   --stroke-default: #e5e5e5;
   --stroke-green: #d7d7c6;
   --status-available: #1f8a4c;   /* homepage "open to roles" dot */
