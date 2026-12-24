@@ -192,7 +192,7 @@ figcaption { margin: 0; }
 .toc li { line-height: 20px; }
 .toc a { font-size: 14px; line-height: 20px; color: var(--text-tertiary); text-decoration: none; }
 .toc a:hover { color: var(--text-primary); text-decoration: underline; text-underline-offset: 4px; }
-.toc a[aria-current] { color: var(--text-primary); font-weight: 500; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.toc a[aria-current] { color: var(--text-primary); font-weight: 600; text-decoration: none; }
 
 /* ---------- video ---------- */
 .video { position: relative; min-width: 0; }
