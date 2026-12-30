@@ -1127,3 +1127,6 @@ p.lead { max-width: min(100%, 32em) !important; }
 .cv-contact + .cv-actions { margin-top: var(--space-32); }
 @media (max-width: 799px) { .cv-contact { grid-template-columns: repeat(2, auto); justify-content: start; column-gap: var(--space-48); } }
 @media (max-width: 479px) { .cv-contact { grid-template-columns: 1fr; } }
+/* CV page (30 Dec 2026): summary sits under the contact row, no "Profile" label */
+.cv-intro { margin-top: var(--space-24); font-size: 16px; line-height: 24px; color: var(--text-secondary); max-width: 40em; }
+.cv-intro + .cv-actions { margin-top: var(--space-32); }
