@@ -1117,3 +1117,13 @@ p.lead { max-width: min(100%, 32em) !important; }
   .cv-row { flex-direction: column; gap: 0; }
   .cv-row + .cv-row { margin-top: var(--space-8); }
 }
+/* CV page header (30 Dec 2026): labelled contact row, as on the PDF and in the footer */
+.cv-contact { display: grid; grid-template-columns: repeat(4, auto); justify-content: space-between; gap: var(--space-12) var(--space-24); margin-top: var(--space-24); }
+.cv-contact dt { font-size: 14px; line-height: 20px; color: var(--text-tertiary); }
+.cv-contact dd { margin: 0; font-size: 16px; line-height: 24px; }
+.cv-contact a { position: relative; color: var(--text-primary); text-decoration: none; }
+.cv-contact a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.cv-contact a::after { content: ""; position: absolute; inset: -10px -4px; }
+.cv-contact + .cv-actions { margin-top: var(--space-32); }
+@media (max-width: 799px) { .cv-contact { grid-template-columns: repeat(2, auto); justify-content: start; column-gap: var(--space-48); } }
+@media (max-width: 479px) { .cv-contact { grid-template-columns: 1fr; } }
