@@ -1106,3 +1106,14 @@ p.lead { max-width: min(100%, 32em) !important; }
 }
 /* CV: earlier title at the same company (24 Dec 2026) */
 .cv-prev { margin-top: var(--space-12); font-size: 16px; line-height: 24px; font-weight: 600; color: var(--text-primary); }
+/* CV page, Option A (30 Dec 2026): company once, roles with dates underneath */
+.cv-row { display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-16); }
+.cv-row + .cv-row { margin-top: 2px; }
+.cv-item > h3 + .cv-row { margin-top: var(--space-4); }
+.cv-r, .cv-inst { font-size: 16px; line-height: 24px; color: var(--text-secondary); }
+.cv-row .cv-when { margin-top: 0; white-space: nowrap; }
+.cv-item .cv-inst + .cv-p { margin-top: var(--space-4); }
+@media (max-width: 599px) {
+  .cv-row { flex-direction: column; gap: 0; }
+  .cv-row + .cv-row { margin-top: var(--space-8); }
+}
