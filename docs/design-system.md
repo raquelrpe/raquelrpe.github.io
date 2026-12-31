@@ -234,3 +234,9 @@ Direction chosen by Raquel: "elegant and simple, with something that stands out"
 - On pages with a menu (homepage, 404), "RRP" plus a chevron is the menu button (aria-label "RRP, menu" / "RRP, menú"). "Home" / "Inicio" is the first item in the menu. This replaces "RRP | Menu", which read as two equal buttons.
 - On case studies and the CV page there is no menu, so "RRP" (no chevron) links home. The chevron is what tells the two apart.
 - The initials use the display face (Bricolage Grotesque, 20px). The button has equal 8px padding on both sides, with a matching -8px margin so the letters sit on the content edge.
+
+## Analytics (31 Dec 2026)
+- GoatCounter (raquelrpe.goatcounter.com): cookie-free, no personal data, no consent banner needed. One script before </body> on every page, added at build time by seo.py.
+- Clicks on the CV PDF links are counted as events: cv-pdf-en and cv-pdf-es.
+- GoatCounter ignores visits from localhost, so local testing isn't counted. The private Claude preview strips the script.
+- Footer note under the copyright: "Cookie-free analytics by GoatCounter" / "Analítica sin cookies con GoatCounter".

@@ -1159,3 +1159,6 @@ p.lead { max-width: min(100%, 32em) !important; }
 @media (max-width: 1099px) {
   .js .main-nav .nav-links li:first-child { display: list-item; }
 }
+/* GoatCounter note under the copyright (31 Dec 2026) */
+.gc-note { display: inline-block; margin-top: 2px; }
+.gc-note .nw { white-space: nowrap; }
