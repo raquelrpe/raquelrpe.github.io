@@ -322,7 +322,6 @@ figcaption { margin: 0; }
 
 /* Homepage availability: green dot + short line */
 .availability { display: block; font-size: 16px; line-height: 24px; color: var(--text-secondary); text-align: center; text-wrap: balance; }
-.availability-dot { display: inline-block; width: 8px; height: 8px; margin-right: 8px; border-radius: 50%; background: var(--status-available); vertical-align: middle; transform: translateY(-1px); }
 
 /* ---------- Phone and tablet top bar (19 Dec 2026) ----------
    Desktop: unchanged. Phones and tablets (below 1100px) with JavaScript: one 68px row.
@@ -1142,3 +1141,5 @@ p.lead { max-width: min(100%, 32em) !important; }
 /* Panels that hold screenshots or videos keep a neutral grey, because the images have it baked in;
    warm cards are for text (31 Dec 2026) */
 .bg-card:has(img, video), .dp-card, #starting-point > figure, #punto-de-partida > figure, .video video { background: var(--background-media) !important; }
+/* Availability line (31 Dec 2026): outline location pin, same stroke style as the site's arrows */
+.availability-icon { display: inline-block; width: 18px; height: 18px; margin-right: 8px; color: var(--accent); vertical-align: -3px; }
