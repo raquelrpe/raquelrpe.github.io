@@ -240,3 +240,8 @@ Direction chosen by Raquel: "elegant and simple, with something that stands out"
 - Clicks on the CV PDF links are counted as events: cv-pdf-en and cv-pdf-es.
 - GoatCounter ignores visits from localhost, so local testing isn't counted. The private Claude preview strips the script.
 - Footer note under the copyright: "Cookie-free analytics by GoatCounter" / "Analítica sin cookies con GoatCounter".
+
+## Phone menu on the homepage (31 Dec 2026)
+- One marker only: the section you're in gets the card background and aria-current="location". At the top of the page that's Home.
+- Home scrolls to the top without reloading. On the 404 pages Home is a plain link to the homepage.
+- All four items use the same weight (400, current 500).

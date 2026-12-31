@@ -116,12 +116,28 @@
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && hdr.classList.contains('menu-open')) setOpen(false, true); });
     hdr.addEventListener('focusout', function (e) { if (hdr.classList.contains('menu-open') && e.relatedTarget && !hdr.contains(e.relatedTarget)) setOpen(false); });
     window.addEventListener('resize', function () { if (window.innerWidth >= 1100) setOpen(false); });
-    // mark the section you're in (homepage) inside the menu
+    // mark the section you're in (homepage) inside the menu: one marker only, and Home counts as the top of the page (31 Dec 2026)
     var navLinks = Array.prototype.slice.call(navEl.querySelectorAll('a[href*="#"]'));
+    var homeLink = navEl.querySelector('li:first-child a');
+    var clean = function (path) { return path.replace(/index\.html$/, '').replace(/\/$/, ''); };
+    var onHome = !!homeLink && clean(homeLink.pathname) === clean(location.pathname);
+    if (onHome) {
+      homeLink.removeAttribute('aria-current');
+      // Home scrolls to the top instead of reloading the page
+      homeLink.addEventListener('click', function (e) {
+        e.preventDefault();
+        var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+        if (e.detail === 0) menuBtn.focus();
+      });
+    }
     var markNav = function () {
-      var y = (hdr.offsetHeight || 0) + window.innerHeight * 0.3, cur = null;
+      var y = (hdr.offsetHeight || 0) + window.innerHeight * 0.3, cur = onHome ? homeLink : null;
       navLinks.forEach(function (a) { var id = a.getAttribute('href').split('#')[1]; var t = document.getElementById(id); if (t && t.getBoundingClientRect().top <= y) cur = a; });
-      navLinks.forEach(function (a) { a.classList.toggle('is-current', a === cur); });
+      (onHome ? [homeLink].concat(navLinks) : navLinks).forEach(function (a) {
+        a.classList.toggle('is-current', a === cur);
+        if (a === cur) { a.setAttribute('aria-current', 'location'); } else if (a.getAttribute('aria-current') === 'location') { a.removeAttribute('aria-current'); }
+      });
     };
     menuBtn.addEventListener('click', markNav);
   }
