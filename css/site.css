@@ -1163,4 +1163,4 @@ p.lead { max-width: min(100%, 32em) !important; }
 .gc-note { display: inline-block; margin-top: 2px; }
 .gc-note .nw { white-space: nowrap; }
 /* Case studies: no intro sentence, so the heading sits 48px above the first card (31 Dec 2026) */
-#case-studies .container > .stack[style*="space-64"] { --gap: var(--space-32); }
+#case-studies .container > .stack[style*="space-64"] { --gap: var(--space-32) !important; }
