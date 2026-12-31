@@ -1,6 +1,6 @@
 # Portfolio design system – type, colour, spacing, radii, grid and components (Dec 2026)
 
-Font: Inter. Line heights sit on a 4px grid. All labels and headers use sentence case: no uppercase, no extra letter-spacing.
+Fonts: Inter for everything you read; Bricolage Grotesque (SIL OFL, free) for the name, H1, H2, the homepage hero line and big stats (31 Dec 2026). Line heights sit on a 4px grid. All labels and headers use sentence case: no uppercase, no extra letter-spacing.
 The visual reference is the "DS" frame on the Portfolio page in Figma. In code, these tokens live in `css/tokens.css`.
 
 ## Text styles (local styles in the Figma file)
@@ -202,3 +202,30 @@ Space between groups is always larger than the space inside a group (Refactoring
 - CV is the dark primary button; LinkedIn stays white.
 - Case studies have no homepage section links in the header; the homepage keeps "Case studies · About me · Contact".
 - Footer: no Contact link; bottom-row links start on the email's column line; name first on phones and tablets.
+
+
+## Type and colour refresh (31 Dec 2026)
+Direction chosen by Raquel: "elegant and simple, with something that stands out", subtle personality, greens and natural off-whites, free fonts only.
+
+**Type**
+- Display: Bricolage Grotesque, variable (opsz 12–96, wght 200–800), SIL Open Font License: free for web, PDF embedding and commercial use. Files: assets/fonts/BricolageGrotesque-latin.woff2 (87 KB) and -latin-ext.woff2 (30 KB), loaded by unicode-range.
+- Used for: the name, .h1, .h2, the homepage hero line (.hero-line, 28/38, Medium), .big-stat (SemiBold, accent colour), CV page name and section labels. Token: --font-display.
+- Everything else stays Inter (body, captions, UI, H3/H4, card text). Do not use the display face for running text.
+
+**Colour** (all text pairs pass WCAG AA)
+| Token | Value | Contrast | Use |
+|---|---|---|---|
+| --text-primary | #1F1D1A | 16.3:1 on page | Headings, emphasised text |
+| --text-secondary | #514C45 | 8.2:1 | Body, lead, labels |
+| --text-tertiary | #6E685F | 5.3:1 page / 4.9:1 card | Captions, dates, meta |
+| --background-page | #FCFBF8 | | Page |
+| --background-card | #F5F2EA | | Text cards, header, hero band |
+| --background-media | #F7F8F9 | | Panels behind screenshots and videos (the images have this neutral grey baked in) |
+| --stroke-default | #E6E1D6 | | Dividers, outlines |
+| --accent | #2E5B45 (hover #24493A, pressed #1B372C) | 7.5:1 on page; white on accent 7.8:1 | Primary buttons, CV button, inline links, big stats, focus ring |
+| --background-inverse | #1F1D1A | | Footer |
+
+- Neutrals are warm-tinted, not pure grey. The accent is used sparingly (about 10% of colour on a page).
+- Rule: a .bg-card that contains an image or video uses --background-media; warm cards are for text.
+
+**CV PDF**: name and section headings in Bricolage Grotesque 600 (static TrueType instance, opsz 24), warm neutrals, a 2px accent line under the header. Still one page and tagged.

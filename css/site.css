@@ -107,7 +107,7 @@ ul.body, ul.table-body, ul.stat-label, ol.body, ol.table-body { display: flex; f
 .fade-right { position: relative; }
 .fade-right::after {
   content: ""; position: absolute; inset: 0 0 0 auto; width: 100px;
-  background: linear-gradient(to right, rgba(247, 248, 249, 0), var(--background-card));
+  background: linear-gradient(to right, rgba(245, 242, 234, 0), var(--background-card));
 }
 figure { min-width: 0; }
 figcaption { margin: 0; }
@@ -1130,3 +1130,15 @@ p.lead { max-width: min(100%, 32em) !important; }
 /* CV page (30 Dec 2026): summary sits under the contact row, no "Profile" label */
 .cv-intro { margin-top: var(--space-24); font-size: 16px; line-height: 24px; color: var(--text-secondary); max-width: 40em; }
 .cv-intro + .cv-actions { margin-top: var(--space-32); }
+
+/* Type and colour refresh (31 Dec 2026): Bricolage Grotesque for the name, H1/H2, hero line and big stats;
+   Inter stays for everything you read. Bottle-green accent for buttons, inline links and stats. */
+.h1, .h2, .hero-line, .big-stat, .cv-page h1, .cv-h { font-family: var(--font-display); font-optical-sizing: auto; }
+.h1, .h2 { letter-spacing: -0.02em; }
+.hero-line { font-size: 28px; line-height: 38px; font-weight: 500; letter-spacing: -0.01em; color: var(--text-primary); }
+@media (max-width: 599px) { .hero-line { font-size: 22px; line-height: 30px; } }
+.big-stat { font-weight: 600; color: var(--accent); }
+.body a:not([class]), .lead a:not([class]), .cv-p a, .cv-intro a { color: var(--accent); }
+/* Panels that hold screenshots or videos keep a neutral grey, because the images have it baked in;
+   warm cards are for text (31 Dec 2026) */
+.bg-card:has(img, video), .dp-card, #starting-point > figure, #punto-de-partida > figure, .video video { background: var(--background-media) !important; }
