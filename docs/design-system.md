@@ -229,3 +229,8 @@ Direction chosen by Raquel: "elegant and simple, with something that stands out"
 - Rule: a .bg-card that contains an image or video uses --background-media (now the same warm colour as cards). New screenshot composites should be exported on #F5F2EA, not grey.
 
 **CV PDF**: name and section headings in Bricolage Grotesque 600 (static TrueType instance, opsz 24), warm neutrals, a 2px accent line under the header. Still one page and tagged.
+
+## Mobile header (31 Dec 2026)
+- On pages with a menu (homepage, 404), "RRP" plus a chevron is the menu button (aria-label "RRP, menu" / "RRP, menú"). "Home" / "Inicio" is the first item in the menu. This replaces "RRP | Menu", which read as two equal buttons.
+- On case studies and the CV page there is no menu, so "RRP" (no chevron) links home. The chevron is what tells the two apart.
+- The initials use the display face (Bricolage Grotesque, 20px). The button has equal 8px padding on both sides, with a matching -8px margin so the letters sit on the content edge.

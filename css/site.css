@@ -1152,3 +1152,10 @@ p.lead { max-width: min(100%, 32em) !important; }
 .nf .btn { margin-top: var(--space-16); }
 @media (max-width: 599px) { .nf-page { padding-block: var(--space-64) var(--space-80); } .nf .h1 { font-size: 40px; line-height: 48px; } }
 .nf .btn { align-self: center; }
+/* Mobile header (31 Dec 2026): "RRP" + chevron opens the menu on pages that have one; initials use the display face everywhere.
+   Equal padding round "RRP"; a matching negative margin keeps the letters on the content edge. */
+.m-initials { font-family: var(--font-display); font-optical-sizing: auto; font-size: 20px; letter-spacing: -0.02em; }
+.js .m-btn.m-logo { padding: 0 8px; margin-left: -8px; gap: 6px; }
+@media (max-width: 1099px) {
+  .js .main-nav .nav-links li:first-child { display: list-item; }
+}
