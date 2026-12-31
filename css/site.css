@@ -1143,3 +1143,5 @@ p.lead { max-width: min(100%, 32em) !important; }
 .bg-card:has(img, video), .dp-card, #starting-point > figure, #punto-de-partida > figure, .video video { background: var(--background-media) !important; }
 /* Availability line (31 Dec 2026): outline location pin, same stroke style as the site's arrows */
 .availability-icon { display: inline-block; width: 18px; height: 18px; margin-right: 8px; color: var(--accent); vertical-align: -3px; }
+/* Footer name in the display face, like the other headings (31 Dec 2026) */
+.footer-name { font-family: var(--font-display); font-optical-sizing: auto; letter-spacing: -0.01em; }

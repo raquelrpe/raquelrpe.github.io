@@ -223,7 +223,7 @@ Direction chosen by Raquel: "elegant and simple, with something that stands out"
 | --background-media | #F7F8F9 | | Panels behind screenshots and videos (the images have this neutral grey baked in) |
 | --stroke-default | #E6E1D6 | | Dividers, outlines |
 | --accent | #2E5B45 (hover #24493A, pressed #1B372C) | 7.5:1 on page; white on accent 7.8:1 | Primary buttons, CV button, inline links, big stats, focus ring |
-| --background-inverse | #1F1D1A | | Footer |
+| --background-inverse | #22392E | white 12.4:1 | Footer (deep green, 31 Dec 2026); secondary text #B9C7B5 (7.0:1), dividers crudo at 18% |
 
 - Neutrals are warm-tinted, not pure grey. The accent is used sparingly (about 10% of colour on a page).
 - Rule: a .bg-card that contains an image or video uses --background-media; warm cards are for text.

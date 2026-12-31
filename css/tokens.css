@@ -46,9 +46,9 @@
   --background-warm: #fbf6f1;
   --background-salmon: #f7ede2;
   --background-green: #d7d7c6;
-  --background-inverse: #1f1d1a;
-  --text-inverse-secondary: #b3b3b3;  /* footer: secondary text, labels and links on the dark background (8.9:1) */
-  --stroke-inverse: rgba(255, 255, 255, 0.15);  /* footer dividers */
+  --background-inverse: #22392e;  /* deep green footer (31 Dec 2026): white 12.4:1 */
+  --text-inverse-secondary: #b9c7b5;  /* footer: secondary text, labels and links on the green (7.0:1) */
+  --stroke-inverse: rgba(243, 238, 227, 0.18);  /* footer dividers */
   --fill-inverse-subtle: rgba(255, 255, 255, 0.12);  /* footer Copy button */
   --fill-inverse-subtle-hover: rgba(255, 255, 255, 0.2);
   --stroke-default: #e6e1d6;
