@@ -220,12 +220,12 @@ Direction chosen by Raquel: "elegant and simple, with something that stands out"
 | --text-tertiary | #6E685F | 5.3:1 page / 4.9:1 card | Captions, dates, meta |
 | --background-page | #FCFBF8 | | Page |
 | --background-card | #F5F2EA | | Text cards, header, hero band |
-| --background-media | #F7F8F9 | | Panels behind screenshots and videos (the images have this neutral grey baked in) |
+| --background-media | #F5F2EA | | Panels behind screenshots and videos. The images' baked-in grey (#F4F6F8) was warmed to this colour on 31 Dec 2026: only the background connected to the image edges changes; device screens are untouched. Iberia images are excluded (their edges are third-party UI). |
 | --stroke-default | #E6E1D6 | | Dividers, outlines |
 | --accent | #2E5B45 (hover #24493A, pressed #1B372C) | 7.5:1 on page; white on accent 7.8:1 | Primary buttons, CV button, inline links, big stats, focus ring |
 | --background-inverse | #22392E | white 12.4:1 | Footer (deep green, 31 Dec 2026); secondary text #B9C7B5 (7.0:1), dividers crudo at 18% |
 
 - Neutrals are warm-tinted, not pure grey. The accent is used sparingly (about 10% of colour on a page).
-- Rule: a .bg-card that contains an image or video uses --background-media; warm cards are for text.
+- Rule: a .bg-card that contains an image or video uses --background-media (now the same warm colour as cards). New screenshot composites should be exported on #F5F2EA, not grey.
 
 **CV PDF**: name and section headings in Bricolage Grotesque 600 (static TrueType instance, opsz 24), warm neutrals, a 2px accent line under the header. Still one page and tagged.

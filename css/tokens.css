@@ -42,7 +42,7 @@
   --text-inverse: #ffffff;
   --background-page: #fcfbf8;
   --background-card: #f5f2ea;
-  --background-media: #f7f8f9;  /* panels behind screenshots and videos: matches the neutral grey baked into the images */
+  --background-media: #f5f2ea;  /* panels behind screenshots and videos; image backgrounds were warmed to match (31 Dec 2026) */
   --background-warm: #fbf6f1;
   --background-salmon: #f7ede2;
   --background-green: #d7d7c6;

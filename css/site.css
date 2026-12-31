@@ -176,7 +176,7 @@ figcaption { margin: 0; }
 /* ---------- home ---------- */
 .band { width: 100%; }
 .home .band + .band { border-top: 1px solid transparent; }
-#case-studies { border-bottom: 1px solid #e6e8eb; }
+#case-studies { border-bottom: 1px solid var(--stroke-default); }
 
 /* ---------- case study layout ---------- */
 /* Case study grid: the 12-column content grid extended by 3 columns on the left.
@@ -298,7 +298,7 @@ figcaption { margin: 0; }
 .js .seg { display: inline-flex; }
 .seg-btn { font: inherit; font-size: 14px; line-height: 20px; padding: 8px 16px; border: 0; border-radius: var(--radius-full); background: transparent; color: var(--text-secondary); cursor: pointer; }
 .seg-btn:hover { background: var(--background-card); color: var(--text-primary); }
-.seg-btn[aria-pressed="true"] { background: var(--text-primary); color: #fef8ff; }
+.seg-btn[aria-pressed="true"] { background: var(--text-primary); color: var(--background-page); }
 .device-panel { display: flex; flex-direction: column; align-items: center; gap: var(--gap, 0); width: 100%; min-width: 0; }
 .device-panel[hidden] { display: none; }
 .center-media { display: flex; justify-content: center; width: 100%; }
@@ -711,7 +711,7 @@ figcaption { margin: 0; }
 
 /* ---- Text selection (21 Dec 2026): readable highlight everywhere ----
    Light areas: dark text on a pale blue highlight. Dark areas (footer, dark buttons, selected switch): dark text on white. */
-::selection { background: #cfe0ff; color: var(--text-primary); }
+::selection { background: #d5e3da; color: var(--text-primary); }
 .site-footer ::selection, .bg-inverse ::selection, .btn ::selection, .seg-btn[aria-pressed="true"] ::selection,
 .site-footer::selection, .btn::selection, .seg-btn[aria-pressed="true"]::selection { background: #ffffff; color: var(--text-primary); }
 /* Competitor screenshots (21 Dec 2026): all three images fill their column the same way at every width */
@@ -750,7 +750,7 @@ figcaption { margin: 0; }
 }
 /* Journey comparison, option D (21 Dec 2026): the game as a shaded box; steps outside it sit below, dashed */
 .jl-group { margin-top: var(--space-12); }
-.jl-group.in { background: #e9ecf0; border-radius: 14px; padding: var(--space-12); }
+.jl-group.in { background: #ebe6da; border-radius: 14px; padding: var(--space-12); }
 .jl-label { margin: 0; font-size: 14px; line-height: 20px; font-weight: 500; color: var(--text-primary); }
 .jl-group.out .jl-label { color: var(--text-tertiary); }
 .jl-group .journey-list { margin-top: var(--space-8); }
@@ -766,7 +766,7 @@ figcaption { margin: 0; }
 .zone-row .z0 { flex: 0 1 128px; }
 .zone-row .z1, .zone-row .z1b { flex: 0 1 176px; color: var(--text-primary); }
 .zone-row .z2, .zone-row .z3 { flex: 0 1 176px; color: var(--text-tertiary); }
-.journey-map .stage-in { background: #e9ecf0; box-shadow: none !important; }
+.journey-map .stage-in { background: #ebe6da; box-shadow: none !important; }
 .journey-map .stage-out { background: transparent; box-shadow: none !important; outline: 1px dashed #8c8c8c; outline-offset: -1px; }
 @media (max-width: 1099px) { .zone-row { width: max-content; } .zone-row > span[class] { flex-shrink: 0; } }
 
@@ -1041,10 +1041,9 @@ p.lead { max-width: min(100%, 32em) !important; }
   .row.case-card > .stack.stretch { justify-content: space-between !important; padding-block: var(--space-32); box-sizing: border-box; }
 }
 
-/* When the text makes the row taller than the picture, the box keeps the picture's own grey (#F4F6F8) above and below it, so all four corners keep the same 24px curve */
+/* When the text makes the row taller than the picture, the box uses the picture's own background (warmed to the card colour, 31 Dec 2026) above and below it, so all four corners keep the same 24px curve */
 @media (min-width: 1100px) {
-  .row.case-card > .media { background: #f4f6f8; }
-  .row.case-card > .media:has(img[src*="stayers-cover"]) { background: #f6f8fa; }
+  .row.case-card > .media { background: var(--background-card); }
   .row.case-card > .media .card-media-link { height: 100%; display: flex; align-items: center; }
 }
 
