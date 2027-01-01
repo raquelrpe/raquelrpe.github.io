@@ -258,3 +258,10 @@ Direction chosen by Raquel: "elegant and simple, with something that stands out"
 
 ## About me tools (1 Jan 2027)
 - One plain line at the end of the About text ("Tools I use:" / "Herramientas que uso:"), not a column of tags. The photo has the right-hand column to itself.
+
+## CV PDF type hierarchy (1 Jan 2027)
+- Name: Bricolage 28/36, 600, #1F1D1A. Section headings: Bricolage 19/24, 600, #1F1D1A. Subtitle: Inter 15/22, #514C45.
+- Company and degree: Inter 13.33/20, 600, #1F1D1A. Job title: Inter 13.33/20, 400, #1F1D1A. Bullets, intro and institution: 400, #514C45.
+- Metadata (dates, contact labels): Inter 12/18, #6E685F. Contact values: 12/18, 500, #1F1D1A.
+- Spacing: 4px between bullets, 6px above a bullet list, 12px between jobs, 18px above each section (16px above the first).
+- The Spanish PDF fills the page exactly. Anything added needs something cut.
