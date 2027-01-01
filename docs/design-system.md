@@ -272,4 +272,4 @@ Direction chosen by Raquel: "elegant and simple, with something that stands out"
 
 ## Header LinkedIn button (1 Jan 2027)
 - Outline secondary button: transparent on the cream header, 1px --stroke-green inset border, 44×44 (40×44 on phones), border --text-tertiary on hover. The filled green CV button stays the primary action.
-- The CV button keeps linking to the CV page, which opens with the PDF download, rather than downloading the file directly.
+- The CV button downloads the PDF in the page's language (download attribute), with a 16px download icon after the label (8px gap, 6px on phones). Screen readers hear "CV, download PDF, 48 KB". LinkedIn keeps opening in a new tab. The CV page stays live for direct links and search.

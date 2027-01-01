@@ -1172,3 +1172,8 @@ p.lead { max-width: min(100%, 32em) !important; }
 /* CV page (1 Jan 2027): job title on top, company underneath, like the PDF */
 .cv-item > .cv-row + .cv-row { margin-top: var(--space-4); }
 .cv-item > .cv-row + .cv-inst { margin-top: var(--space-4); }
+/* Header CV button (1 Jan 2027): downloads the PDF; icon after the label */
+.cv-btn { gap: 8px; }
+.cv-btn .cv-dl { flex: none; width: 16px; height: 16px; }
+.js .cv-btn { gap: 8px; }
+@media (max-width: 1099px) { .js .cv-btn { gap: 6px; } }
