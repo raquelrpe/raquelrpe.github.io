@@ -1177,3 +1177,6 @@ p.lead { max-width: min(100%, 32em) !important; }
 .cv-btn .cv-dl { flex: none; width: 16px; height: 16px; }
 .js .cv-btn { gap: 8px; }
 @media (max-width: 1099px) { .js .cv-btn { gap: 6px; } }
+/* Iberia hero (1 Jan 2027): still screenshot in the laptop frame, capped so the 672px capture shows at about 1x */
+.video.laptop.lap-still { max-width: 800px; margin-inline: auto; }
+.lap-screen img { display: block; width: 100%; height: auto; border-radius: 4px; }

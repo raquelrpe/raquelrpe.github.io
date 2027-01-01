@@ -273,3 +273,6 @@ Direction chosen by Raquel: "elegant and simple, with something that stands out"
 ## Header LinkedIn button (1 Jan 2027)
 - Outline secondary button: transparent on the cream header, 1px --stroke-green inset border, 44×44 (40×44 on phones), border --text-tertiary on hover. The filled green CV button stays the primary action.
 - The CV button downloads the PDF in the page's language (download attribute), with a 16px download icon after the label (8px gap, 6px on phones). Screen readers hear "CV, download PDF, 48 KB". LinkedIn keeps opening in a new tab. The CV page stays live for direct links and search.
+
+## Iberia hero (1 Jan 2027)
+- The redesigned multi-city "Change search" screen (assets/img/iberia/hero-multi-city-change-search.webp, 672×414) sits in the same CSS laptop frame as Deposit on Games (.video.laptop.lap-still, max 800px wide so the capture shows at about 1×). Replaces the exported macbook.webp mockup, which had a soft screen and a dithered shadow. A sharper 2× capture would still help on retina screens.
