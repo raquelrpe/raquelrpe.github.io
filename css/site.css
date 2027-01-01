@@ -402,8 +402,8 @@ figcaption { margin: 0; }
 }
 /* CV option A and LinkedIn as a real button (19 Dec 2026) */
 .cv-btn { align-items: center; gap: 0; }
-.li-btn { box-sizing: border-box; background: #fff; box-shadow: inset 0 0 0 1px var(--stroke-default); }
-.li-btn:hover { background: #fff; box-shadow: inset 0 0 0 1px var(--text-tertiary); }
+.li-btn { box-sizing: border-box; background: transparent; box-shadow: inset 0 0 0 1px var(--stroke-green); } /* 1 Jan 2027: outline secondary button next to the filled CV button */
+.li-btn:hover { background: transparent; box-shadow: inset 0 0 0 1px var(--text-tertiary); }
 .m-grp { gap: 8px; }
 @media (max-width: 1099px) { .js .m-grp { gap: 6px; } .js .cv-btn { padding: 10px 14px; } }
 @media (max-width: 374px) { .cv-type { display: none; } .js .m-grp { gap: 4px; } }

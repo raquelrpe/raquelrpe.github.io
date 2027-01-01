@@ -269,3 +269,7 @@ Direction chosen by Raquel: "elegant and simple, with something that stands out"
 ## CV page on the website (1 Jan 2027)
 - Same order as the PDF: job title on top (h3, 18/28, 600) with dates on the right, company underneath (16/24, --text-secondary). Two roles at one company share one company line.
 - Section lines stay on the web page.
+
+## Header LinkedIn button (1 Jan 2027)
+- Outline secondary button: transparent on the cream header, 1px --stroke-green inset border, 44×44 (40×44 on phones), border --text-tertiary on hover. The filled green CV button stays the primary action.
+- The CV button keeps linking to the CV page, which opens with the PDF download, rather than downloading the file directly.
