@@ -1223,3 +1223,13 @@ p.lead { max-width: min(100%, 32em) !important; }
   .row.cards-aligned > .stack { display: grid; grid-template-rows: subgrid; grid-row: span 2; row-gap: var(--space-16); align-content: start; width: auto; max-width: none; }
 }
 @media (min-width: 1100px) { .row.cards-aligned { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* Text-only card rows (research goals and similar) stay three across as long as they fit (1 Jan 2027) */
+@media (min-width: 720px) and (max-width: 1099px) {
+  .row.cols-3:has(> .bg-card) { flex-wrap: nowrap; }
+  .row.cols-3:has(> .bg-card) > * { flex: 1 1 0; max-width: none; }
+}
+@media (min-width: 600px) and (max-width: 719px) {
+  .row.cols-3:has(> .bg-card) { flex-direction: column; align-items: stretch; }
+  .row.cols-3:has(> .bg-card) > * { flex: 0 0 auto; width: 100%; }
+}

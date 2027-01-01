@@ -299,3 +299,6 @@ Direction chosen by Raquel: "elegant and simple, with something that stands out"
 ## Cards with images in a row (1 Jan 2027)
 - When card titles or descriptions wrap to different lengths, add `cards-aligned` to the row so the images stay on one line (CSS subgrid, from 600px). Used for the Iberia benchmark cards.
 - Section heading to lead paragraph: 24px everywhere (Benchmark had 40).
+
+## Text-only card rows (1 Jan 2027)
+- Rows of three text cards (research goals) stay three across down to 720px; below that they stack one per row (no 2 + 1). Cards with images keep the 2-column tablet layout.
