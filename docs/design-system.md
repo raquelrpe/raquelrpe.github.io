@@ -276,3 +276,6 @@ Direction chosen by Raquel: "elegant and simple, with something that stands out"
 
 ## Iberia hero (1 Jan 2027)
 - The redesigned multi-city "Change search" screen (assets/img/iberia/hero-multi-city-change-search.webp, 1344×828, 2× export from Portfolio-prototypes) sits in the same CSS laptop frame as Deposit on Games (.video.laptop.lap-still, full width up to 800px so the capture shows at about 1×), with a light browser bar above it (three dots and a www.iberia.com/gb/ address pill, sized in container units so it scales with the screen, hidden from screen readers). Replaces the exported macbook.webp mockup, which had a soft screen and a dithered shadow. 
+
+## Case study side menu (1 Jan 2027)
+- "← Back" is 14/20, the same size as the section links, in --text-tertiary at weight 500; the large gap above the list separates it. The list starts at the same height as before.

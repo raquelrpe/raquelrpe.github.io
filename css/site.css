@@ -1188,3 +1188,7 @@ p.lead { max-width: min(100%, 32em) !important; }
 .lap-dots i { display: block; width: 1.4cqw; height: 1.4cqw; border-radius: 50%; background: #fff; }
 .lap-url { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 42%; height: 2.6cqw; display: flex; align-items: center; justify-content: center; gap: 1cqw; border-radius: 999px; background: #fff; color: #3a3a3c; font-size: 1.35cqw; line-height: 1; white-space: nowrap; }
 .lap-url svg { position: absolute; right: 1.6cqw; width: 1.5cqw; height: 1.5cqw; }
+
+/* Side menu (1 Jan 2027): Back at the same 14px as the section links; on desktop 58px below it keeps the list where it was */
+.cs-side .back-link { font-size: 14px; line-height: 20px; }
+@media (min-width: 1100px) { .cs-side .back-link { margin-bottom: 58px; } }
