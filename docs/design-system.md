@@ -279,3 +279,7 @@ Direction chosen by Raquel: "elegant and simple, with something that stands out"
 
 ## Case study side menu (1 Jan 2027)
 - "← Back" is 14/20, the same size as the section links, in --text-tertiary at weight 500; the large gap above the list separates it. The list starts at the same height as before.
+
+## Numbered items (1 Jan 2027)
+- Standalone numbered goals (Iberia research goals, Registration goals): plain number in --accent, Bricolage 24/28, weight 600, tabular figures, 20px minimum width so the text lines up. No circle.
+- Circles (near-black, white number) stay only where a number sits on a screenshot (.badge-abs) and on the Stayers table numbers that refer to those markers (.badge-key).

@@ -1194,3 +1194,10 @@ p.lead { max-width: min(100%, 32em) !important; }
 @media (min-width: 1100px) { .cs-side .back-link { margin-bottom: 58px; } }
 /* A single key stat (Iberia, 1 Jan 2027): label no wider than the summary paragraphs above */
 .cols-split > .cols-2 > .stack:only-child .stat-label { max-width: 612px; }
+/* Numbered goals (1 Jan 2027): plain number in the accent, no circle. Circles stay on markers over images
+   (.badge-abs) and on the Stayers table numbers that point to them (.badge-key). */
+.badge:not(.badge-abs):not(.badge-key) {
+  background: none; color: var(--accent); min-width: 20px; height: auto; padding: 0; border-radius: 0;
+  justify-content: flex-start; font-family: var(--font-display); font-size: 24px; line-height: 28px; font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
