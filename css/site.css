@@ -1178,5 +1178,13 @@ p.lead { max-width: min(100%, 32em) !important; }
 .js .cv-btn { gap: 8px; }
 @media (max-width: 1099px) { .js .cv-btn { gap: 6px; } }
 /* Iberia hero (1 Jan 2027): still screenshot in the laptop frame, capped so the 672px capture shows at about 1x */
-.video.laptop.lap-still { max-width: 800px; margin-inline: auto; }
+.video.laptop.lap-still { width: 100%; max-width: 800px; margin-inline: auto; }
 .lap-screen img { display: block; width: 100%; height: auto; border-radius: 4px; }
+/* Iberia hero browser bar (1 Jan 2027): scales with the laptop screen */
+.lap-still .lap-screen > img { border-radius: 0 0 4px 4px; }
+.lap-still .lap-screen { container-type: inline-size; }
+.lap-bar { position: relative; display: flex; align-items: center; height: 4.4cqw; padding: 0 2cqw; background: #ececec; border-radius: 4px 4px 0 0; }
+.lap-dots { display: flex; gap: 1cqw; }
+.lap-dots i { display: block; width: 1.4cqw; height: 1.4cqw; border-radius: 50%; background: #fff; }
+.lap-url { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 42%; height: 2.6cqw; display: flex; align-items: center; justify-content: center; gap: 1cqw; border-radius: 999px; background: #fff; color: #3a3a3c; font-size: 1.35cqw; line-height: 1; white-space: nowrap; }
+.lap-url svg { position: absolute; right: 1.6cqw; width: 1.5cqw; height: 1.5cqw; }
