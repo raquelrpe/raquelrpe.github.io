@@ -250,3 +250,11 @@ Direction chosen by Raquel: "elegant and simple, with something that stands out"
 - Top of the right-hand column in About me, above Tools, lined up with the heading. 4:5, card corners (--radius-card), --background-media behind it while it loads.
 - 312px wide on desktop; 240px on phones and tablets, after the text.
 - Files: assets/img/home/raquel-riquelme-480.webp and -800.webp, with metadata removed. Alt "Raquel Riquelme Pérez".
+
+## CV PDF sections (1 Jan 2027)
+- No lines between sections: 20px of space above each section (18px above the first), more than any gap inside a section.
+- Section headings in Bricolage 19/24, weight 600, clearly above company names (Inter 13.33, 600).
+- The header keeps one faint 1px #E6E1D6 line instead of the 2px green one.
+
+## About me tools (1 Jan 2027)
+- One plain line at the end of the About text ("Tools I use:" / "Herramientas que uso:"), not a column of tags. The photo has the right-hand column to itself.
