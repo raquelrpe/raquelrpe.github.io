@@ -244,4 +244,4 @@ Direction chosen by Raquel: "elegant and simple, with something that stands out"
 ## Phone menu on the homepage (31 Dec 2026)
 - One marker only: the section you're in gets the card background and aria-current="location". At the top of the page that's Home.
 - Home scrolls to the top without reloading. On the 404 pages Home is a plain link to the homepage.
-- All four items use the same weight (400, current 500).
+- All four items use the same weight (400, current 500) and are 44px tall, like the case-study section menu.

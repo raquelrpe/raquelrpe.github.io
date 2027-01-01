@@ -342,7 +342,7 @@ figcaption { margin: 0; }
   .js .site-header.menu-open .m-chev { transform: rotate(180deg); }
   .js .main-nav .nav-links { flex-direction: column; flex-wrap: nowrap; gap: 0; }
   .js .main-nav .nav-links li:first-child { display: none; }
-  .js .main-nav .nav-links a { display: block; padding: 12px; border-radius: 10px; font-size: 16px; line-height: 24px; color: var(--text-secondary); text-decoration: none; }
+  .js .main-nav .nav-links a { display: block; padding: 10px 12px; border-radius: 10px; font-size: 16px; line-height: 24px; color: var(--text-secondary); text-decoration: none; }
   .js .main-nav .nav-links a:hover { background: var(--background-card); color: var(--text-primary); }
   .js .main-nav .nav-links a.is-current { background: var(--background-card); color: var(--text-primary); font-weight: 500; }
   .js .nav-actions { gap: 4px; margin-left: auto; }
