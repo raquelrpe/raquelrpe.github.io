@@ -283,3 +283,12 @@ Direction chosen by Raquel: "elegant and simple, with something that stands out"
 ## Numbered items (1 Jan 2027)
 - Standalone numbered goals (Iberia research goals, Registration goals): plain number in --accent, Bricolage 24/28, weight 600, tabular figures, 20px minimum width so the text lines up. No circle.
 - Circles (near-black, white number) stay only where a number sits on a screenshot (.badge-abs) and on the Stayers table numbers that refer to those markers (.badge-key).
+
+## Stacked tables (1 Jan 2027)
+- Used for comparison tables whose first column names the row (Iberia methods, Deposit on games competitors). Class `tbl-stack`, added in the build.
+- Desktop: normal table; first column is a row header (`th scope="row"`), 16/24, weight 500, primary colour.
+- Phones (≤599px): no sideways scroll. Each row stacks: name, then the main column with no label, then the short column as one line with an inline label ("Limit:", "Taps:"), label in secondary 500, value in tertiary.
+- The inline line is 14/20 when it is a supporting detail (taps). When it carries equal weight to the main column (Iberia limits), add `tbl-stack-even` to keep it 16/24.
+- Empty cells ("–") are hidden on phones.
+- Avoid a small label above every value; it reads as a generated form.
+- Not used for the Stayers numbered table (first column is a marker) or the five-column Iberia requirements table (still scrolls).
