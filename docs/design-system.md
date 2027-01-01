@@ -245,3 +245,8 @@ Direction chosen by Raquel: "elegant and simple, with something that stands out"
 - One marker only: the section you're in gets the card background and aria-current="location". At the top of the page that's Home.
 - Home scrolls to the top without reloading. On the 404 pages Home is a plain link to the homepage.
 - All four items use the same weight (400, current 500) and are 44px tall, like the case-study section menu.
+
+## About me photo (1 Jan 2027)
+- Top of the right-hand column in About me, above Tools, lined up with the heading. 4:5, card corners (--radius-card), --background-media behind it while it loads.
+- 312px wide on desktop; 240px on phones and tablets, after the text.
+- Files: assets/img/home/raquel-riquelme-480.webp and -800.webp, with metadata removed. Alt "Raquel Riquelme Pérez".

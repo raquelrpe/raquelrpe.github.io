@@ -1164,3 +1164,6 @@ p.lead { max-width: min(100%, 32em) !important; }
 .gc-note .nw { white-space: nowrap; }
 /* Case studies: no intro sentence, so the heading sits 48px above the first card (31 Dec 2026) */
 #case-studies .container > .stack[style*="space-64"] { --gap: var(--space-32) !important; }
+/* About me photo (1 Jan 2027): 4:5, card corners; 240px wide on phones and tablets */
+.about-photo { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--radius-card); background: var(--background-media); }
+@media (max-width: 1099px) { .about-photo { max-width: 240px; } }
