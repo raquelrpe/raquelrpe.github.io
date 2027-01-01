@@ -292,3 +292,10 @@ Direction chosen by Raquel: "elegant and simple, with something that stands out"
 - Empty cells ("–") are hidden on phones.
 - Avoid a small label above every value; it reads as a generated form.
 - Not used for the Stayers numbered table (first column is a marker) or the five-column Iberia requirements table (still scrolls).
+
+## Language switch keeps your place (1 Jan 2027)
+- Clicking EN/ES remembers which element was at the top of the screen and returns to it on the other page (sessionStorage, site.js). The EN and ES pages share the same structure; if the element count differs, it falls back to the top.
+
+## Cards with images in a row (1 Jan 2027)
+- When card titles or descriptions wrap to different lengths, add `cards-aligned` to the row so the images stay on one line (CSS subgrid, from 600px). Used for the Iberia benchmark cards.
+- Section heading to lead paragraph: 24px everywhere (Benchmark had 40).

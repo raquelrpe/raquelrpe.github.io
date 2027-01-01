@@ -213,4 +213,48 @@
       a.addEventListener('click', function () { if (narrow.matches) toc.removeAttribute('open'); });
     });
   }
+
+  // Language switch keeps your place: the EN and ES pages share the same structure,
+  // so remember which element was at the top of the screen and return to it on the other page.
+  var SEL = 'main h1,main h2,main h3,main h4,main p,main img,main li,main tr,main video';
+  var leaves = function () { return Array.prototype.filter.call(document.querySelectorAll(SEL), function (el) { return !el.querySelector(SEL); }); };
+  var topEdge = function () { return header ? header.offsetHeight : 0; };
+  var store = function (k, v) { try { v === null ? sessionStorage.removeItem(k) : sessionStorage.setItem(k, v); } catch (e) {} };
+  var read = function (k) { try { return sessionStorage.getItem(k); } catch (e) { return null; } };
+  document.querySelectorAll('.lang-opt[href]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      if (window.scrollY < 40) { store('langScroll', null); return; }
+      var els = leaves(), edge = topEdge();
+      for (var i = 0; i < els.length; i++) {
+        var r = els[i].getBoundingClientRect();
+        if (r.bottom > edge + 1 && r.height > 0) {
+          store('langScroll', JSON.stringify({ to: a.pathname, i: i, n: els.length, off: (edge - r.top) / r.height }));
+          return;
+        }
+      }
+    });
+  });
+  var saved = read('langScroll');
+  if (saved) {
+    store('langScroll', null);
+    var st; try { st = JSON.parse(saved); } catch (e) { st = null; }
+    var els = leaves();
+    if (st && st.to === location.pathname && st.n === els.length && els[st.i]) {
+      if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+      var moved = false, go = function () {
+        if (moved) return;
+        var cur = leaves(); if (cur.length !== st.n) return;
+        var r = cur[st.i].getBoundingClientRect();
+        window.scrollTo({ top: window.scrollY + r.top + st.off * r.height - topEdge(), behavior: 'instant' });
+      };
+      go();
+      var stop = function () { moved = true; };
+      ['wheel', 'touchstart', 'keydown'].forEach(function (ev) { window.addEventListener(ev, stop, { once: true, passive: true }); });
+      window.addEventListener('load', go);
+      // late images and fonts can push content down: keep re-aligning for a moment, unless the person scrolls
+      var t0 = Date.now(), tick = function () { go(); if (!moved && Date.now() - t0 < 3000) requestAnimationFrame(tick); };
+      requestAnimationFrame(tick);
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(go);
+    }
+  }
 })();
