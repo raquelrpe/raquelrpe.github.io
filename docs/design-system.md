@@ -265,3 +265,7 @@ Direction chosen by Raquel: "elegant and simple, with something that stands out"
 - Metadata (dates, contact labels): Inter 12/18, #6E685F. Contact values: 12/18, 500, #1F1D1A.
 - Spacing: 4px between bullets, 6px above a bullet list, 12px between jobs, 20px above each section (18px above the first).
 - The Spanish PDF fills the page exactly; the English one has 20px spare.
+
+## CV page on the website (1 Jan 2027)
+- Same order as the PDF: job title on top (h3, 18/28, 600) with dates on the right, company underneath (16/24, --text-secondary). Two roles at one company share one company line.
+- Section lines stay on the web page.

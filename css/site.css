@@ -1169,3 +1169,6 @@ p.lead { max-width: min(100%, 32em) !important; }
 @media (max-width: 1099px) { .about-photo { max-width: 240px; } }
 /* About me: tools as one plain line (1 Jan 2027) */
 .tools-line strong { font-weight: 600; color: var(--text-primary); }
+/* CV page (1 Jan 2027): job title on top, company underneath, like the PDF */
+.cv-item > .cv-row + .cv-row { margin-top: var(--space-4); }
+.cv-item > .cv-row + .cv-inst { margin-top: var(--space-4); }
